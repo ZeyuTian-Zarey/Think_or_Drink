@@ -1,0 +1,44 @@
+[
+  {
+    "id": "astronomy",
+    "name": "天文",
+    "icon": "✦",
+    "subtitle": "从月球到宇宙边缘",
+    "color": "#b6abed"
+  },
+  {
+    "id": "computer",
+    "name": "计算机",
+    "icon": "⌘",
+    "subtitle": "Hello, world & beyond",
+    "color": "#a7cfbd"
+  },
+  {
+    "id": "history",
+    "name": "历史",
+    "icon": "♜",
+    "subtitle": "在时间里找答案",
+    "color": "#e8b590"
+  },
+  {
+    "id": "english",
+    "name": "英语",
+    "icon": "Aa",
+    "subtitle": "A little word play",
+    "color": "#e7d886"
+  },
+  {
+    "id": "math",
+    "name": "数学",
+    "icon": "∑",
+    "subtitle": "让数字说话",
+    "color": "#a6c5e8"
+  },
+  {
+    "id": "biology",
+    "name": "生物",
+    "icon": "❋",
+    "subtitle": "生命的奇妙细节",
+    "color": "#c0cd8f"
+  }
+]
