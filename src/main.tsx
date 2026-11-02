@@ -31,46 +31,6 @@ const cupText = (sips: number, size: number) =>
   sips === 0
     ? "轻松过关"
     : `${Math.floor(sips / size) ? `${Math.floor(sips / size)} 杯` : ""}${sips % size ? `${Math.floor(sips / size) ? " + " : ""}${sips % size} 口` : ""}`;
-function Glass({ className = "" }: { className?: string }) {
-  return (
-    <svg
-      className={className}
-      viewBox="0 0 140 180"
-      fill="none"
-      aria-hidden="true"
-    >
-      <path
-        d="M29 30h82l-10 108c-1 12-61 12-62 0L29 30Z"
-        stroke="currentColor"
-        strokeWidth="3"
-      />
-      <path
-        d="m34 77 7 58c1 7 57 7 58 0l6-58c-21 12-49-13-71 0Z"
-        fill="currentColor"
-        opacity=".75"
-      />
-      <ellipse
-        cx="70"
-        cy="30"
-        rx="41"
-        ry="9"
-        stroke="currentColor"
-        strokeWidth="3"
-      />
-      <path
-        d="m58 48 14 6-4 18-15-5 5-19Zm24 38 14 7-7 17-15-6 8-18Z"
-        stroke="#141713"
-        strokeWidth="2"
-      />
-      <path
-        d="M12 62h9m97 46h12M110 5v12m-6-6h12M18 126v12m-6-6h12"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-      />
-    </svg>
-  );
-}
 function SettingsFields({
   value,
   onChange,
@@ -81,11 +41,9 @@ function SettingsFields({
   formalCount: number;
 }) {
   const fields: [keyof Settings, string, number[]][] = [
-    ["capacity", "房间人数", [2, 3, 4, 5, 6, 7, 8, 9, 10]],
+    ["capacity", "房间人数", [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]],
     ["rounds", "游戏轮数", Array.from({ length: 20 }, (_, i) => i + 1)],
     ["sipsPerCup", "几口一杯", Array.from({ length: 30 }, (_, i) => i + 1)],
-    ["answerSeconds", "答题时限", [0, 15, 30, 45, 60, 90, 120]],
-    ["betSeconds", "下注时限", [5, 10, 15, 20, 30, 60]],
   ];
   return (
     <>
@@ -105,11 +63,7 @@ function SettingsFields({
                     ? `${n} 人`
                     : key === "rounds"
                       ? `${n} 轮`
-                      : key === "sipsPerCup"
-                        ? `${n} 口 = 1 杯`
-                        : n === 0
-                          ? "不限时"
-                          : `${n} 秒`}
+                      : `${n} 口 = 1 杯`}
                 </option>
               ))}
             </select>
@@ -130,9 +84,6 @@ function SettingsFields({
           </select>
         </label>
       </div>
-      <p className="hint">
-        每人各答 1 题为一轮。题目用尽会提前结算。杯数仅按口数换算。
-      </p>
     </>
   );
 }
@@ -338,17 +289,16 @@ function App() {
           <span className="brand-mark">
             t<span>∕</span>d
           </span>
-          <span>
-            THINK OR DRINK<small>智 饮 俱 乐 部</small>
-          </span>
+          <span>THINK OR DRINK</span>
         </a>
         <div className="header-right">
-          <span className={`connection ${connected ? "live" : ""}`}>
-            <i />
-            {connected ? "已连接" : "连接中"}
-          </span>
+          {!connected && (
+            <span className="connection" role="status">
+              连接中…
+            </span>
+          )}
           <button className="text-button" onClick={() => setRules(true)}>
-            玩法说明 <span>↗</span>
+            玩法说明
           </button>
         </div>
       </header>
@@ -376,9 +326,7 @@ function App() {
         </main>
       ) : recovering ? (
         <main className="empty-state">
-          <span className="eyebrow">WELCOME BACK</span>
           <h1>正在回到你的座位…</h1>
-          <p>同步房间和游戏进度</p>
           <button
             className="secondary"
             onClick={() => {
@@ -392,57 +340,7 @@ function App() {
         </main>
       ) : !room ? (
         <main className="landing">
-          <section className="hero">
-            <div className="eyebrow">
-              <span className="tiny-star">✦</span> A LITTLE KNOWLEDGE. A LITTLE
-              COURAGE.
-            </div>
-            <h1>
-              有点知识，
-              <br />
-              也有点
-              <span className="accent-word">
-                胆量。
-                <svg viewBox="0 0 230 15" aria-hidden="true">
-                  <path d="M3 10 Q100 -3 225 7" />
-                </svg>
-              </span>
-            </h1>
-            <p className="hero-description">
-              选你擅长的，押你相信的。
-              <br />
-              今晚的聚会，从一道题开始。
-            </p>
-            <div className="hero-visual">
-              <div className="orbit orbit-one" />
-              <div className="orbit orbit-two" />
-              <span className="orbit-label label-one">
-                QUESTION EVERYTHING.
-              </span>
-              <span className="orbit-label label-two">
-                EXCEPT THE GOOD TIMES.
-              </span>
-              <div className="drink-disc">
-                <Glass />
-                <span className="disc-star">✳</span>
-              </div>
-              <span className="visual-note">知识上桌 · 快乐满杯</span>
-              <div className="floating-tag">
-                <span>✦</span> THINK FIRST.
-                <br />
-                <b>DRINK LATER.</b>
-              </div>
-            </div>
-            <div className="hero-foot">
-              <span>无需注册</span>
-              <span>2—10 人同玩</span>
-              <span>手机即刻加入</span>
-            </div>
-          </section>
           <section className="entry-panel">
-            <div className="panel-kicker">
-              THE NIGHT IS YOUNG <span>01 / LET’S PLAY</span>
-            </div>
             <div className="entry-tabs" role="tablist" aria-label="进入方式">
               <button
                 role="tab"
@@ -450,7 +348,7 @@ function App() {
                 className={mode === "create" ? "active" : ""}
                 onClick={() => setMode("create")}
               >
-                创建房间 <span>↗</span>
+                创建房间
               </button>
               <button
                 role="tab"
@@ -458,17 +356,9 @@ function App() {
                 className={mode === "join" ? "active" : ""}
                 onClick={() => setMode("join")}
               >
-                加入房间 <span>↘</span>
+                加入房间
               </button>
             </div>
-            <h2>
-              {mode === "create" ? "好局，由你开场。" : "你的朋友在等你。"}
-            </h2>
-            <p className="muted">
-              {mode === "create"
-                ? "定好规则，喊朋友们来坐。"
-                : "输入房间码，找到今晚的队友。"}
-            </p>
             <form
               onSubmit={(e) => {
                 e.preventDefault();
@@ -485,26 +375,16 @@ function App() {
                   onChange={(e) => setName(e.target.value)}
                   maxLength={16}
                   required
-                  placeholder="给自己取个今晚的名字"
+                  placeholder="输入昵称"
                   autoComplete="nickname"
                 />
               </label>
               {mode === "create" ? (
-                <>
-                  <SettingsFields
-                    value={settings}
-                    onChange={setSettings}
-                    formalCount={formalCount}
-                  />
-                  <div className="conversion">
-                    <span className="mini-glass">▱</span>
-                    <div>
-                      <strong>{settings.sipsPerCup} 口 = 1 杯</strong>
-                      <small>口数、杯数一起记，结算一目了然</small>
-                    </div>
-                    <span>↗</span>
-                  </div>
-                </>
+                <SettingsFields
+                  value={settings}
+                  onChange={setSettings}
+                  formalCount={formalCount}
+                />
               ) : (
                 <label>
                   房间码
@@ -532,30 +412,17 @@ function App() {
                 <span>→</span>
               </button>
             </form>
-            <div className="entry-note">
-              <span>✧</span>
-              {mode === "create"
-                ? "当前使用演示题库，正式题目待你慢慢添加。"
-                : "不拼酒量，先拼一拼你们的默契。"}
-            </div>
           </section>
         </main>
       ) : (
         <main className="room-main">
           <div className="room-topline">
             <div>
-              <span className="eyebrow">
-                {room.stage === "lobby"
-                  ? "GATHER YOUR PEOPLE"
-                  : room.stage === "finished"
-                    ? "THAT WAS A GOOD ROUND"
-                    : "LET THE GAME BEGIN"}
-              </span>
               <h1>
                 {room.stage === "lobby"
-                  ? "人齐，好戏开场。"
+                  ? "准备开局"
                   : room.stage === "finished"
-                    ? "今晚，谁最懂？"
+                    ? "本局成绩"
                     : room.stage === "result"
                       ? "答案揭晓。"
                       : isActor
@@ -576,13 +443,13 @@ function App() {
               连接中断，正在重连；恢复后会同步最新进度。
             </div>
           )}
-          <div className="room-layout">
+          <div
+            className={`room-layout ${room.stage === "lobby" ? "lobby-layout" : ""}`}
+          >
             <section className="game-panel">
               <div className="panel-kicker">
                 <span>
-                  {room.settings.mode === "demo"
-                    ? "DEMO / 演示题库"
-                    : "YOUR QUESTION BANK"}
+                  {room.settings.mode === "demo" ? "演示题库" : "正式题库"}
                 </span>
                 <span>
                   {room.stage === "lobby"
@@ -594,15 +461,7 @@ function App() {
                 <>
                   <div className="section-heading">
                     <h2>等待朋友入座</h2>
-                    <span className="pill">
-                      {room.settings.sipsPerCup} 口 / 杯
-                    </span>
                   </div>
-                  <p className="muted">
-                    {host
-                      ? "分享房间码，人齐后由你开始。"
-                      : "房主正在准备，马上就好。"}
-                  </p>
                   <div className="seats">
                     {Array.from({ length: room.settings.capacity }, (_, i) => {
                       const p = room.players[i];
@@ -615,10 +474,10 @@ function App() {
                             {p ? p.name.slice(0, 1) : "+"}
                           </span>
                           <strong>{p ? p.name : "等待加入"}</strong>
-                          {p && (
+                          {p && (p.id === room.hostId || !p.online) && (
                             <small>
-                              {p.id === room.hostId ? "房主 · " : ""}
-                              {p.online ? "已入座" : "离线"}
+                              {p.id === room.hostId ? "房主" : ""}
+                              {!p.online ? " 离线" : ""}
                             </small>
                           )}
                           {host && p && p.id !== identity?.id && (
@@ -664,12 +523,6 @@ function App() {
                     <>
                       <div className="room-settings-summary">
                         <span>{room.settings.rounds} 轮</span>
-                        <span>
-                          {room.settings.answerSeconds
-                            ? `${room.settings.answerSeconds} 秒答题`
-                            : "答题不限时"}
-                        </span>
-                        <span>{room.settings.betSeconds} 秒下注</span>
                         <span>{room.settings.sipsPerCup} 口一杯</span>
                       </div>
                       {host && (
@@ -680,7 +533,7 @@ function App() {
                             setEditing(true);
                           }}
                         >
-                          调整房间设置 ↗
+                          调整房间设置
                         </button>
                       )}
                     </>
@@ -703,7 +556,7 @@ function App() {
                       <span>→</span>
                     </button>
                   ) : (
-                    <div className="waiting-line">✦ 等待房主开始游戏</div>
+                    <div className="waiting-line">等待房主开始游戏</div>
                   )}
                   <button
                     className="text-button leave-button"
@@ -716,8 +569,6 @@ function App() {
               ) : room.stage === "finished" ? (
                 <>
                   <div className="finish-hero">
-                    <span className="finish-star">✳</span>
-                    <h2>知识与快乐，都满杯。</h2>
                     <p className="muted">{room.finishReason}</p>
                   </div>
                   <div className="leaderboard">
@@ -753,17 +604,13 @@ function App() {
                         </div>
                       ))}
                   </div>
-                  <p className="hint">
-                    记录为游戏累计应喝口数。{room.settings.sipsPerCup} 口折合 1
-                    杯。
-                  </p>
                   {host ? (
                     <button
                       className="primary wide"
                       disabled={pending}
                       onClick={() => action("replay")}
                     >
-                      原班人马，再来一局 <span>↻</span>
+                      再来一局 <span>↻</span>
                     </button>
                   ) : (
                     <div className="waiting-line">等待房主开始下一局</div>
@@ -801,7 +648,6 @@ function App() {
                   </div>
                   {room.suspended ? (
                     <div className="paused-state">
-                      <span>☁</span>
                       <h2>等朋友回来</h2>
                       <p className="muted">
                         答题者暂时离线，计时已暂停。重连后继续。
@@ -823,13 +669,8 @@ function App() {
                   ) : room.stage === "category" ? (
                     <>
                       <h2>
-                        {isActor ? "你的主场，你来选。" : "他会选哪个主场？"}
+                        {isActor ? "选择板块" : `等待 ${actor?.name} 选择板块`}
                       </h2>
-                      <p className="muted">
-                        {isActor
-                          ? "选择一个板块，给今晚一点知识含量。"
-                          : "板块确定后，你可以押他答对，或挑战他答错。"}
-                      </p>
                       <div className="category-grid">
                         {room.offered.map((id) => {
                           const c = categories.find((c) => c.id === id);
@@ -850,8 +691,6 @@ function App() {
                               >
                                 <span className="category-icon">{c.icon}</span>
                                 <strong>{c.name}</strong>
-                                <small>{c.subtitle}</small>
-                                <span className="category-arrow">↗</span>
                               </button>
                             )
                           );
@@ -872,19 +711,15 @@ function App() {
                           ? "朋友们，会相信你吗？"
                           : "信他，还是挑战他？"}
                       </h2>
-                      <p className="muted">
-                        题目尚未公开。选定后不能修改，大家提交后统一揭晓。
-                      </p>
+                      <p className="muted">提交后不可修改</p>
                       {isActor ? (
                         <div className="bet-wait">
-                          <Glass />
                           <strong>
                             下注中{" "}
                             <span>
                               {room.betCount} / {room.eligibleCount}
                             </span>
                           </strong>
-                          <p>准备好，让知识替你解围。</p>
                         </div>
                       ) : !room.eligible ? (
                         <div className="notice">
@@ -901,7 +736,6 @@ function App() {
                           >
                             <span>↗</span>
                             <strong>押答对</strong>
-                            <small>这题，我信你。</small>
                             {room.myBet === true && <b>已锁定 ✓</b>}
                           </button>
                           <button
@@ -913,7 +747,6 @@ function App() {
                           >
                             <span>↘</span>
                             <strong>押答错</strong>
-                            <small>这次，挑战你。</small>
                             {room.myBet === false && <b>已锁定 ✓</b>}
                           </button>
                         </div>
@@ -926,8 +759,7 @@ function App() {
                         />
                       </div>
                       <p className="hint center">
-                        已有 {room.betCount} / {room.eligibleCount} 人提交 ·
-                        超时未选视为未参与
+                        {room.betCount} / {room.eligibleCount} 人已提交
                       </p>
                     </>
                   ) : room.stage === "answering" ? (
@@ -969,7 +801,7 @@ function App() {
                         </button>
                       ) : (
                         <div className="waiting-line">
-                          {actor?.name} 正在思考，先别剧透。
+                          等待 {actor?.name} 作答
                         </div>
                       )}
                       <div className="revealed-bets">
@@ -1002,13 +834,6 @@ function App() {
                               : "×"}
                         </span>
                         <div>
-                          <small>
-                            {room.result.skipped
-                              ? "ROUND SKIPPED"
-                              : room.result.correct
-                                ? "WELL PLAYED"
-                                : "NICE TRY"}
-                          </small>
                           <h2>
                             {room.result.skipped
                               ? "本回合已跳过"
@@ -1096,91 +921,69 @@ function App() {
                 </>
               )}
             </section>
-            <aside className="room-sidebar">
-              <section className="side-card">
-                <div className="panel-kicker">
-                  THE PEOPLE <span>{room.players.length} 人</span>
-                </div>
-                <h3>{room.stage === "lobby" ? "今晚的朋友" : "同桌玩家"}</h3>
-                <div className="player-list">
-                  {(room.order.length
-                    ? room.order
-                        .map((id) => room.players.find((p) => p.id === id)!)
-                        .filter(Boolean)
-                    : room.players
-                  ).map((p, i) => (
-                    <div
-                      className={`player-line ${p.id === room.actorId && room.stage !== "finished" ? "current" : ""}`}
-                      key={p.id}
-                    >
-                      <span className={`avatar avatar-${i % 5}`}>
-                        {p.name.slice(0, 1)}
-                      </span>
-                      <div>
-                        <strong>
-                          {p.name} {p.id === identity?.id && <small>你</small>}
-                        </strong>
-                        <small>
-                          {!p.online
-                            ? "离线"
-                            : p.paused
-                              ? "暂离"
-                              : p.id === room.actorId &&
-                                  room.stage !== "finished"
-                                ? "当前答题者"
-                                : p.id === room.hostId
-                                  ? "房主"
-                                  : "已就位"}
-                        </small>
+            {room.stage !== "lobby" && (
+              <aside className="room-sidebar">
+                <section className="side-card">
+                  <h3>玩家 · {room.players.length}</h3>
+                  <div className="player-list">
+                    {(room.order.length
+                      ? room.order
+                          .map((id) => room.players.find((p) => p.id === id)!)
+                          .filter(Boolean)
+                      : room.players
+                    ).map((p, i) => (
+                      <div
+                        className={`player-line ${p.id === room.actorId && room.stage !== "finished" ? "current" : ""}`}
+                        key={p.id}
+                      >
+                        <span className={`avatar avatar-${i % 5}`}>
+                          {p.name.slice(0, 1)}
+                        </span>
+                        <div>
+                          <strong>
+                            {p.name}{" "}
+                            {p.id === identity?.id && <small>你</small>}
+                          </strong>
+                          {(!p.online ||
+                            p.paused ||
+                            (p.id === room.actorId &&
+                              room.stage !== "finished") ||
+                            p.id === room.hostId) && (
+                            <small>
+                              {!p.online
+                                ? "离线"
+                                : p.paused
+                                  ? "暂离"
+                                  : p.id === room.actorId &&
+                                      room.stage !== "finished"
+                                    ? "答题者"
+                                    : p.id === room.hostId
+                                      ? "房主"
+                                      : ""}
+                            </small>
+                          )}
+                        </div>
+                        <span
+                          className={`presence ${p.online ? "online" : ""}`}
+                        />
                       </div>
-                      <span
-                        className={`presence ${p.online ? "online" : ""}`}
-                      />
-                    </div>
-                  ))}
-                </div>
-                {me && room.stage !== "lobby" && room.stage !== "finished" && (
-                  <button
-                    className="text-button pause-toggle"
-                    disabled={pending}
-                    onClick={() => action("pause", { value: !me.paused })}
-                  >
-                    {me.paused ? "返回，参与后续下注 ↗" : "暂离后续下注 ↗"}
-                  </button>
-                )}
-              </section>
-              <section className="side-card rule-card">
-                <span className="eyebrow">HOUSE RULES</span>
-                <h3>
-                  知识救场，
-                  <br />
-                  判断买单。
-                </h3>
-                <div className="rule-formula">
-                  1 + 下注人数 <span>本回合罚数</span>
-                </div>
-                <p>
-                  答错和押错，喝一样多。
-                  <br />
-                  答对和押对，轻松过关。
-                </p>
-                <div className="cup-rate">
-                  <Glass />
-                  <span>
-                    <b>{room.settings.sipsPerCup} 口</b> = 1 杯
-                  </span>
-                </div>
-              </section>
-            </aside>
+                    ))}
+                  </div>
+                  {me && room.stage !== "finished" && (
+                    <button
+                      className="text-button pause-toggle"
+                      disabled={pending}
+                      onClick={() => action("pause", { value: !me.paused })}
+                    >
+                      {me.paused ? "返回，参与后续下注 ↗" : "暂离后续下注 ↗"}
+                    </button>
+                  )}
+                </section>
+              </aside>
+            )}
           </div>
         </main>
       )}
-      <footer className="site-footer">
-        <span>GOOD QUESTIONS. BETTER COMPANY.</span>
-        <span>
-          THINK / DRINK / REPEAT <i>✦</i>
-        </span>
-      </footer>
       {rules && (
         <div className="modal-backdrop" onClick={() => setRules(false)}>
           <section
@@ -1197,8 +1000,7 @@ function App() {
             >
               ×
             </button>
-            <span className="eyebrow">HOW TO PLAY</span>
-            <h2 id="rules-title">一题知识，一桌默契。</h2>
+            <h2 id="rules-title">玩法说明</h2>
             <ol>
               <li>
                 <b>轮流选板块</b>

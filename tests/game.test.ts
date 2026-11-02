@@ -38,7 +38,32 @@ test("几口一杯、人数等设置在服务端校验", () => {
   assert.equal(settingsOf({ ...settings, sipsPerCup: 8 }).sipsPerCup, 8);
   for (const value of [0, 31, 2.5, NaN])
     assert.throws(() => settingsOf({ ...settings, sipsPerCup: value }));
-  assert.throws(() => settingsOf({ ...settings, capacity: 1 }));
+  assert.equal(settingsOf({ ...settings, capacity: 1 }).capacity, 1);
+  for (const value of [0, 11, 1.5])
+    assert.throws(() => settingsOf({ ...settings, capacity: value }));
+});
+test("单人可开局，跳过下注并完成多轮答题和结算", () => {
+  const r = new Room("123456", { ...settings, capacity: 1, rounds: 2 });
+  const p = r.add("独自挑战");
+  r.start(p.id);
+  for (const correct of [false, true]) {
+    assert.equal(r.stage, "category");
+    r.choose(p.id, r.offered[0]);
+    assert.equal(r.stage, "answering");
+    assert.equal(r.eligible.length, 0);
+    assert.ok(r.deadline! > Date.now());
+    const answer = r.question!.answer;
+    r.answer(p.id, correct ? answer : answer === "A" ? "B" : "A");
+    assert.equal(r.stage, "result");
+    assert.equal(r.result!.penalty, 1);
+    assert.equal(r.result!.drinks[p.id], correct ? 0 : 1);
+    r.next(p.id);
+  }
+  assert.equal(r.stage, "finished");
+  assert.equal(p.answered, 2);
+  assert.equal(p.correct, 1);
+  assert.equal(p.sips, 1);
+  assert.equal(r.used.size, 2);
 });
 test("必须人齐并上线，由房主开局；空正式题库不能开局", () => {
   const r = new Room("123456", { ...settings, capacity: 2 });

@@ -103,11 +103,9 @@ test("桌面与手机双玩家：完整对局、杯数换算、刷新恢复", as
         })
         .click();
     }
-    await expect(
-      host.getByRole("heading", { name: "知识与快乐，都满杯。" }),
-    ).toBeVisible();
+    await expect(host.getByRole("heading", { name: "本局成绩" })).toBeVisible();
     await expect(guest.locator(".leader-row")).toHaveCount(2);
-    await host.getByRole("button", { name: /原班人马/ }).click();
+    await host.getByRole("button", { name: /再来一局/ }).click();
     await expect(
       guest.getByRole("heading", { name: "等待朋友入座" }),
     ).toBeVisible();

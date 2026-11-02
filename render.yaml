@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: think-or-drink
+    runtime: node
+    repo: https://github.com/ZeyuTian-Zarey/Think_or_Drink
+    branch: main
+    region: singapore
+    # Preview tier; confirm the budget before selecting a paid instance.
+    plan: free
+    numInstances: 1
+    autoDeployTrigger: off
+    buildCommand: npm ci --include=dev && npm run build && npm test
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production

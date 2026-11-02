@@ -78,10 +78,11 @@ input::placeholder {
 select {
   padding-right: 20px;
   min-height: 47px;
+  font-size: 14px;
 }
 label {
   display: block;
-  font-size: 12px;
+  font-size: 14px;
   color: #bbc2af;
   letter-spacing: 0.035em;
 }
@@ -104,7 +105,7 @@ button:not(:disabled):active {
   padding: 0 64px;
 }
 .site-header {
-  height: 112px;
+  height: 88px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -114,17 +115,9 @@ button:not(:disabled):active {
   display: flex;
   align-items: center;
   gap: 14px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: 0.13em;
-}
-.brand small {
-  display: block;
-  color: var(--muted);
-  font-size: 9px;
-  letter-spacing: 0.5em;
-  margin-top: 6px;
-  font-weight: 500;
 }
 .brand-mark {
   font-family: Georgia, serif;
@@ -150,9 +143,8 @@ button:not(:disabled):active {
   align-items: center;
   gap: 7px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 12px;
 }
-.connection i,
 .presence {
   width: 5px;
   height: 5px;
@@ -160,7 +152,6 @@ button:not(:disabled):active {
   background: #a68b60;
   display: inline-block;
 }
-.connection.live i,
 .presence.online {
   background: var(--lime);
   box-shadow: 0 0 7px #d5ed8330;
@@ -170,7 +161,7 @@ button:not(:disabled):active {
   background: transparent;
   padding: 7px 0;
   color: #c4cbb9;
-  font-size: 12px;
+  font-size: 14px;
   display: inline-flex;
   align-items: center;
   gap: 14px;
@@ -182,168 +173,13 @@ button:not(:disabled):active {
   font-size: 18px;
 }
 .landing {
-  display: grid;
-  grid-template-columns: 1fr 470px;
-  gap: 64px;
-  padding: 65px 0 68px;
-  align-items: start;
-}
-.eyebrow {
-  font-size: 10px;
-  letter-spacing: 0.17em;
-  font-weight: 600;
-  color: #a6af97;
-}
-.hero .eyebrow {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  font-size: 9px;
-}
-.tiny-star {
-  color: var(--lime);
-  font-size: 18px;
-}
-.hero h1 {
-  font-size: clamp(44px, 4.8vw, 69px);
-  line-height: 1.3;
-  font-weight: 750;
-  margin-top: 25px;
-  letter-spacing: -0.055em;
-}
-.accent-word {
-  color: var(--lime);
-  position: relative;
-  display: inline-block;
-}
-.accent-word svg {
-  position: absolute;
-  width: 100%;
-  bottom: -5px;
-  left: 0;
-  fill: none;
-  stroke: var(--lime);
-  stroke-width: 2;
-}
-.hero-description {
-  color: #a2aa97;
-  font-size: 14px;
-  line-height: 1.9;
-  margin-top: 25px;
-  letter-spacing: 0.05em;
-}
-.hero-visual {
-  height: 270px;
-  position: relative;
-  max-width: 460px;
-  margin-top: 15px;
-  overflow: hidden;
-}
-.drink-disc {
-  position: absolute;
-  left: 92px;
-  top: 24px;
-  width: 195px;
-  height: 195px;
-  border-radius: 50%;
-  background: #d5ed83;
-  transform: rotate(-14deg);
-  color: #29351f;
-  display: grid;
-  place-items: center;
-}
-.drink-disc svg {
-  height: 180px;
-  width: 140px;
-}
-.disc-star {
-  position: absolute;
-  right: 5px;
-  top: 2px;
-  font-size: 56px;
-  color: #141713;
-  transform: rotate(20deg);
-}
-.orbit {
-  position: absolute;
-  border: 1px solid #454e37;
-  width: 335px;
-  height: 155px;
-  left: 20px;
-  top: 41px;
-  border-radius: 50%;
-  transform: rotate(-28deg);
-}
-.orbit-two {
-  width: 270px;
-  height: 235px;
-  left: 55px;
-  top: 10px;
-  transform: rotate(18deg);
-  border-color: #343c2c;
-}
-.orbit-label {
-  position: absolute;
-  font-size: 8px;
-  letter-spacing: 0.17em;
-  color: #9da88b;
-}
-.label-one {
-  top: 55px;
-  left: 3px;
-  transform: rotate(-41deg);
-}
-.label-two {
-  left: 179px;
-  bottom: 35px;
-  transform: rotate(-29deg);
-}
-.visual-note {
-  position: absolute;
-  bottom: 18px;
-  left: 76px;
-  color: #b5bea4;
-  font-size: 10px;
-  letter-spacing: 0.2em;
-}
-.floating-tag {
-  position: absolute;
-  right: 8px;
-  top: 125px;
-  transform: rotate(10deg);
-  border: 1px solid #c1c9af;
-  background: #192015;
-  padding: 12px 17px;
-  font-size: 9px;
-  line-height: 1.8;
-  letter-spacing: 0.09em;
-  box-shadow: 4px 4px 0 #0e120c;
-}
-.floating-tag span {
-  float: left;
-  color: var(--lime);
-  font-size: 28px;
-  margin-right: 10px;
-}
-.floating-tag b {
-  font-weight: 500;
-  color: var(--lime);
-}
-.hero-foot {
-  display: flex;
-  gap: 22px;
-  color: #9ba68c;
-  font-size: 10px;
-  margin-top: 8px;
-}
-.hero-foot span::before {
-  content: "✦";
-  font-size: 9px;
-  color: var(--lime);
-  margin-right: 7px;
+  display: block;
+  padding: 48px 0;
+  width: min(100%, 480px);
+  margin: 0 auto;
 }
 .entry-panel {
-  padding: 29px 30px 22px;
+  padding: 28px;
   background: var(--panel);
   border: 1px solid #394030;
   border-radius: 12px;
@@ -353,7 +189,7 @@ button:not(:disabled):active {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 9px;
+  font-size: 12px;
   letter-spacing: 0.12em;
   color: #a7b096;
   font-weight: 500;
@@ -365,8 +201,8 @@ button:not(:disabled):active {
 .entry-tabs {
   display: flex;
   border-bottom: 1px solid #3c4433;
-  margin-top: 25px;
-  margin-bottom: 27px;
+  margin-top: 0;
+  margin-bottom: 0;
   gap: 26px;
 }
 .entry-tabs button {
@@ -377,7 +213,7 @@ button:not(:disabled):active {
   padding: 0 0 16px;
   text-align: left;
   color: #8d997f;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
   display: flex;
   justify-content: space-between;
@@ -385,10 +221,6 @@ button:not(:disabled):active {
 .entry-tabs button.active {
   color: var(--lime);
   border-bottom-color: var(--lime);
-}
-.entry-panel h2 {
-  font-size: 24px;
-  font-weight: 600;
 }
 .muted {
   font-size: 13px;
@@ -406,42 +238,10 @@ button:not(:disabled):active {
   margin-top: 21px;
 }
 .hint {
-  font-size: 10px;
+  font-size: 14px;
   line-height: 1.8;
   color: #8e997f;
   margin-top: 14px;
-}
-.conversion {
-  display: flex;
-  gap: 12px;
-  align-items: center;
-  padding: 15px 13px;
-  border: 1px solid #4c5939;
-  border-radius: 6px;
-  margin: 21px 0;
-  background: #2b3423;
-}
-.mini-glass {
-  font-family: Georgia, serif;
-  font-size: 36px;
-  line-height: 1;
-  color: var(--lime);
-  transform: rotate(-10deg);
-}
-.conversion strong {
-  font-size: 13px;
-  font-weight: 500;
-  color: #d2e3b3;
-}
-.conversion small {
-  display: block;
-  font-size: 9px;
-  color: #a2ae91;
-  margin-top: 5px;
-}
-.conversion > span:last-child {
-  margin-left: auto;
-  color: var(--lime);
 }
 .primary,
 .secondary {
@@ -459,6 +259,7 @@ button:not(:disabled):active {
 .primary {
   background: var(--lime);
   color: #202619;
+  font-size: 14px;
 }
 .primary:hover:not(:disabled) {
   background: #e2f5a4;
@@ -479,18 +280,6 @@ button:not(:disabled):active {
   font-size: 21px;
   font-weight: 400;
 }
-.entry-note {
-  display: flex;
-  justify-content: center;
-  gap: 7px;
-  color: #8f9c7f;
-  font-size: 9px;
-  margin-top: 20px;
-  line-height: 1.6;
-}
-.entry-note > span {
-  color: #bfceab;
-}
 .code-input {
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.25em;
@@ -499,22 +288,8 @@ button:not(:disabled):active {
 .entry-panel form > label + label {
   margin-top: 22px;
 }
-.entry-panel form > label:last-of-type + .primary {
+.entry-panel form > .primary {
   margin-top: 26px;
-}
-.site-footer {
-  border-top: 1px solid var(--line);
-  display: flex;
-  justify-content: space-between;
-  padding: 25px 0 30px;
-  color: #737e68;
-  font-size: 8px;
-  letter-spacing: 0.15em;
-}
-.site-footer i {
-  color: var(--lime);
-  font-style: normal;
-  margin-left: 17px;
 }
 .toast {
   position: fixed;
@@ -552,7 +327,7 @@ button:not(:disabled):active {
 }
 .room-topline h1 {
   font-size: 34px;
-  margin-top: 12px;
+  margin-top: 0;
 }
 .room-code {
   display: grid;
@@ -561,7 +336,7 @@ button:not(:disabled):active {
   gap: 5px 14px;
 }
 .room-code small {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--muted);
 }
 .room-code strong {
@@ -573,7 +348,7 @@ button:not(:disabled):active {
 .room-code button {
   grid-column: 2;
   justify-self: end;
-  font-size: 10px;
+  font-size: 12px;
 }
 .room-layout {
   display: grid;
@@ -607,7 +382,7 @@ button:not(:disabled):active {
 .pill {
   display: inline-flex;
   align-items: center;
-  font-size: 10px;
+  font-size: 12px;
   padding: 7px 11px;
   border: 1px solid #4b573d;
   color: #c9d9b0;
@@ -645,7 +420,7 @@ button:not(:disabled):active {
   font-weight: 500;
 }
 .seat small {
-  font-size: 9px;
+  font-size: 12px;
   color: #97a684;
 }
 .avatar {
@@ -702,7 +477,7 @@ button:not(:disabled):active {
   padding: 16px 0 10px;
 }
 .room-settings-summary span {
-  font-size: 10px;
+  font-size: 12px;
   border-right: 1px solid #526145;
   padding-right: 10px;
   color: #b1bfa0;
@@ -716,7 +491,7 @@ button:not(:disabled):active {
 .leave-button {
   display: flex;
   margin: 18px auto 0;
-  font-size: 10px;
+  font-size: 12px;
   color: #8f9a80;
 }
 .edit-settings {
@@ -732,6 +507,7 @@ button:not(:disabled):active {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  grid-template-columns: 1fr;
 }
 .side-card {
   padding: 22px;
@@ -739,7 +515,7 @@ button:not(:disabled):active {
 .side-card h3 {
   font-size: 18px;
   font-weight: 550;
-  margin-top: 17px;
+  margin-top: 0;
 }
 .player-list {
   display: grid;
@@ -761,20 +537,20 @@ button:not(:disabled):active {
   min-width: 0;
 }
 .player-line strong {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 500;
   display: block;
   overflow-wrap: anywhere;
 }
 .player-line strong small {
-  font-size: 8px;
+  font-size: 12px;
   padding: 2px 4px;
   border: 1px solid #5c6a48;
   border-radius: 3px;
   margin-left: 3px;
 }
 .player-line div > small {
-  font-size: 9px;
+  font-size: 12px;
   color: #99a58a;
   display: block;
   margin-top: 5px;
@@ -783,57 +559,8 @@ button:not(:disabled):active {
   flex-shrink: 0;
 }
 .pause-toggle {
-  font-size: 10px;
+  font-size: 12px;
   margin-top: 12px;
-}
-.rule-card {
-  background: #d3e2b5;
-  color: #25301b;
-  border-color: #d3e2b5;
-  position: relative;
-  overflow: hidden;
-}
-.rule-card .eyebrow {
-  color: #69764f;
-  font-size: 8px;
-}
-.rule-card h3 {
-  font-size: 25px;
-  line-height: 1.5;
-  margin-top: 15px;
-}
-.rule-formula {
-  font-size: 18px;
-  font-weight: 600;
-  padding: 15px 0 12px;
-  border-bottom: 1px solid #9eaf83;
-}
-.rule-formula span {
-  font-size: 9px;
-  display: block;
-  font-weight: 400;
-  color: #63724d;
-  margin-top: 6px;
-}
-.rule-card p {
-  font-size: 11px;
-  line-height: 1.9;
-  margin-top: 13px;
-  color: #566740;
-}
-.cup-rate {
-  display: flex;
-  gap: 5px;
-  align-items: center;
-  margin-top: 10px;
-  font-size: 11px;
-}
-.cup-rate svg {
-  height: 47px;
-  width: 38px;
-}
-.cup-rate b {
-  font-weight: 600;
 }
 .turn-strip {
   display: flex;
@@ -843,7 +570,7 @@ button:not(:disabled):active {
   margin-bottom: 25px;
 }
 .turn-strip > span:last-child {
-  font-size: 11px;
+  font-size: 12px;
   color: #aebb9c;
   display: flex;
   gap: 12px;
@@ -872,14 +599,11 @@ button:not(:disabled):active {
   border: 1px solid #46523a;
   border-radius: 8px;
   background: #272e22;
-  min-height: 155px;
+  min-height: 116px;
   overflow: hidden;
 }
 .category-card:disabled {
   opacity: 1;
-}
-.category-card:disabled .category-arrow {
-  display: none;
 }
 .category-card:not(:disabled):hover {
   border-color: var(--category);
@@ -896,18 +620,6 @@ button:not(:disabled):active {
   font-size: 17px;
   letter-spacing: 0.04em;
   font-weight: 550;
-}
-.category-card small {
-  font-size: 9px;
-  color: #9da98f;
-  margin-top: 7px;
-}
-.category-arrow {
-  position: absolute;
-  right: 18px;
-  top: 20px;
-  color: var(--category);
-  font-size: 20px;
 }
 .betting-category {
   display: flex;
@@ -930,7 +642,7 @@ button:not(:disabled):active {
   align-items: flex-start;
   flex-direction: column;
   padding: 25px 22px;
-  min-height: 190px;
+  min-height: 146px;
   border: 1px solid #586446;
   border-radius: 8px;
   background: #2a3421;
@@ -946,11 +658,6 @@ button:not(:disabled):active {
   margin-top: 14px;
   font-weight: 500;
 }
-.bet-choice small {
-  font-size: 11px;
-  color: #a9b895;
-  margin-top: 9px;
-}
 .bet-choice.challenge {
   background: #342b24;
   border-color: #604a3d;
@@ -958,15 +665,12 @@ button:not(:disabled):active {
 .bet-choice.challenge > span {
   color: #e9b28d;
 }
-.bet-choice.challenge small {
-  color: #b9a38f;
-}
 .bet-choice.chosen {
   outline: 2px solid var(--lime);
   opacity: 1;
 }
 .bet-choice.chosen b {
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 500;
   color: var(--lime);
   position: absolute;
@@ -996,26 +700,18 @@ button:not(:disabled):active {
   padding: 15px;
   color: var(--lime);
 }
-.bet-wait svg {
-  height: 135px;
-}
 .bet-wait strong {
   font-size: 14px;
 }
 .bet-wait strong span {
   margin-left: 14px;
 }
-.bet-wait p {
-  font-size: 11px;
-  color: #9fab8e;
-  margin-top: 12px;
-}
 .question-meta {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 10px;
-  font-size: 11px;
+  font-size: 12px;
   color: #b6c2a5;
   margin-top: 15px;
 }
@@ -1083,7 +779,7 @@ button:not(:disabled):active {
   border-top: 1px solid #414c36;
 }
 .revealed-bets > span {
-  font-size: 10px;
+  font-size: 12px;
   color: #b0bba0;
   display: flex;
   gap: 7px;
@@ -1093,7 +789,7 @@ button:not(:disabled):active {
   background: #2b3324;
 }
 .revealed-bets b {
-  font-size: 9px;
+  font-size: 12px;
   font-weight: 400;
 }
 .positive {
@@ -1125,11 +821,6 @@ button:not(:disabled):active {
   background: #394929;
   color: #d3ec9e;
 }
-.result-banner small {
-  font-size: 8px;
-  letter-spacing: 0.2em;
-  color: #b0c192;
-}
 .result-banner h2 {
   font-size: 24px;
   margin-top: 5px;
@@ -1137,9 +828,6 @@ button:not(:disabled):active {
 .result-banner.incorrect > span {
   background: #50382b;
   color: #f0ae89;
-}
-.result-banner.incorrect small {
-  color: #bd9d83;
 }
 .explanation {
   padding: 20px;
@@ -1160,7 +848,7 @@ button:not(:disabled):active {
   margin-top: 10px;
 }
 .explanation small {
-  font-size: 10px;
+  font-size: 12px;
   color: #96a585;
   display: block;
   margin-top: 10px;
@@ -1188,7 +876,7 @@ button:not(:disabled):active {
   display: block;
 }
 .settlement-list small {
-  font-size: 10px;
+  font-size: 12px;
   color: #94a27f;
   display: block;
   margin-top: 5px;
@@ -1202,19 +890,13 @@ button:not(:disabled):active {
 }
 .settlement-number small {
   color: inherit;
-  font-size: 9px;
+  font-size: 12px;
   opacity: 0.75;
 }
 .paused-state,
 .empty-state {
   text-align: center;
   padding: 70px 20px;
-}
-.paused-state > span {
-  font-size: 50px;
-  color: #aebd96;
-  display: block;
-  margin-bottom: 20px;
 }
 .paused-state .secondary {
   margin-top: 25px;
@@ -1249,12 +931,6 @@ button:not(:disabled):active {
   text-align: center;
   padding: 0 0 20px;
 }
-.finish-star {
-  font-size: 55px;
-  color: var(--lime);
-  display: block;
-  margin-bottom: 12px;
-}
 .leaderboard {
   margin: 10px 0 20px;
 }
@@ -1282,7 +958,7 @@ button:not(:disabled):active {
 }
 .leader-row small {
   display: block;
-  font-size: 9px;
+  font-size: 12px;
   color: #9cab88;
   margin-top: 7px;
 }
@@ -1296,16 +972,13 @@ button:not(:disabled):active {
 }
 .leader-sips b small {
   display: inline;
-  font-size: 10px;
+  font-size: 12px;
 }
 .leader-sips > span {
   display: block;
-  font-size: 9px;
+  font-size: 12px;
   color: #9dab89;
   margin-top: 3px;
-}
-.game-panel > .hint + .primary {
-  margin-top: 20px;
 }
 .modal-backdrop {
   position: fixed;
@@ -1361,7 +1034,7 @@ button:not(:disabled):active {
   left: 0;
   top: 2px;
   color: var(--lime);
-  font-size: 11px;
+  font-size: 12px;
   font-family: monospace;
 }
 .rules-modal li b {
@@ -1375,45 +1048,14 @@ button:not(:disabled):active {
   margin-top: 6px;
 }
 .rules-modal .notice {
-  font-size: 11px;
+  font-size: 12px;
 }
 .rules-modal .primary {
   margin-top: 7px;
 }
-@media (min-width: 1440px) {
-  .landing {
-    gap: 100px;
-    grid-template-columns: 1fr 490px;
-  }
-  .hero h1 {
-    font-size: 72px;
-  }
-  .hero-visual {
-    height: 300px;
-  }
-}
 @media (max-width: 1100px) {
   .app-shell {
     padding: 0 35px;
-  }
-  .landing {
-    gap: 35px;
-    grid-template-columns: 1fr 420px;
-  }
-  .hero h1 {
-    font-size: 53px;
-  }
-  .hero-foot {
-    gap: 12px;
-    font-size: 9px;
-  }
-  .hero .eyebrow {
-    font-size: 7px;
-  }
-  .hero-visual {
-    transform: scale(0.9);
-    transform-origin: left center;
-    margin-right: -25px;
   }
   .room-layout {
     grid-template-columns: minmax(0, 1fr) 230px;
@@ -1433,32 +1075,8 @@ button:not(:disabled):active {
   .site-header {
     height: 88px;
   }
-  .landing {
-    grid-template-columns: 1fr 370px;
-    gap: 25px;
-    padding-top: 40px;
-  }
-  .hero h1 {
-    font-size: 42px;
-  }
-  .hero .eyebrow {
-    max-width: 210px;
-    line-height: 1.8;
-  }
-  .hero-visual {
-    transform: scale(0.75);
-    transform-origin: left top;
-    margin-top: 30px;
-    height: 240px;
-    margin-right: -65px;
-  }
-  .hero-foot {
-    flex-wrap: wrap;
-    gap: 13px;
-    margin-top: -25px;
-  }
   .entry-panel {
-    padding: 24px 22px;
+    padding: 28px;
   }
   .header-right {
     gap: 18px;
@@ -1468,7 +1086,7 @@ button:not(:disabled):active {
   }
   .room-sidebar {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     align-items: start;
   }
   .room-topline h1 {
@@ -1476,9 +1094,6 @@ button:not(:disabled):active {
   }
   .player-list {
     grid-template-columns: 1fr 1fr;
-  }
-  .rule-card h3 {
-    font-size: 23px;
   }
   .seats {
     grid-template-columns: repeat(4, 1fr);
@@ -1489,15 +1104,12 @@ button:not(:disabled):active {
     padding: 0 20px;
   }
   .site-header {
-    height: 83px;
+    height: 88px;
   }
   .brand {
-    font-size: 9px;
+    font-size: 14px;
     gap: 10px;
     letter-spacing: 0.11em;
-  }
-  .brand small {
-    font-size: 7px;
   }
   .brand-mark {
     font-size: 29px;
@@ -1509,125 +1121,27 @@ button:not(:disabled):active {
     gap: 15px;
   }
   .connection {
-    font-size: 0;
+    font-size: 12px;
     gap: 0;
   }
-  .connection i {
-    width: 6px;
-    height: 6px;
-  }
   .header-right .text-button {
-    font-size: 10px;
+    font-size: 12px;
     gap: 7px;
   }
   .landing {
-    display: flex;
-    flex-direction: column;
-    padding: 34px 0 38px;
-    gap: 32px;
-  }
-  .hero {
-    width: 100%;
-    position: relative;
-    min-height: 245px;
-    overflow: clip;
-  }
-  .hero .eyebrow {
-    font-size: 7px;
-    max-width: none;
-    gap: 6px;
-  }
-  .hero h1 {
-    font-size: 43px;
-    line-height: 1.33;
-    margin-top: 17px;
-    position: relative;
-    z-index: 1;
-  }
-  .hero-description {
-    font-size: 11px;
-    margin-top: 18px;
-    position: relative;
-    z-index: 1;
-  }
-  .hero-visual {
-    position: absolute;
-    right: -12px;
-    top: 38px;
-    width: 235px;
-    height: 280px;
-    transform: scale(0.63);
-    transform-origin: right top;
-    margin: 0;
-    overflow: visible;
-    pointer-events: none;
-    opacity: 0.8;
-  }
-  .drink-disc {
-    left: 55px;
-    top: 50px;
-    width: 170px;
-    height: 170px;
-  }
-  .drink-disc svg {
-    height: 155px;
-  }
-  .orbit {
-    left: -20px;
-    top: 80px;
-    width: 290px;
-  }
-  .orbit-two {
-    left: 0;
-    top: 32px;
-    width: 245px;
-  }
-  .floating-tag {
-    right: -5px;
-    top: 229px;
-    white-space: nowrap;
-    font-size: 9px;
-  }
-  .orbit-label,
-  .visual-note {
-    display: none;
-  }
-  .hero-foot {
-    margin-top: 25px;
-    gap: 17px;
-    font-size: 8px;
-    position: relative;
-    z-index: 1;
+    display: block;
+    padding: 48px 0;
   }
   .entry-panel {
     width: 100%;
-    padding: 23px 22px;
+    padding: 28px;
   }
   .entry-tabs {
-    margin-top: 22px;
-    margin-bottom: 23px;
-  }
-  .entry-panel h2 {
-    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 0;
   }
   .entry-panel form {
-    margin-top: 22px;
-  }
-  .entry-note {
-    font-size: 8px;
-  }
-  .site-footer {
-    padding: 20px 0;
-    gap: 15px;
-    font-size: 6px;
-    letter-spacing: 0.09em;
-    line-height: 1.8;
-  }
-  .site-footer > span:last-child {
-    text-align: right;
-  }
-  .site-footer i {
-    margin-left: 5px;
+    margin-top: 26px;
   }
   .room-main {
     padding: 28px 0 35px;
@@ -1642,10 +1156,6 @@ button:not(:disabled):active {
     line-height: 1.5;
     overflow-wrap: anywhere;
   }
-  .room-topline .eyebrow {
-    font-size: 7px;
-    letter-spacing: 0.1em;
-  }
   .room-code {
     display: flex;
     flex-direction: column;
@@ -1655,21 +1165,21 @@ button:not(:disabled):active {
     flex-shrink: 0;
   }
   .room-code small {
-    font-size: 8px;
+    font-size: 12px;
   }
   .room-code strong {
     font-size: 18px;
     letter-spacing: 0.11em;
   }
   .room-code button {
-    font-size: 9px;
+    font-size: 12px;
     padding: 3px 0;
   }
   .game-panel {
     padding: 21px 17px;
   }
   .game-panel > .panel-kicker {
-    font-size: 8px;
+    font-size: 12px;
     margin-bottom: 22px;
     padding-bottom: 17px;
   }
@@ -1678,10 +1188,6 @@ button:not(:disabled):active {
   }
   .muted {
     font-size: 12px;
-  }
-  .section-heading .pill {
-    font-size: 8px;
-    padding: 6px 8px;
   }
   .seats {
     grid-template-columns: repeat(2, 1fr);
@@ -1697,9 +1203,6 @@ button:not(:disabled):active {
   .side-card {
     padding: 22px;
   }
-  .rule-card {
-    display: none;
-  }
   .player-list {
     grid-template-columns: 1fr 1fr;
   }
@@ -1708,30 +1211,22 @@ button:not(:disabled):active {
     margin-top: 22px;
   }
   .category-card {
-    min-height: 145px;
+    min-height: 116px;
     padding: 18px 15px;
   }
   .category-card strong {
     font-size: 16px;
   }
-  .category-card small {
-    font-size: 8px;
-    line-height: 1.6;
-  }
   .category-icon {
     font-size: 27px;
     height: 42px;
   }
-  .category-arrow {
-    right: 13px;
-    font-size: 18px;
-  }
   .turn-strip > span:last-child {
-    font-size: 9px;
+    font-size: 12px;
     gap: 8px;
   }
   .turn-strip .pill {
-    font-size: 9px;
+    font-size: 12px;
     max-width: 62%;
     white-space: normal;
     overflow-wrap: anywhere;
@@ -1751,16 +1246,13 @@ button:not(:disabled):active {
   }
   .bet-choice {
     padding: 22px 16px;
-    min-height: 180px;
+    min-height: 146px;
   }
   .bet-choice strong {
     font-size: 20px;
   }
-  .bet-choice small {
-    font-size: 10px;
-  }
   .bet-choice.chosen b {
-    font-size: 8px;
+    font-size: 12px;
     right: 10px;
     top: 12px;
   }
@@ -1787,7 +1279,7 @@ button:not(:disabled):active {
     height: 30px;
   }
   .rank {
-    font-size: 10px;
+    font-size: 12px;
   }
   .leader-sips b {
     font-size: 21px;
@@ -1799,16 +1291,16 @@ button:not(:disabled):active {
     font-size: 23px;
   }
   .question-meta {
-    font-size: 10px;
+    font-size: 12px;
   }
   .settings-grid {
     gap: 17px 13px;
   }
   label {
-    font-size: 11px;
+    font-size: 14px;
   }
   select {
-    font-size: 12px;
+    font-size: 14px;
   }
   .toast {
     font-size: 12px;
@@ -1823,4 +1315,10 @@ button:not(:disabled):active {
     scroll-behavior: auto !important;
     transition: none !important;
   }
+}
+.lobby-layout {
+  grid-template-columns: 1fr;
+}
+.revealed-bets:empty {
+  display: none;
 }

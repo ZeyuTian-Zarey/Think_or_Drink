@@ -58,7 +58,7 @@ export function settingsOf(raw: Partial<Settings>): Settings {
     return Number(v);
   };
   return {
-    capacity: number(raw.capacity, 2, 10),
+    capacity: number(raw.capacity, 1, 10),
     rounds: number(raw.rounds, 1, 20),
     sipsPerCup: number(raw.sipsPerCup, 1, 30),
     answerSeconds: number(raw.answerSeconds, 0, 120),
