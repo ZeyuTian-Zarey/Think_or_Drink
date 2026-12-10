@@ -1,7 +1,11 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { Room, calculate, settingsOf } from "../server/game.js";
-import { demoQuestions, validateBank } from "../server/bank.js";
+import {
+  demoQuestions,
+  formalQuestions,
+  validateBank,
+} from "../server/bank.js";
 const settings = {
   capacity: 4,
   rounds: 1,
@@ -65,7 +69,7 @@ test("单人可开局，跳过下注并完成多轮答题和结算", () => {
   assert.equal(p.sips, 1);
   assert.equal(r.used.size, 2);
 });
-test("必须人齐并上线，由房主开局；空正式题库不能开局", () => {
+test("必须人齐并上线，由房主开局", () => {
   const r = new Room("123456", { ...settings, capacity: 2 });
   const p = r.add("甲");
   assert.throws(() => r.start(p.id));
@@ -75,7 +79,30 @@ test("必须人齐并上线，由房主开局；空正式题库不能开局", ()
   assert.throws(() => r.start(p.id));
   r.connection(q.id, true);
   r.update(p.id, { ...r.settings, mode: "formal" });
-  assert.throws(() => r.start(p.id), /暂无题目/);
+  r.start(p.id);
+  assert.equal(r.stage, "category");
+});
+test("正式题库的六个板块都能选，每个板块有 50 道不重复的题", () => {
+  const expected = [
+    "astronomy",
+    "chinese",
+    "computer",
+    "english",
+    "finance",
+    "history",
+  ];
+  const r = new Room("123456", { ...settings, capacity: 1, mode: "formal" });
+  const player = r.add("玩家");
+  r.start(player.id);
+  assert.deepEqual([...r.offered].sort(), expected);
+  assert.equal(formalQuestions.length, 300);
+  assert.equal(new Set(formalQuestions.map((q) => q.question)).size, 300);
+  for (const id of expected) {
+    const questions = formalQuestions.filter((q) => q.categoryId === id);
+    assert.equal(questions.length, 50, id);
+    for (const q of questions)
+      assert.equal(new Set(Object.values(q.options)).size, 4, q.id);
+  }
 });
 test("下注秘密保存，题目与答案在对应阶段之前不下发", () => {
   const r = setup();

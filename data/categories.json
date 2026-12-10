@@ -28,6 +28,20 @@
     "color": "#e7d886"
   },
   {
+    "id": "chinese",
+    "name": "语文",
+    "icon": "文",
+    "subtitle": "成语、诗词和标点的反转",
+    "color": "#e9adbc"
+  },
+  {
+    "id": "finance",
+    "name": "金融",
+    "icon": "¥",
+    "subtitle": "从生活账单到投资常识",
+    "color": "#a8d3a1"
+  },
+  {
     "id": "math",
     "name": "数学",
     "icon": "∑",

@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test";
-import { demoQuestions } from "../../server/bank";
+import { formalQuestions } from "../../server/bank";
 
 test("桌面与手机双玩家：完整对局、杯数换算、刷新恢复", async ({ browser }) => {
   const desktop = await browser.newContext({
@@ -20,6 +20,7 @@ test("桌面与手机双玩家：完整对局、杯数换算、刷新恢复", as
     await expect(
       host.getByRole("button", { name: "创建我的房间" }),
     ).toBeEnabled();
+    await expect(host.getByLabel("使用题库")).toHaveValue("formal");
     await host.screenshot({
       path: ".test-artifacts/home-desktop.png",
       fullPage: true,
@@ -54,6 +55,7 @@ test("桌面与手机双玩家：完整对局、杯数换算、刷新恢复", as
     await host.getByRole("button", { name: "人齐了，开始游戏" }).click();
     for (let turn = 0; turn < 2; turn++) {
       await expect(host.locator(".category-card").first()).toBeVisible();
+      await expect(host.locator(".category-card")).toHaveCount(6);
       const hostTurn =
         (await host.getByRole("heading", { name: "轮到你上场。" }).count()) > 0;
       const answerer = hostTurn ? host : guest;
@@ -63,7 +65,7 @@ test("桌面与手机双玩家：完整对局、杯数换算、刷新恢复", as
       await voter.getByRole("button", { name: /押答对/ }).click();
       await expect(answerer.locator(".question-title")).toBeVisible();
       const text = await answerer.locator(".question-title").innerText();
-      const q = demoQuestions.find((q) => q.question === text)!;
+      const q = formalQuestions.find((q) => q.question === text)!;
       const key =
         turn === 0
           ? ["A", "B", "C", "D"].find((k) => k !== q.answer)!

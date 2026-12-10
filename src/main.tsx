@@ -18,7 +18,7 @@ const defaults: Settings = {
   sipsPerCup: 5,
   answerSeconds: 30,
   betSeconds: 15,
-  mode: "demo",
+  mode: "formal",
 };
 const readIdentity = (): Identity | null => {
   try {
@@ -77,10 +77,10 @@ function SettingsFields({
               onChange({ ...value, mode: e.target.value as Settings["mode"] })
             }
           >
-            <option value="demo">演示题库 · 30 题</option>
             <option value="formal" disabled={!formalCount}>
-              正式题库 · {formalCount} 题
+              {formalCount ? `正式题库 · ${formalCount} 题` : "正式题库"}
             </option>
+            <option value="demo">演示题库 · 30 题</option>
           </select>
         </label>
       </div>
@@ -403,7 +403,16 @@ function App() {
                   />
                 </label>
               )}
-              <button className="primary wide" disabled={pending || !connected}>
+              <button
+                className="primary wide"
+                disabled={
+                  pending ||
+                  !connected ||
+                  (mode === "create" &&
+                    settings.mode === "formal" &&
+                    !formalCount)
+                }
+              >
                 {pending
                   ? "稍等一下…"
                   : mode === "create"

@@ -206,7 +206,7 @@ export class Room {
           this.bank.some((q) => q.categoryId === c.id && !this.used.has(q.id)),
         )
         .map((c) => c.id),
-    ).slice(0, 5);
+    );
     if (!this.offered.length) {
       this.stage = "finished";
       this.finishReason = "本局可用题目已全部用完";

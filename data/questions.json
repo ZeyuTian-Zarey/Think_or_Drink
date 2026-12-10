@@ -1,1 +1,3902 @@
-[]
+[
+  {
+    "id": "astronomy-001",
+    "categoryId": "astronomy",
+    "question": "在金星等一次日出到下一次日出，大概要等多久？",
+    "options": {
+      "A": "365 个地球日",
+      "B": "24 个地球时",
+      "C": "117 个地球日",
+      "D": "12 个地球日"
+    },
+    "answer": "C",
+    "explanation": "金星转得很慢，而且方向与多数行星相反；从地面看，太阳约每 117 个地球日升起一次。"
+  },
+  {
+    "id": "astronomy-002",
+    "categoryId": "astronomy",
+    "question": "哪颗行星的自转一圈比绕太阳一圈还久？",
+    "options": {
+      "A": "海王星",
+      "B": "金星",
+      "C": "火星",
+      "D": "木星"
+    },
+    "answer": "B",
+    "explanation": "金星相对远方恒星自转一次约 243 个地球日，公转一圈约 225 天。这里的自转周期不同于日出间隔。"
+  },
+  {
+    "id": "astronomy-003",
+    "categoryId": "astronomy",
+    "question": "你在月球上把羽毛和锤子一起放手，谁先落地？",
+    "options": {
+      "A": "羽毛会永远飘着",
+      "B": "锤子先到底",
+      "C": "几乎同时",
+      "D": "羽毛先到底"
+    },
+    "answer": "C",
+    "explanation": "月球几乎没有空气，两者受到的重力加速度相同。阿波罗 15 号宇航员真的演过这一幕。"
+  },
+  {
+    "id": "astronomy-004",
+    "categoryId": "astronomy",
+    "question": "同一只弹簧秤带到月球，站上去的读数会如何？",
+    "options": {
+      "A": "变成原来的六倍",
+      "B": "直接归零",
+      "C": "保持完全不变",
+      "D": "大约变成原来的六分之一"
+    },
+    "answer": "D",
+    "explanation": "月面重力约为地球的六分之一，体重变小，但你的质量没有变。"
+  },
+  {
+    "id": "astronomy-005",
+    "categoryId": "astronomy",
+    "question": "如果太阳的光现在突然消失，地球大约多久后才看到变化？",
+    "options": {
+      "A": "8 分钟",
+      "B": "8 秒",
+      "C": "8 小时",
+      "D": "8 天"
+    },
+    "answer": "A",
+    "explanation": "太阳光跑完约 1.5 亿千米需要 8 分多钟。抬头看到的是几分钟前的太阳。"
+  },
+  {
+    "id": "astronomy-006",
+    "categoryId": "astronomy",
+    "question": "我们看到距离 100 光年的恒星，是它什么时候的样子？",
+    "options": {
+      "A": "约 100 天前",
+      "B": "此时此刻",
+      "C": "约 100 年后",
+      "D": "约 100 年前"
+    },
+    "answer": "D",
+    "explanation": "光年是光一年走的距离。遥远的星空也是一封封迟到的信。"
+  },
+  {
+    "id": "astronomy-007",
+    "categoryId": "astronomy",
+    "question": "哪种现象让地面上的你有机会在火星看到蓝色的日落？",
+    "options": {
+      "A": "火星尘埃散射阳光",
+      "B": "火星有一颗蓝色的太阳",
+      "C": "火星磁场把光变蓝",
+      "D": "火星天空布满海洋"
+    },
+    "answer": "A",
+    "explanation": "细小尘埃让太阳附近的蓝光更突出，远离太阳的天空仍可能发红。"
+  },
+  {
+    "id": "astronomy-008",
+    "categoryId": "astronomy",
+    "question": "火星上有座约 22 千米高的巨型火山，叫什么？",
+    "options": {
+      "A": "珠穆朗玛峰",
+      "B": "冒纳罗亚火山",
+      "C": "奥林帕斯山",
+      "D": "维苏威火山"
+    },
+    "answer": "C",
+    "explanation": "奥林帕斯山是一座盾状火山，从火星基准面算起约高 22 千米。"
+  },
+  {
+    "id": "astronomy-009",
+    "categoryId": "astronomy",
+    "question": "站在月球正面，如果看见地球几乎全亮，地球上此时接近什么月相？",
+    "options": {
+      "A": "新月",
+      "B": "满月",
+      "C": "下弦月",
+      "D": "上弦月"
+    },
+    "answer": "A",
+    "explanation": "地球和月球互相看见的照明相位大致互补。满地球出现在地球上接近新月的时候。"
+  },
+  {
+    "id": "astronomy-010",
+    "categoryId": "astronomy",
+    "question": "为什么我们在地球上一直主要看见月球同一面？",
+    "options": {
+      "A": "月球另一面不反光",
+      "B": "月球自转和绕地公转周期相同",
+      "C": "地球的影子总盖住另一面",
+      "D": "月球从不自转"
+    },
+    "answer": "B",
+    "explanation": "月球每绕地球一圈，也自转一圈。绕着朋友走一圈并始终面向他，就能模拟。"
+  },
+  {
+    "id": "astronomy-011",
+    "categoryId": "astronomy",
+    "question": "月球背面一定永远黑吗？",
+    "options": {
+      "A": "不一定，它同样有昼夜",
+      "B": "永远黑，因为没有太阳",
+      "C": "只有月食时才亮",
+      "D": "只能被地球反光照亮"
+    },
+    "answer": "A",
+    "explanation": "“背面”指背向地球，并不是背向太阳。月球背面也会经历阳光和黑夜。"
+  },
+  {
+    "id": "astronomy-012",
+    "categoryId": "astronomy",
+    "question": "冬天来了，北半球变冷的主要原因是什么？",
+    "options": {
+      "A": "太阳冬天变暗",
+      "B": "地球自转在冬天更慢",
+      "C": "地轴倾斜让太阳照得更斜、白天更短",
+      "D": "地球在冬天一定最远离太阳"
+    },
+    "answer": "C",
+    "explanation": "地球绕太阳时轴向大致保持不变，冬季阳光更斜，照射时间也更短。"
+  },
+  {
+    "id": "astronomy-013",
+    "categoryId": "astronomy",
+    "question": "地球一年中通常在什么时候离太阳最近？",
+    "options": {
+      "A": "1 月初",
+      "B": "4 月初",
+      "C": "10 月初",
+      "D": "7 月初"
+    },
+    "answer": "A",
+    "explanation": "近日点一般发生在 1 月初。北半球此时是冬天，提醒我们季节主要由地轴倾斜决定。"
+  },
+  {
+    "id": "astronomy-014",
+    "categoryId": "astronomy",
+    "question": "日全食时，是谁在太空里“挡镜头”？",
+    "options": {
+      "A": "地球",
+      "B": "金星",
+      "C": "月球",
+      "D": "太阳自己的黑子"
+    },
+    "answer": "C",
+    "explanation": "月球走到太阳与地球之间，影子扫过地面，影子中央的人才有机会看到日全食。"
+  },
+  {
+    "id": "astronomy-015",
+    "categoryId": "astronomy",
+    "question": "月全食时，月球呈暗红色的主要原因是什么？",
+    "options": {
+      "A": "月球正面正在喷发",
+      "B": "月球被太阳烤红了",
+      "C": "月球反射火星红光",
+      "D": "部分阳光经地球大气折射到月面"
+    },
+    "answer": "D",
+    "explanation": "地球大气滤掉较多短波光，偏红的光绕进地影，像全世界的日出日落照到月亮上。"
+  },
+  {
+    "id": "astronomy-016",
+    "categoryId": "astronomy",
+    "question": "每个月都有新月和满月，为什么日食和月食没有每月上演？",
+    "options": {
+      "A": "地球每天转得太快",
+      "B": "太阳每月只亮半个月",
+      "C": "日月距离每月增大一倍",
+      "D": "月球轨道面与地球公转轨道面有倾角"
+    },
+    "answer": "D",
+    "explanation": "日月通常从彼此影子的上方或下方掠过，靠近两个轨道平面交点才有机会成食。"
+  },
+  {
+    "id": "astronomy-017",
+    "categoryId": "astronomy",
+    "question": "土星环不是一张硬盘，它主要由什么组成？",
+    "options": {
+      "A": "浓稠的液态氢",
+      "B": "许多冰块和少量岩质颗粒",
+      "C": "连续的一整块金属",
+      "D": "一群发光的小卫星"
+    },
+    "answer": "B",
+    "explanation": "土星环由大量独立绕土星运行的颗粒组成，冰为主，细到尘粒、粗到大块。"
+  },
+  {
+    "id": "astronomy-018",
+    "categoryId": "astronomy",
+    "question": "哪颗行星的自转轴倾斜得最像“躺着打滚”？",
+    "options": {
+      "A": "木星",
+      "B": "水星",
+      "C": "海王星",
+      "D": "天王星"
+    },
+    "answer": "D",
+    "explanation": "天王星的自转轴倾角约 98 度；从侧面看，它几乎是横躺着绕太阳公转。"
+  },
+  {
+    "id": "astronomy-019",
+    "categoryId": "astronomy",
+    "question": "木星的大红斑到底是什么？",
+    "options": {
+      "A": "一片裸露的陆地",
+      "B": "一个巨大的风暴",
+      "C": "一座红色火山",
+      "D": "绕木星飞的一颗月亮"
+    },
+    "answer": "B",
+    "explanation": "大红斑是持续很久的高压风暴，大小随时间变化，并不是固体地貌。"
+  },
+  {
+    "id": "astronomy-020",
+    "categoryId": "astronomy",
+    "question": "土星的平均密度甚至比水小。哪条描述最准确？",
+    "options": {
+      "A": "它的光环能吸走水",
+      "B": "它的每一处都比水轻",
+      "C": "它的平均密度小于液态水",
+      "D": "它的核心是一整块浮冰"
+    },
+    "answer": "C",
+    "explanation": "平均密度是总质量除以总体积，局部可以很致密。“把土星放浴缸里”只是比喻。"
+  },
+  {
+    "id": "astronomy-021",
+    "categoryId": "astronomy",
+    "question": "在水星上，每过多少个“水星年”才迎来下一次日出？",
+    "options": {
+      "A": "大约半个水星年",
+      "B": "大约两个水星年",
+      "C": "大约四个水星年",
+      "D": "大约一个水星年"
+    },
+    "answer": "B",
+    "explanation": "水星公转周期约 88 个地球日。它每公转两圈相对恒星转三圈，因此两次日出相隔约 176 个地球日。"
+  },
+  {
+    "id": "astronomy-022",
+    "categoryId": "astronomy",
+    "question": "太阳系里被称作“小行星带”的主要区域位于哪里？",
+    "options": {
+      "A": "木星和土星之间",
+      "B": "地球和金星之间",
+      "C": "海王星之外",
+      "D": "火星和木星之间"
+    },
+    "answer": "D",
+    "explanation": "典型小行星绕太阳运行在火星与木星之间。海王星外的大范围小天体区域是另一回事。"
+  },
+  {
+    "id": "astronomy-023",
+    "categoryId": "astronomy",
+    "question": "彗星的离子尾大致朝哪个方向？",
+    "options": {
+      "A": "指向太阳",
+      "B": "背离太阳",
+      "C": "永远拖在飞行方向正后方",
+      "D": "指向最近的行星"
+    },
+    "answer": "B",
+    "explanation": "太阳风把带电粒子吹向背日方向。彗星往外飞时，离子尾甚至可以跑到“前头”。"
+  },
+  {
+    "id": "astronomy-024",
+    "categoryId": "astronomy",
+    "question": "流星从夜空划过时，通常发生了什么？",
+    "options": {
+      "A": "一颗恒星从天空掉下来",
+      "B": "月面岩浆沿天空流动",
+      "C": "小天体高速进入大气并使周围气体发光",
+      "D": "人造卫星突然打开了探照灯"
+    },
+    "answer": "C",
+    "explanation": "高速闯入大气会激发和加热气体，出现短暂亮迹。落到地面的残块才叫陨石。"
+  },
+  {
+    "id": "astronomy-025",
+    "categoryId": "astronomy",
+    "question": "拍英仙座流星雨，名字中的“英仙座”代表什么？",
+    "options": {
+      "A": "流星看起来从那一方向散开",
+      "B": "碎片真的从英仙座恒星飞来",
+      "C": "英仙座在当晚离地球最近",
+      "D": "流星只出现在英仙座内部"
+    },
+    "answer": "A",
+    "explanation": "流星群轨迹大体平行，透视上却像道路在远处会合；这个点叫辐射点。"
+  },
+  {
+    "id": "astronomy-026",
+    "categoryId": "astronomy",
+    "question": "用望远镜看就像缺了一角的小月亮，哪颗行星会显示从细弯到近满的相位变化？",
+    "options": {
+      "A": "金星",
+      "B": "土星",
+      "C": "木星",
+      "D": "天王星"
+    },
+    "answer": "A",
+    "explanation": "金星在地球轨道内侧，我们会从不同角度看见它被太阳照亮的半球。"
+  },
+  {
+    "id": "astronomy-027",
+    "categoryId": "astronomy",
+    "question": "月球刚升起时看起来比头顶的月亮大，主要是什么现象？",
+    "options": {
+      "A": "月球在一小时内近了一半",
+      "B": "视觉错觉",
+      "C": "月球半径真的变大",
+      "D": "地球磁场把月球拉长"
+    },
+    "answer": "B",
+    "explanation": "地平线附近的场景会影响大脑对大小的判断；照片用相同焦距比较，变化远没有主观感受夸张。"
+  },
+  {
+    "id": "astronomy-028",
+    "categoryId": "astronomy",
+    "question": "为什么恒星比行星更容易“眨眼”？",
+    "options": {
+      "A": "行星会主动抵消所有大气抖动",
+      "B": "大气扰动对近似点源的光影响更明显",
+      "C": "恒星在有规律地关灯",
+      "D": "恒星旁都有卫星定期挡光"
+    },
+    "answer": "B",
+    "explanation": "恒星视直径很小，大气折射变化容易让亮度抖动；行星小圆盘上各点的影响会部分抵消。"
+  },
+  {
+    "id": "astronomy-029",
+    "categoryId": "astronomy",
+    "question": "如果宇航员在月面喊话，同伴主要靠什么听见？",
+    "options": {
+      "A": "两人宇航服互相反光",
+      "B": "无线电耳机",
+      "C": "月球空气里的声波",
+      "D": "脚下月尘传话"
+    },
+    "answer": "B",
+    "explanation": "空气里传播声音需要介质。在近乎真空的环境，宇航员把声音转换成无线电信号。"
+  },
+  {
+    "id": "astronomy-030",
+    "categoryId": "astronomy",
+    "question": "国际空间站里的宇航员为什么飘起来了？",
+    "options": {
+      "A": "空间站里一直向上吹风",
+      "B": "那里完全没有地球引力",
+      "C": "宇航服会产生反重力",
+      "D": "人和空间站一起绕地球自由落体"
+    },
+    "answer": "D",
+    "explanation": "空间站仍受很强的地球引力。它一直在下落，同时横向速度又让它不断错开地面。"
+  },
+  {
+    "id": "astronomy-031",
+    "categoryId": "astronomy",
+    "question": "在太空失重环境从袋子挤出一滴水，它通常会更像什么？",
+    "options": {
+      "A": "一张平纸",
+      "B": "一根细长直线",
+      "C": "一块固定的立方体",
+      "D": "一颗球"
+    },
+    "answer": "D",
+    "explanation": "表面张力倾向于缩小表面积；不被重力明显压扁时，自由水滴趋向球形。"
+  },
+  {
+    "id": "astronomy-032",
+    "categoryId": "astronomy",
+    "question": "哪一项描述的是黑洞的“事件视界”？",
+    "options": {
+      "A": "黑洞周围所有恒星的轨道",
+      "B": "黑洞表面一层黑色固体",
+      "C": "恒星核聚变刚开始的位置",
+      "D": "越过后连光也无法逃向外界的边界"
+    },
+    "answer": "D",
+    "explanation": "事件视界是一条因果边界。望远镜照片里的亮环来自附近物质与光的传播，并不是黑洞表面。"
+  },
+  {
+    "id": "astronomy-033",
+    "categoryId": "astronomy",
+    "question": "如果把太阳假想成同样质量的黑洞，只谈远处引力，地球轨道会怎样？",
+    "options": {
+      "A": "立刻变成直线",
+      "B": "公转周期自动减半",
+      "C": "不会因为这一替换立刻改变",
+      "D": "马上被吸进去"
+    },
+    "answer": "C",
+    "explanation": "对外部的近似球对称引力，质量是关键。太阳消失的光和热才会带来另一场大麻烦。"
+  },
+  {
+    "id": "astronomy-034",
+    "categoryId": "astronomy",
+    "question": "首张公开的黑洞阴影图像拍的是哪一个？",
+    "options": {
+      "A": "太阳系中心的黑洞",
+      "B": "银河系中心的黑洞",
+      "C": "M87 星系中心的黑洞",
+      "D": "距离地球最近的白矮星"
+    },
+    "answer": "C",
+    "explanation": "事件视界望远镜在 2019 年公布 M87 的图像，银河系中心人马座 A* 的图像在 2022 年公布。"
+  },
+  {
+    "id": "astronomy-035",
+    "categoryId": "astronomy",
+    "question": "离太阳最近的已知恒星是哪一颗？",
+    "options": {
+      "A": "比邻星",
+      "B": "北极星",
+      "C": "天狼星",
+      "D": "织女星"
+    },
+    "answer": "A",
+    "explanation": "比邻星在半人马座三星系统里，距我们约 4.24 光年；它可没有天狼星那么显眼。"
+  },
+  {
+    "id": "astronomy-036",
+    "categoryId": "astronomy",
+    "question": "夜空里看起来最亮的恒星是哪颗，不算太阳？",
+    "options": {
+      "A": "天狼星",
+      "B": "织女星",
+      "C": "北极星",
+      "D": "参宿四"
+    },
+    "answer": "A",
+    "explanation": "肉眼看到的视亮度同时受恒星本身亮度和距离影响。天狼星在地球夜空最亮。"
+  },
+  {
+    "id": "astronomy-037",
+    "categoryId": "astronomy",
+    "question": "为什么北极星一晚看起来几乎不动？",
+    "options": {
+      "A": "它在北天极附近",
+      "B": "它每晚沿银河绕地球一圈",
+      "C": "它是天空中心并且不发光",
+      "D": "它与地球固定在同一个位置"
+    },
+    "answer": "A",
+    "explanation": "地球转动的轴指向北天极附近，北极星很接近这个点，所以画出的圆很小。"
+  },
+  {
+    "id": "astronomy-038",
+    "categoryId": "astronomy",
+    "question": "从上海一路向北旅行，北极星一般会看起来怎样？",
+    "options": {
+      "A": "不断变红并变大",
+      "B": "向南方地平线下沉",
+      "C": "在北方天空升得更高",
+      "D": "高度基本不变"
+    },
+    "answer": "C",
+    "explanation": "北天极的地平高度约等于当地纬度。走得越北，北极星通常看起来越高。"
+  },
+  {
+    "id": "astronomy-039",
+    "categoryId": "astronomy",
+    "question": "看见银河那条发白的带子，本质上是在看什么？",
+    "options": {
+      "A": "地球大气的发光环",
+      "B": "银河系盘面方向上密集的星光和尘埃",
+      "C": "太阳系所有彗星的尾巴",
+      "D": "银河系外一整条独立星系"
+    },
+    "answer": "B",
+    "explanation": "我们就在银河盘里，沿盘面看能望见更多恒星；深色缝隙多是挡光的尘埃。"
+  },
+  {
+    "id": "astronomy-040",
+    "categoryId": "astronomy",
+    "question": "仙女座星系的光飞到这里用了多少年量级？",
+    "options": {
+      "A": "大约 25 亿年",
+      "B": "大约 250 万年",
+      "C": "大约 2.5 万年",
+      "D": "大约 250 年"
+    },
+    "answer": "B",
+    "explanation": "仙女座约距我们 250 万光年。目光落在它身上时，看到的是远早于现代人出现的景象。"
+  },
+  {
+    "id": "astronomy-041",
+    "categoryId": "astronomy",
+    "question": "恒星原本该有的谱线整体向红端移动。直观来说是怎样的变化？",
+    "options": {
+      "A": "观测到的波长变长",
+      "B": "所有可见光都消失",
+      "C": "光速必然变慢",
+      "D": "观测到的波长变短"
+    },
+    "answer": "A",
+    "explanation": "红移是谱线移向更长波长，不是说每个红移天体肉眼看起来都红。"
+  },
+  {
+    "id": "astronomy-042",
+    "categoryId": "astronomy",
+    "question": "太阳怎么长期发光发热？",
+    "options": {
+      "A": "核心的核聚变",
+      "B": "来自地球反射的光",
+      "C": "表面的木炭燃烧",
+      "D": "靠磁铁不断摩擦"
+    },
+    "answer": "A",
+    "explanation": "太阳核心把氢转变成氦，反应中一小部分质量转化为能量。"
+  },
+  {
+    "id": "astronomy-043",
+    "categoryId": "astronomy",
+    "question": "太阳将来结束稳定发光阶段后，通常会留下什么？",
+    "options": {
+      "A": "中子星",
+      "B": "恒星级黑洞",
+      "C": "一颗新木星",
+      "D": "白矮星"
+    },
+    "answer": "D",
+    "explanation": "太阳质量不足以走典型的大质量恒星核心坍缩路线。红巨星后，剩余核心将成为白矮星。"
+  },
+  {
+    "id": "astronomy-044",
+    "categoryId": "astronomy",
+    "question": "脉冲星的信号为什么像灯塔一样一闪一闪？",
+    "options": {
+      "A": "它由两颗太阳交替遮住",
+      "B": "它只有在夜晚才发光",
+      "C": "高速自转让辐射束反复扫过我们",
+      "D": "它每闪一次都会爆炸一次"
+    },
+    "answer": "C",
+    "explanation": "许多脉冲星是旋转的中子星；只有波束朝向我们时，信号才特别明显。"
+  },
+  {
+    "id": "astronomy-045",
+    "categoryId": "astronomy",
+    "question": "八大行星里，哪颗行星天然卫星数量是零？",
+    "options": {
+      "A": "地球",
+      "B": "海王星",
+      "C": "火星",
+      "D": "金星"
+    },
+    "answer": "D",
+    "explanation": "金星和水星都没有天然卫星。火星有两颗，海王星也有多颗。"
+  },
+  {
+    "id": "astronomy-046",
+    "categoryId": "astronomy",
+    "question": "冥王星被重新归为矮行星，关键差别是哪项？",
+    "options": {
+      "A": "冥王星不绕太阳转",
+      "B": "冥王星没有卫星",
+      "C": "冥王星不是近球形",
+      "D": "没有清除其公转轨道附近的其他天体"
+    },
+    "answer": "D",
+    "explanation": "它仍绕太阳运行，也近似球形；但没有在轨道邻域取得行星定义所要求的引力主导地位。"
+  },
+  {
+    "id": "astronomy-047",
+    "categoryId": "astronomy",
+    "question": "地球同步轨道的周期约为一天。什么样的同步轨道能让卫星固定在天空同一点？",
+    "options": {
+      "A": "赤道上空顺行的圆轨道",
+      "B": "穿过南北两极的圆轨道",
+      "C": "贴着地球表面绕的圆轨道",
+      "D": "以太阳为中心的椭圆轨道"
+    },
+    "answer": "A",
+    "explanation": "地球静止卫星是同步卫星的特例，需要顺着地球转、位于赤道平面且轨道接近圆形。"
+  },
+  {
+    "id": "astronomy-048",
+    "categoryId": "astronomy",
+    "question": "韦布望远镜为什么要躲在大遮阳板后面？",
+    "options": {
+      "A": "靠遮阳板直接放大图像",
+      "B": "遮住热源，保持仪器够冷",
+      "C": "给太阳能板挡住所有阳光",
+      "D": "防止拍到可见光里的恒星"
+    },
+    "answer": "B",
+    "explanation": "韦布观察红外光。如果望远镜自己太暖，就像拿一盏开着的灯找外界暗光。"
+  },
+  {
+    "id": "astronomy-049",
+    "categoryId": "astronomy",
+    "question": "找系外行星时，“凌星法”观察的是什么变化？",
+    "options": {
+      "A": "行星总把恒星的颜色变蓝",
+      "B": "行星经过恒星前方时星光略变暗",
+      "C": "恒星每次经过行星都会变亮",
+      "D": "行星和地球发生无线电通话"
+    },
+    "answer": "B",
+    "explanation": "行星定期挡住一点星光。亮度下降重复出现，可以帮助推断轨道周期和行星大小。"
+  },
+  {
+    "id": "astronomy-050",
+    "categoryId": "astronomy",
+    "question": "“宇宙微波背景”主要是哪段历史留下的光？",
+    "options": {
+      "A": "地球形成大气的那一刻",
+      "B": "银河系第一次和别的星系相撞时",
+      "C": "早期宇宙冷却到光能自由传播时",
+      "D": "第一颗恒星刚点亮时"
+    },
+    "answer": "C",
+    "explanation": "宇宙大约 38 万岁时变得对光透明。这些早期的光被宇宙膨胀拉长，现在主要落在微波波段。"
+  },
+  {
+    "id": "english-001",
+    "categoryId": "english",
+    "question": "朋友上台表演前，你说 “Break a leg!” 是什么意思？",
+    "options": {
+      "A": "请他表演劈叉",
+      "B": "祝你演出顺利",
+      "C": "让他提前退场",
+      "D": "提醒他小心楼梯"
+    },
+    "answer": "B",
+    "explanation": "这是剧场里常见的祝福。越像咒人倒霉，实际越是在给人加油。"
+  },
+  {
+    "id": "english-002",
+    "categoryId": "english",
+    "question": "群里有人说 “I’m down for pizza.” 他对披萨什么态度？",
+    "options": {
+      "A": "已经吃撑了",
+      "B": "觉得吃披萨很丢脸",
+      "C": "愿意一起吃",
+      "D": "只想把披萨扔掉"
+    },
+    "answer": "C",
+    "explanation": "口语里 be down for something 表示愿意参与。down 单独使用时才能按别的语境理解。"
+  },
+  {
+    "id": "english-003",
+    "categoryId": "english",
+    "question": "“Can you give me a hand with this box?” 他要的是？",
+    "options": {
+      "A": "量一量箱子的宽度",
+      "B": "一起鼓掌",
+      "C": "帮忙搬箱子",
+      "D": "在箱上签名"
+    },
+    "answer": "C",
+    "explanation": "give someone a hand 在这个语境里是搭把手。给演出者 a big hand 才常指热烈鼓掌。"
+  },
+  {
+    "id": "english-004",
+    "categoryId": "english",
+    "question": "“I’m under the weather today.” 最合适的翻译是？",
+    "options": {
+      "A": "我今天心情特别激动",
+      "B": "我今天要看天气预报",
+      "C": "我今天被雨淋湿了",
+      "D": "我今天身体有点不舒服"
+    },
+    "answer": "D",
+    "explanation": "under the weather 是感觉身体不适的委婉说法，没提具体天气。"
+  },
+  {
+    "id": "english-005",
+    "categoryId": "english",
+    "question": "聚餐结束时有人说 “Let’s call it a night.” 接下来通常做什么？",
+    "options": {
+      "A": "今天到此为止",
+      "B": "现在开始第二轮",
+      "C": "给餐厅打电话",
+      "D": "把灯都关掉再吃"
+    },
+    "answer": "A",
+    "explanation": "call it a night 指结束今晚的活动。白天收工则常说 call it a day。"
+  },
+  {
+    "id": "english-006",
+    "categoryId": "english",
+    "question": "你问聚餐订哪家店，朋友答 “It’s up in the air.” 意思是？",
+    "options": {
+      "A": "需要飞去吃",
+      "B": "已经订不到了",
+      "C": "餐厅在顶楼",
+      "D": "还没定下来"
+    },
+    "answer": "D",
+    "explanation": "up in the air 描述没有确定的计划或决定。"
+  },
+  {
+    "id": "english-007",
+    "categoryId": "english",
+    "question": "朋友知道八卦，你说 “Spill the beans!” 你想听什么？",
+    "options": {
+      "A": "把锅里豆子倒掉",
+      "B": "把秘密说出来",
+      "C": "解释为什么没来",
+      "D": "讲讲豆子怎么做"
+    },
+    "answer": "B",
+    "explanation": "spill the beans 指走漏或说出秘密，这里是在催人爆料。"
+  },
+  {
+    "id": "english-008",
+    "categoryId": "english",
+    "question": "医生说 “Let’s see how it goes.” 这句话更像哪句？",
+    "options": {
+      "A": "我保证一切都会好",
+      "B": "先看看情况再说",
+      "C": "请你以后不要再来",
+      "D": "我们现在直接出发"
+    },
+    "answer": "B",
+    "explanation": "see how it goes 表示先观察进展，之后再决定下一步。"
+  },
+  {
+    "id": "english-009",
+    "categoryId": "english",
+    "question": "推理小说里，侦探说那把伞只是 “a red herring”。伞起什么作用？",
+    "options": {
+      "A": "给凶手藏起证据",
+      "B": "揭示真正的决定性证据",
+      "C": "把人引向错误线索",
+      "D": "说明案件已经结案"
+    },
+    "answer": "C",
+    "explanation": "red herring 是误导人的线索，侦探小说中专门用来骗观众押错人。"
+  },
+  {
+    "id": "english-010",
+    "categoryId": "english",
+    "question": "“Sorry, I got cold feet before the interview.” 发生了什么？",
+    "options": {
+      "A": "面试官让他光脚",
+      "B": "他在等暖气修好",
+      "C": "临场紧张，打起退堂鼓",
+      "D": "面试时鞋子进水"
+    },
+    "answer": "C",
+    "explanation": "get cold feet 表示因为紧张或害怕而动摇，特别常见于临做某件事前。"
+  },
+  {
+    "id": "english-011",
+    "categoryId": "english",
+    "question": "同事说 “Can I take a rain check?” 是在说什么？",
+    "options": {
+      "A": "能不能发我天气截图",
+      "B": "这次来不了，改天可以吗",
+      "C": "能不能先替我结账",
+      "D": "现在就去，别再等了"
+    },
+    "answer": "B",
+    "explanation": "take a rain check 是礼貌地延期接受邀约，不要求当天真的下雨。"
+  },
+  {
+    "id": "english-012",
+    "categoryId": "english",
+    "question": "“Let’s play it by ear.” 朋友打算怎么安排行程？",
+    "options": {
+      "A": "到时候看情况",
+      "B": "把行程录成语音",
+      "C": "只选有音乐演出的地方",
+      "D": "提前一分钟都排好"
+    },
+    "answer": "A",
+    "explanation": "play it by ear 指不按事先定好的计划行动，到时再灵活决定。"
+  },
+  {
+    "id": "english-013",
+    "categoryId": "english",
+    "question": "“She beat me to the punch.” 对方做了什么？",
+    "options": {
+      "A": "决定和我打一架",
+      "B": "抢在我前面做了",
+      "C": "替我取消了预订",
+      "D": "逼我放弃自己的主意"
+    },
+    "answer": "B",
+    "explanation": "beat someone to the punch 表示先行动，实际用法可以完全和拳击无关。"
+  },
+  {
+    "id": "english-014",
+    "categoryId": "english",
+    "question": "朋友说新桌游 “is a piece of cake”。他在评价什么？",
+    "options": {
+      "A": "需要大家分着买",
+      "B": "定价有点贵",
+      "C": "只适合在生日玩",
+      "D": "很容易上手"
+    },
+    "answer": "D",
+    "explanation": "a piece of cake 指轻而易举。可以买蛋糕庆祝，但这句话和吃蛋糕没关系。"
+  },
+  {
+    "id": "english-015",
+    "categoryId": "english",
+    "question": "“The last bus leaves in five minutes. We’d better hit the road.” 现在该干什么？",
+    "options": {
+      "A": "买下一班车的票",
+      "B": "赶紧出发",
+      "C": "捶一下马路",
+      "D": "打电话投诉公交"
+    },
+    "answer": "B",
+    "explanation": "hit the road 指启程或出发。we’d better 在这里是在催大家行动。"
+  },
+  {
+    "id": "english-016",
+    "categoryId": "english",
+    "question": "“The new menu is on the house tonight.” 账单怎么处理？",
+    "options": {
+      "A": "得由房主垫付",
+      "B": "只能在家点餐",
+      "C": "店家请客",
+      "D": "要加一份房费"
+    },
+    "answer": "C",
+    "explanation": "餐饮场景中，on the house 表示由店家免费提供。"
+  },
+  {
+    "id": "english-017",
+    "categoryId": "english",
+    "question": "“We’re in the same boat.” 如何理解这句话？",
+    "options": {
+      "A": "咱俩都住在船上",
+      "B": "我们即将各奔东西",
+      "C": "咱俩处境一样",
+      "D": "你抢走我的位置"
+    },
+    "answer": "C",
+    "explanation": "same boat 是面临同样处境，尤其是遇到同一种麻烦。"
+  },
+  {
+    "id": "english-018",
+    "categoryId": "english",
+    "question": "“You nailed it!” 对方最可能是在？",
+    "options": {
+      "A": "提醒你漏了最后一步",
+      "B": "暗示你弄坏了东西",
+      "C": "夸你做对了",
+      "D": "说你把钉子敲歪了"
+    },
+    "answer": "C",
+    "explanation": "nail it 的口语用法是做得非常到位，可以夸演讲、表演或答题。"
+  },
+  {
+    "id": "english-019",
+    "categoryId": "english",
+    "question": "“Stop beating around the bush.” 对方希望你怎么说？",
+    "options": {
+      "A": "别绕弯子，直说",
+      "B": "只用是或否回答",
+      "C": "别重复同一句话",
+      "D": "别说得太大声"
+    },
+    "answer": "A",
+    "explanation": "beat around the bush 是回避正题、拐弯抹角，不要求回答必须多短。"
+  },
+  {
+    "id": "english-020",
+    "categoryId": "english",
+    "question": "“She’s pulling your leg.” 朋友正在做什么？",
+    "options": {
+      "A": "帮你做拉伸",
+      "B": "逗你玩",
+      "C": "拽你不让走",
+      "D": "拉你去站队"
+    },
+    "answer": "B",
+    "explanation": "pull someone’s leg 表示开玩笑或故意逗对方，不一定是带恶意的欺骗。"
+  },
+  {
+    "id": "english-021",
+    "categoryId": "english",
+    "question": "朋友发来 “I second that.” 他是在计时吗？",
+    "options": {
+      "A": "是，他只给你一秒",
+      "B": "不是，他赞同前面的意见",
+      "C": "是，他想当第二个发言",
+      "D": "不是，他投了反对票"
+    },
+    "answer": "B",
+    "explanation": "second 也能作动词，表示附议、支持刚说过的提议。"
+  },
+  {
+    "id": "english-022",
+    "categoryId": "english",
+    "question": "“The plot thickens.” 侦探发现新线索后，这句话表示什么？",
+    "options": {
+      "A": "故事的字数增加了",
+      "B": "侦探准备把文件烧掉",
+      "C": "事情变得更复杂了",
+      "D": "案件已经毫无疑问"
+    },
+    "answer": "C",
+    "explanation": "情节出现新发展，事情更扑朔迷离。日常也可半开玩笑用于八卦。"
+  },
+  {
+    "id": "english-023",
+    "categoryId": "english",
+    "question": "“Don’t judge a book by its cover.” 更像哪句中文？",
+    "options": {
+      "A": "书到用时方恨少",
+      "B": "书读百遍，其义自见",
+      "C": "开卷有益",
+      "D": "不要以貌取人"
+    },
+    "answer": "D",
+    "explanation": "封面是比喻。不要仅凭外表判断一个人或一件事。"
+  },
+  {
+    "id": "english-024",
+    "categoryId": "english",
+    "question": "“He hit the nail on the head.” 刚才那句话说得怎么样？",
+    "options": {
+      "A": "逻辑完全错了",
+      "B": "字数太多",
+      "C": "正中要害",
+      "D": "语气太轻"
+    },
+    "answer": "C",
+    "explanation": "字面上是敲中钉头，比喻把问题或原因说得非常准确。"
+  },
+  {
+    "id": "english-025",
+    "categoryId": "english",
+    "question": "英语母语者说 “That’s not my cup of tea.” 他想表达什么？",
+    "options": {
+      "A": "我对那不太感兴趣",
+      "B": "我特别想试试",
+      "C": "我的杯子放错了",
+      "D": "我只喝咖啡"
+    },
+    "answer": "A",
+    "explanation": "not my cup of tea 表示不合口味或不合兴趣，常用于委婉拒绝。"
+  },
+  {
+    "id": "english-026",
+    "categoryId": "english",
+    "question": "电影里服务员问 “Still or sparkling?” 你想要普通无气水，该选？",
+    "options": {
+      "A": "Still",
+      "B": "Shiny",
+      "C": "Flat out",
+      "D": "Sparkling"
+    },
+    "answer": "A",
+    "explanation": "still water 是不含气泡的水，sparkling water 是气泡水。"
+  },
+  {
+    "id": "english-027",
+    "categoryId": "english",
+    "question": "“Could we get the check?” 在美国餐馆通常是要？",
+    "options": {
+      "A": "外卖盒",
+      "B": "菜单",
+      "C": "排队号码",
+      "D": "账单"
+    },
+    "answer": "D",
+    "explanation": "美式英语常用 check 表示餐馆账单，英式英语更常说 bill。"
+  },
+  {
+    "id": "english-028",
+    "categoryId": "english",
+    "question": "“Let’s split the bill.” 一起吃饭后要做什么？",
+    "options": {
+      "A": "分摊账单",
+      "B": "把账单撕碎免单",
+      "C": "留到下次再付",
+      "D": "让餐厅打对折"
+    },
+    "answer": "A",
+    "explanation": "split the bill 指共同分担费用。是否按人数平均可以再商量。"
+  },
+  {
+    "id": "english-029",
+    "categoryId": "english",
+    "question": "标签写 “flammable”。它和 “inflammable” 的关系是什么？",
+    "options": {
+      "A": "前者有毒、后者无毒",
+      "B": "两者都表示易燃",
+      "C": "前者易燃、后者不燃",
+      "D": "两者都表示不可燃"
+    },
+    "answer": "B",
+    "explanation": "inflammable 不是 not flammable。要明确说不易燃，可以用 non-flammable。"
+  },
+  {
+    "id": "english-030",
+    "categoryId": "english",
+    "question": "英语里的 “actual” 通常表示什么？",
+    "options": {
+      "A": "当前的",
+      "B": "实际的",
+      "C": "未来的",
+      "D": "合适的"
+    },
+    "answer": "B",
+    "explanation": "actual 强调实际情况，与想象或预计相对；当前的常用 current。"
+  },
+  {
+    "id": "english-031",
+    "categoryId": "english",
+    "question": "“Eventually, we found the keys.” 他们什么时候找到钥匙？",
+    "options": {
+      "A": "到现在还没找到",
+      "B": "也许找到了",
+      "C": "刚开始就找到了",
+      "D": "最后终于找到了"
+    },
+    "answer": "D",
+    "explanation": "eventually 是最终，常暗示中间花过时间或费过周折。"
+  },
+  {
+    "id": "english-032",
+    "categoryId": "english",
+    "question": "“Parents and relatives are welcome.” relatives 指谁？",
+    "options": {
+      "A": "同一天出生的人",
+      "B": "父母的老板",
+      "C": "室友",
+      "D": "亲属"
+    },
+    "answer": "D",
+    "explanation": "relative 作可数名词可以指亲属。和“相对的”这一形容词义要按上下文区分。"
+  },
+  {
+    "id": "english-033",
+    "categoryId": "english",
+    "question": "“You have my sympathy.” 对方在表达什么？",
+    "options": {
+      "A": "我理解你的难过",
+      "B": "我崇拜你的能力",
+      "C": "我同意你的报价",
+      "D": "我想听你唱歌"
+    },
+    "answer": "A",
+    "explanation": "sympathy 在这里是同情与体谅，不等同于表示喜欢对方。"
+  },
+  {
+    "id": "english-034",
+    "categoryId": "english",
+    "question": "“Please take this form to the principal’s office.” 去的是哪里？",
+    "options": {
+      "A": "车库",
+      "B": "美术教室",
+      "C": "学生宿舍",
+      "D": "校长办公室"
+    },
+    "answer": "D",
+    "explanation": "principal 作名词可指校长。principle 拼法不同，常指原则。"
+  },
+  {
+    "id": "english-035",
+    "categoryId": "english",
+    "question": "“Please bring a dessert.” 哪样东西符合要求？",
+    "options": {
+      "A": "一盘纯盐",
+      "B": "一袋沙子",
+      "C": "蛋糕",
+      "D": "一瓶白醋"
+    },
+    "answer": "C",
+    "explanation": "dessert 是甜点，desert 少一个 s，作名词时常指沙漠。"
+  },
+  {
+    "id": "english-036",
+    "categoryId": "english",
+    "question": "“This mug is complimentary.” 杯子怎么算钱？",
+    "options": {
+      "A": "只能用会员积分换",
+      "B": "按重量称",
+      "C": "需另付押金",
+      "D": "免费送"
+    },
+    "answer": "D",
+    "explanation": "complimentary 在酒店或服务语境可指免费赠送。complementary 则常指互补。"
+  },
+  {
+    "id": "english-037",
+    "categoryId": "english",
+    "question": "“An invaluable tip” 是什么样的建议？",
+    "options": {
+      "A": "极有价值",
+      "B": "不合法",
+      "C": "完全没用",
+      "D": "贵到买不起"
+    },
+    "answer": "A",
+    "explanation": "invaluable 表示价值很高、难以估量，并不是 valuable 的否定词。"
+  },
+  {
+    "id": "english-038",
+    "categoryId": "english",
+    "question": "“His joke was priceless.” 大家最可能怎么想？",
+    "options": {
+      "A": "这笑话要付费",
+      "B": "没人明白他说什么",
+      "C": "这笑话太绝了",
+      "D": "这个故事不准外传"
+    },
+    "answer": "C",
+    "explanation": "priceless 本义是无价，用于笑话和反应也可表示极其有趣或精彩。"
+  },
+  {
+    "id": "english-039",
+    "categoryId": "english",
+    "question": "“Please bear with me for a minute.” 说话的人希望什么？",
+    "options": {
+      "A": "请你帮我牵一只熊",
+      "B": "请你在纸上画熊",
+      "C": "请你抱我一分钟",
+      "D": "请你耐心稍等"
+    },
+    "answer": "D",
+    "explanation": "bear with someone 指耐心等待或容忍一下，bear 在这里是动词。"
+  },
+  {
+    "id": "english-040",
+    "categoryId": "english",
+    "question": "“I sound hoarse.” 说话的人怎么了？",
+    "options": {
+      "A": "嗓子沙哑",
+      "B": "刚学会骑马",
+      "C": "说话速度太快",
+      "D": "听起来像在唱歌"
+    },
+    "answer": "A",
+    "explanation": "hoarse 和 horse 同音。前者是声音沙哑，后者才是马。"
+  },
+  {
+    "id": "english-041",
+    "categoryId": "english",
+    "question": "“Which witch?” 这两个词在常见英语读音中通常怎样？",
+    "options": {
+      "A": "第二个完全不发声",
+      "B": "重音不同",
+      "C": "第一个多一个音节",
+      "D": "听起来一样"
+    },
+    "answer": "D",
+    "explanation": "许多说话者会把 which 和 witch 都读作 /wɪtʃ/。也有保留 wh 区分的口音。"
+  },
+  {
+    "id": "english-042",
+    "categoryId": "english",
+    "question": "下列哪个词的复数拼写保持不变？",
+    "options": {
+      "A": "mouse",
+      "B": "sheep",
+      "C": "child",
+      "D": "goose"
+    },
+    "answer": "B",
+    "explanation": "one sheep 和 two sheep 的单复数拼写一致；其他三个分别变成 geese、mice、children。"
+  },
+  {
+    "id": "english-043",
+    "categoryId": "english",
+    "question": "“I read it yesterday.” 这里 read 的读音与哪个词一样？",
+    "options": {
+      "A": "reed",
+      "B": "ride",
+      "C": "red",
+      "D": "road"
+    },
+    "answer": "C",
+    "explanation": "read 的现在时和过去式拼写相同。yesterday 提示过去时，过去式读作 /red/。"
+  },
+  {
+    "id": "english-044",
+    "categoryId": "english",
+    "question": "“He wound up late.” 这里 wound 怎么读？",
+    "options": {
+      "A": "与 tuned 押韵",
+      "B": "与 found 押韵",
+      "C": "与 pond 押韵",
+      "D": "与 sand 押韵"
+    },
+    "answer": "B",
+    "explanation": "wind up 表示最后落到某种状况，过去式 wound 的元音像 found。表示伤口的 wound 读音不同。"
+  },
+  {
+    "id": "english-045",
+    "categoryId": "english",
+    "question": "“Your hair smells like a pear.” 哪两个词押韵？",
+    "options": {
+      "A": "like 和 hair",
+      "B": "smells 和 pear",
+      "C": "your 和 pear",
+      "D": "hair 和 pear"
+    },
+    "answer": "D",
+    "explanation": "hair 和 pear 的重读元音与结尾相同，拼写不同仍押韵。"
+  },
+  {
+    "id": "english-046",
+    "categoryId": "english",
+    "question": "“Time flies like an arrow.” 中的 flies 是什么词？",
+    "options": {
+      "A": "表示果蝇的名词",
+      "B": "形容词",
+      "C": "表示盘子的名词",
+      "D": "动词"
+    },
+    "answer": "D",
+    "explanation": "这里 time 是主语，flies 是“飞逝”。换成 Fruit flies like bananas，flies 又可以是“果蝇”。"
+  },
+  {
+    "id": "english-047",
+    "categoryId": "english",
+    "question": "“Would you mind closing the window?” 如果你愿意关窗，哪句答得最自然？",
+    "options": {
+      "A": "Yes, I mind.",
+      "B": "No, I refuse.",
+      "C": "Not at all.",
+      "D": "Never again."
+    },
+    "answer": "C",
+    "explanation": "问的是“你介意吗”。Not at all 表示一点也不介意，接着关窗就很自然。"
+  },
+  {
+    "id": "english-048",
+    "categoryId": "english",
+    "question": "“I’m used to getting up early.” 表达的是什么？",
+    "options": {
+      "A": "我习惯早起",
+      "B": "我被用来叫别人早起",
+      "C": "我正在说服别人早起",
+      "D": "我以前早起，现在不早起"
+    },
+    "answer": "A",
+    "explanation": "be used to 后的 to 是介词，后面接 getting。used to get up early 才是说过去常常早起。"
+  },
+  {
+    "id": "english-049",
+    "categoryId": "english",
+    "question": "商家说 “Buy one, get one free.” 该怎么理解？",
+    "options": {
+      "A": "买一个送一个",
+      "B": "两个都免费",
+      "C": "买一个第二个半价",
+      "D": "买一个赠运费"
+    },
+    "answer": "A",
+    "explanation": "get one free 表示额外一个免费。是否必须同款，仍要看店里活动细则。"
+  },
+  {
+    "id": "english-050",
+    "categoryId": "english",
+    "question": "朋友说 “No pun intended.” 说明刚才出现了什么？",
+    "options": {
+      "A": "听起来像双关，不过不是有意的",
+      "B": "他不打算惩罚你",
+      "C": "他想说英语发音不标准",
+      "D": "他没听见你后半句"
+    },
+    "answer": "A",
+    "explanation": "pun 是利用一词多义或近似读音做的文字梗。说完烂梗再加这句，也是常见的幽默方式。"
+  },
+  {
+    "id": "chinese-001",
+    "categoryId": "chinese",
+    "question": "朋友说他刚找到工作，你回“前程似锦”。这句话更适合哪种场合？",
+    "options": {
+      "A": "批评人追求太多",
+      "B": "请人帮忙寄快递",
+      "C": "祝人未来顺利",
+      "D": "形容衣服颜色太花"
+    },
+    "answer": "C",
+    "explanation": "锦是有花纹的丝织品。“前程似锦”把美好前景比作锦绣。"
+  },
+  {
+    "id": "chinese-002",
+    "categoryId": "chinese",
+    "question": "小王给合照加了 20 层滤镜，大家反而认不出人。哪个成语最贴切？",
+    "options": {
+      "A": "水到渠成",
+      "B": "画蛇添足",
+      "C": "稳操胜券",
+      "D": "雪中送炭"
+    },
+    "answer": "B",
+    "explanation": "蛇本来没有脚，加脚反而把画画坏了。这个成语讽刺多做了不必要的事。"
+  },
+  {
+    "id": "chinese-003",
+    "categoryId": "chinese",
+    "question": "小张赢了第一局就说“这场比赛已经拿下了”。哪个成语最适合形容他下结论太早？",
+    "options": {
+      "A": "循序渐进",
+      "B": "一视同仁",
+      "C": "以偏概全",
+      "D": "举一反三"
+    },
+    "answer": "C",
+    "explanation": "从第一局推断整场比赛已经赢了，只拿到了局部信息。"
+  },
+  {
+    "id": "chinese-004",
+    "categoryId": "chinese",
+    "question": "朋友把“炙手可热”当成“产品特别受欢迎”。按成语传统用法，它更多形容什么？",
+    "options": {
+      "A": "商品需求旺盛",
+      "B": "菜刚端出来很烫",
+      "C": "做事勤快、不怕辛苦",
+      "D": "权势很大、气焰很盛"
+    },
+    "answer": "D",
+    "explanation": "“炙手”字面像手凑近就烫，传统上比喻权势和气焰逼人。"
+  },
+  {
+    "id": "chinese-005",
+    "categoryId": "chinese",
+    "question": "“首当其冲”的人，按成语本义发生了什么？",
+    "options": {
+      "A": "第一个主动出发",
+      "B": "最先受到攻击或冲击",
+      "C": "拿到最高分",
+      "D": "首先提出建议"
+    },
+    "answer": "B",
+    "explanation": "“冲”在这里指冲击。可以说沿河低地在洪水中首当其冲。"
+  },
+  {
+    "id": "chinese-006",
+    "categoryId": "chinese",
+    "question": "说一件事“差强人意”，通常是在说什么？",
+    "options": {
+      "A": "效果超出想象",
+      "B": "完全没达到要求",
+      "C": "故意强迫别人同意",
+      "D": "大体还能让人满意"
+    },
+    "answer": "D",
+    "explanation": "这个成语容易被“差”带偏。“差”读 chā，表示稍微、大致。"
+  },
+  {
+    "id": "chinese-007",
+    "categoryId": "chinese",
+    "question": "有人把“万人空巷”用来形容凌晨街上没人。它通常描述的是？",
+    "options": {
+      "A": "商铺打烊后大街空荡",
+      "B": "只有一个人夜跑",
+      "C": "人们都从家中出来参加盛事",
+      "D": "全城居民搬走了"
+    },
+    "answer": "C",
+    "explanation": "“空”的是居住的街巷，大家涌去同一个热闹场合。"
+  },
+  {
+    "id": "chinese-008",
+    "categoryId": "chinese",
+    "question": "“明日黄花”指什么？",
+    "options": {
+      "A": "已经过时的事物",
+      "B": "明天要买的一束花",
+      "C": "马上要开始流行的新品",
+      "D": "刚冒芽的嫩苗"
+    },
+    "answer": "A",
+    "explanation": "黄花指菊花。重阳过后菊花失去赏玩时机，后来用来比喻过时的事物。"
+  },
+  {
+    "id": "chinese-009",
+    "categoryId": "chinese",
+    "question": "“久假不归”最贴近哪种行为？",
+    "options": {
+      "A": "长期住店不退房",
+      "B": "外出多年没有回家",
+      "C": "借了很久都不还",
+      "D": "请长假后不回公司"
+    },
+    "answer": "C",
+    "explanation": "这个成语里的“假”是借，“归”是归还。《孟子》中就有这一说法。"
+  },
+  {
+    "id": "chinese-010",
+    "categoryId": "chinese",
+    "question": "“不刊之论”里的“刊”该怎么理解？",
+    "options": {
+      "A": "修改、删削",
+      "B": "刻意批评",
+      "C": "大声宣读",
+      "D": "发表出版"
+    },
+    "answer": "A",
+    "explanation": "古人用刀削去竹简上的错字。“不刊之论”指正确而不可改动的言论。"
+  },
+  {
+    "id": "chinese-011",
+    "categoryId": "chinese",
+    "question": "“庆幸朋友没出事”可以用“他终于不负众望，康复了”吗？哪句更贴合表达？",
+    "options": {
+      "A": "他终于康复了，大家幸灾乐祸",
+      "B": "他终于康复了，大家如临大敌",
+      "C": "他终于康复了，大家不以为然",
+      "D": "他终于康复了，大家松了口气"
+    },
+    "answer": "D",
+    "explanation": "“松了口气”直接表达担忧释然；“不负众望”常指做事达到了大家的期望。"
+  },
+  {
+    "id": "chinese-012",
+    "categoryId": "chinese",
+    "question": "“小王不以为然”表示什么？",
+    "options": {
+      "A": "小王非常激动",
+      "B": "小王完全没在意",
+      "C": "小王非常认同",
+      "D": "小王并不赞同"
+    },
+    "answer": "D",
+    "explanation": "“然”指是、对。不以为然是认为对方说得不对；不放在心上是不以为意。"
+  },
+  {
+    "id": "chinese-013",
+    "categoryId": "chinese",
+    "question": "“文不加点”的文章，通常是什么状态？",
+    "options": {
+      "A": "一气呵成，几乎不用修改",
+      "B": "没有任何标点符号",
+      "C": "每句后面都要补逗号",
+      "D": "每个字都要点读"
+    },
+    "answer": "A",
+    "explanation": "“点”在这里指涂改。这个成语用来形容文思敏捷。"
+  },
+  {
+    "id": "chinese-014",
+    "categoryId": "chinese",
+    "question": "“下里巴人”和“阳春白雪”常拿来比较什么？",
+    "options": {
+      "A": "雨天与雪天的气温",
+      "B": "南方与北方的饮食",
+      "C": "通俗与高雅的文艺作品",
+      "D": "古代与现代的身份证明"
+    },
+    "answer": "C",
+    "explanation": "它们本是古代歌曲名，后来常用来对举通俗和高雅的文学艺术。"
+  },
+  {
+    "id": "chinese-015",
+    "categoryId": "chinese",
+    "question": "“汗牛充栋”为什么会有一头出汗的牛？",
+    "options": {
+      "A": "把牛关进盖好的书屋",
+      "B": "书多得搬运的牛都累出汗了",
+      "C": "古代用牛皮做每一本书",
+      "D": "牛在书房里一直发热"
+    },
+    "answer": "B",
+    "explanation": "搬运能让牛出汗，收藏能装满屋子。这个成语用于形容书籍多。"
+  },
+  {
+    "id": "chinese-016",
+    "categoryId": "chinese",
+    "question": "“胸有成竹”里，竹子为什么在胸里？",
+    "options": {
+      "A": "画竹前心里已经有构图",
+      "B": "竹子长在人胸口才叫成竹",
+      "C": "古人靠咬竹子数数",
+      "D": "画家把竹笋藏在衣服里"
+    },
+    "answer": "A",
+    "explanation": "典故和画竹有关，后来比喻做事前心里已经有了完整的打算。"
+  },
+  {
+    "id": "chinese-017",
+    "categoryId": "chinese",
+    "question": "盯着同一张中奖券反复查了三次，结果还是没中。哪句最像“心里七上八下”？",
+    "options": {
+      "A": "已经背下来七条规则",
+      "B": "计划有条不紊地进行",
+      "C": "拿不定主意，心里忐忑",
+      "D": "选项一共从七个减到八个"
+    },
+    "answer": "C",
+    "explanation": "“七上八下”形容心里慌乱不安，和实际有几个东西无关。"
+  },
+  {
+    "id": "chinese-018",
+    "categoryId": "chinese",
+    "question": "“泥菩萨过江”后半句通常是什么？",
+    "options": {
+      "A": "愿者上钩",
+      "B": "自身难保",
+      "C": "照旧出发",
+      "D": "各显神通"
+    },
+    "answer": "B",
+    "explanation": "泥菩萨遇水自身都保不住，比喻自己处境危险，顾不上帮人。"
+  },
+  {
+    "id": "chinese-019",
+    "categoryId": "chinese",
+    "question": "“姜太公钓鱼”在常见歇后语里对应哪一句？",
+    "options": {
+      "A": "节节高",
+      "B": "自身难保",
+      "C": "愿者上钩",
+      "D": "有口难言"
+    },
+    "answer": "C",
+    "explanation": "传说姜太公用直钩钓鱼，于是用愿者上钩表示自愿参与或自愿入局。"
+  },
+  {
+    "id": "chinese-020",
+    "categoryId": "chinese",
+    "question": "“外甥打灯笼——照旧”靠哪个字在玩谐音？",
+    "options": {
+      "A": "久",
+      "B": "救",
+      "C": "究",
+      "D": "舅"
+    },
+    "answer": "D",
+    "explanation": "外甥提灯照到“舅”，和“照旧”同音，因此借来表示还是老样子。"
+  },
+  {
+    "id": "chinese-021",
+    "categoryId": "chinese",
+    "question": "“鲁班门前弄大斧”最像下列哪种场面？",
+    "options": {
+      "A": "在专业面包师面前吹嘘揉面技巧",
+      "B": "请熟练司机教自己泊车",
+      "C": "拜访木工店时买了一把斧头",
+      "D": "跟普通同事聊周末见闻"
+    },
+    "answer": "A",
+    "explanation": "“班门弄斧”指在行家面前卖弄本领，重点是卖弄，而不是请教。"
+  },
+  {
+    "id": "chinese-022",
+    "categoryId": "chinese",
+    "question": "“枯藤老树昏鸦，小桥流水人家”是哪篇作品里的？",
+    "options": {
+      "A": "《如梦令》",
+      "B": "《水调歌头》",
+      "C": "《念奴娇·赤壁怀古》",
+      "D": "《天净沙·秋思》"
+    },
+    "answer": "D",
+    "explanation": "马致远用一连串短语拼出一幅秋日暮景，末句才点出天涯游子。"
+  },
+  {
+    "id": "chinese-023",
+    "categoryId": "chinese",
+    "question": "“海内存知己，天涯若比邻”里，“比邻”最接近什么意思？",
+    "options": {
+      "A": "同宗亲属",
+      "B": "同窗老师",
+      "C": "近邻",
+      "D": "北方的朋友"
+    },
+    "answer": "C",
+    "explanation": "王勃说，只要彼此是知己，即使远隔天涯也像做了邻居。"
+  },
+  {
+    "id": "chinese-024",
+    "categoryId": "chinese",
+    "question": "苏轼写“竹外桃花三两枝”，下一句是谁先知道春天来了？",
+    "options": {
+      "A": "鸭",
+      "B": "鹅",
+      "C": "鱼",
+      "D": "燕"
+    },
+    "answer": "A",
+    "explanation": "下一句是“春江水暖鸭先知”。画里有鸭，诗里还揣摩到了水的温度。"
+  },
+  {
+    "id": "chinese-025",
+    "categoryId": "chinese",
+    "question": "“采菊东篱下，悠然见南山”出现在哪位诗人的作品里？",
+    "options": {
+      "A": "王维",
+      "B": "陶渊明",
+      "C": "杜牧",
+      "D": "李清照"
+    },
+    "answer": "B",
+    "explanation": "这是陶渊明《饮酒·其五》里的名句。“悠然”把田园生活的自在写得很轻。"
+  },
+  {
+    "id": "chinese-026",
+    "categoryId": "chinese",
+    "question": "“今夜月明人尽望，不知秋思落谁家”最可能写的是哪种节日场景？",
+    "options": {
+      "A": "端午竞渡",
+      "B": "中秋赏月",
+      "C": "元日贴春联",
+      "D": "清明扫墓"
+    },
+    "answer": "B",
+    "explanation": "王建《十五夜望月寄杜郎中》借中秋月色写思念，把看不见的秋思写成了会落下来的东西。"
+  },
+  {
+    "id": "chinese-027",
+    "categoryId": "chinese",
+    "question": "“黑云翻墨未遮山，白雨跳珠乱入船”里的“跳珠”指什么？",
+    "options": {
+      "A": "渔人撒进江里的鱼饵",
+      "B": "溅跳的雨点",
+      "C": "从山上弹下的石子",
+      "D": "水鸟嘴里的珍珠"
+    },
+    "answer": "B",
+    "explanation": "苏轼把急雨打在船上的水珠写成乱跳的珍珠，短短几字就有动感。"
+  },
+  {
+    "id": "chinese-028",
+    "categoryId": "chinese",
+    "question": "“可怜九月初三夜，露似真珠月似弓”里的“可怜”是？",
+    "options": {
+      "A": "可爱、可赏",
+      "B": "需要帮助",
+      "C": "毫不紧要",
+      "D": "悲伤、可叹"
+    },
+    "answer": "A",
+    "explanation": "白居易赞美初秋夜色。古诗里的“可怜”有时是可爱的意思。"
+  },
+  {
+    "id": "chinese-029",
+    "categoryId": "chinese",
+    "question": "“忽如一夜春风来，千树万树梨花开”描写的是哪种场景？",
+    "options": {
+      "A": "雪落满枝",
+      "B": "落叶铺满山腰",
+      "C": "梨园开花",
+      "D": "春风吹散花瓣"
+    },
+    "answer": "A",
+    "explanation": "岑参把积雪盖在树上的样子比作梨花。一句读起来像春天，其实是边塞大雪。"
+  },
+  {
+    "id": "chinese-030",
+    "categoryId": "chinese",
+    "question": "“飞流直下三千尺”中最显眼的手法是？",
+    "options": {
+      "A": "反问",
+      "B": "夸张",
+      "C": "设问",
+      "D": "双关"
+    },
+    "answer": "B",
+    "explanation": "李白把瀑布的落差写得惊人，目的是表现气势，无需真的去量三千尺。"
+  },
+  {
+    "id": "chinese-031",
+    "categoryId": "chinese",
+    "question": "“一骑红尘妃子笑”中的“一骑”送的是什么？",
+    "options": {
+      "A": "茶叶",
+      "B": "荔枝",
+      "C": "杨梅",
+      "D": "葡萄"
+    },
+    "answer": "B",
+    "explanation": "杜牧的《过华清宫绝句》末句道破“是荔枝来”，用日常水果反衬宫廷的铺张。"
+  },
+  {
+    "id": "chinese-032",
+    "categoryId": "chinese",
+    "question": "“春蚕到死丝方尽”里，哪个字有谐音联想？",
+    "options": {
+      "A": "丝",
+      "B": "尽",
+      "C": "春",
+      "D": "到"
+    },
+    "answer": "A",
+    "explanation": "“丝”和“思”同音。蚕吐丝不绝，也让人想到思念不尽。"
+  },
+  {
+    "id": "chinese-033",
+    "categoryId": "chinese",
+    "question": "“小楼一夜听春雨，深巷明朝卖杏花”。买杏花要什么时候去？",
+    "options": {
+      "A": "第二天早晨",
+      "B": "下一年春天",
+      "C": "同一天午夜",
+      "D": "第二天傍晚"
+    },
+    "answer": "A",
+    "explanation": "“明朝”在诗句里读 míng zhāo，意思是明天早晨。可不要误会诗人穿越到了明代。"
+  },
+  {
+    "id": "chinese-034",
+    "categoryId": "chinese",
+    "question": "“落红不是无情物，化作春泥更护花”中的“落红”是什么？",
+    "options": {
+      "A": "枝头干瘪的果实",
+      "B": "凋落的花瓣",
+      "C": "秋天落下的红叶",
+      "D": "退潮时的霞光"
+    },
+    "answer": "B",
+    "explanation": "“落红”借颜色指落花。龚自珍用花瓣化泥继续护花写志向。"
+  },
+  {
+    "id": "chinese-035",
+    "categoryId": "chinese",
+    "question": "“醉翁之意不在酒”中的醉翁是谁？",
+    "options": {
+      "A": "李白",
+      "B": "欧阳修",
+      "C": "白居易",
+      "D": "苏轼"
+    },
+    "answer": "B",
+    "explanation": "《醉翁亭记》中的醉翁是欧阳修。他说真正的乐趣在山水之间。"
+  },
+  {
+    "id": "chinese-036",
+    "categoryId": "chinese",
+    "question": "“先天下之忧而忧，后天下之乐而乐”是哪篇文章里的？",
+    "options": {
+      "A": "《出师表》",
+      "B": "《桃花源记》",
+      "C": "《赤壁赋》",
+      "D": "《岳阳楼记》"
+    },
+    "answer": "D",
+    "explanation": "范仲淹借岳阳楼写出政治抱负。文章的重心从景物转到了人的胸怀。"
+  },
+  {
+    "id": "chinese-037",
+    "categoryId": "chinese",
+    "question": "“温故而知新”的“故”是什么意思？",
+    "options": {
+      "A": "故乡",
+      "B": "事故",
+      "C": "旧知识",
+      "D": "故意"
+    },
+    "answer": "C",
+    "explanation": "这里是温习学过的知识，并从中得到新的理解。"
+  },
+  {
+    "id": "chinese-038",
+    "categoryId": "chinese",
+    "question": "“游人去而禽鸟乐也”里的“去”，游客往哪儿走？",
+    "options": {
+      "A": "向亭子里走去",
+      "B": "刚到这里",
+      "C": "回到原处",
+      "D": "离开了"
+    },
+    "answer": "D",
+    "explanation": "文言中的“去”经常是离开，和口语“去一个地方”方向相反。"
+  },
+  {
+    "id": "chinese-039",
+    "categoryId": "chinese",
+    "question": "“阡陌交通，鸡犬相闻”里的“交通”指什么？",
+    "options": {
+      "A": "田间小路交错相通",
+      "B": "有人正在指挥马车",
+      "C": "村里车多拥堵",
+      "D": "鸡犬负责传递消息"
+    },
+    "answer": "A",
+    "explanation": "《桃花源记》在写道路相通的小村落。“交通”古义不是现代交通出行。"
+  },
+  {
+    "id": "chinese-040",
+    "categoryId": "chinese",
+    "question": "“率妻子邑人来此绝境”里，“妻子”包括谁？",
+    "options": {
+      "A": "岳父岳母",
+      "B": "妻子和儿女",
+      "C": "所有女眷",
+      "D": "只有妻子"
+    },
+    "answer": "B",
+    "explanation": "“妻子”在这里是妻与子，今天通常只用来指配偶。"
+  },
+  {
+    "id": "chinese-041",
+    "categoryId": "chinese",
+    "question": "“我可真早啊，大家都已经散场了。”说话者使用了什么？",
+    "options": {
+      "A": "夸张写实",
+      "B": "排比",
+      "C": "顶真",
+      "D": "反语"
+    },
+    "answer": "D",
+    "explanation": "明明迟到却说自己来得早，表面意思和真实意思相反。"
+  },
+  {
+    "id": "chinese-042",
+    "categoryId": "chinese",
+    "question": "“风递给我一片秋天。”这里最明显的修辞是什么？",
+    "options": {
+      "A": "双关",
+      "B": "反问",
+      "C": "引用",
+      "D": "拟人"
+    },
+    "answer": "D",
+    "explanation": "“递给”本是人的动作，把它给风，就把景物写出了人的动作。"
+  },
+  {
+    "id": "chinese-043",
+    "categoryId": "chinese",
+    "question": "“他一路小跑，书包在背上啪嗒啪嗒响。”问“啪嗒啪嗒”是什么词？",
+    "options": {
+      "A": "拟声词",
+      "B": "数量词",
+      "C": "代词",
+      "D": "方位词"
+    },
+    "answer": "A",
+    "explanation": "拟声词直接模仿声音，读者几乎能听到书包拍打后背。"
+  },
+  {
+    "id": "chinese-044",
+    "categoryId": "chinese",
+    "question": "“这个开头太硬了，给它留个气口。”编辑主要想改什么？",
+    "options": {
+      "A": "页面的纸张大小",
+      "B": "标点的字体颜色",
+      "C": "阅读或说话的节奏",
+      "D": "作品的署名顺序"
+    },
+    "answer": "C",
+    "explanation": "“气口”在朗读、口语和写作里常指停顿和喘息的空间。它关系到读者能不能跟上。"
+  },
+  {
+    "id": "chinese-045",
+    "categoryId": "chinese",
+    "question": "“咱们俩谁跟谁啊！”在通常语境里，最想表达什么？",
+    "options": {
+      "A": "在问到底是谁在场",
+      "B": "关系这么好，不用见外",
+      "C": "宣布要结束关系",
+      "D": "忘了彼此的名字"
+    },
+    "answer": "B",
+    "explanation": "语用有时和字面意思相差甚远。这句经常用在客气过头的时候。"
+  },
+  {
+    "id": "chinese-046",
+    "categoryId": "chinese",
+    "question": "“我和小周的老师来了。”哪种情况也符合这句话？",
+    "options": {
+      "A": "来了我和小周两个人",
+      "B": "小周去了我的老师家",
+      "C": "我和小周都去当老师了",
+      "D": "我跟小周同一个老师，那位老师来了"
+    },
+    "answer": "D",
+    "explanation": "“我和小周的老师”既可断成“我”和“小周的老师”，也可理解为“我和小周”共同的老师，口语里的停顿能够区分。"
+  },
+  {
+    "id": "chinese-047",
+    "categoryId": "chinese",
+    "question": "服务员问“要不要加冰”，顾客回答“不加，谢谢”。哪句加上逗号后，意思刚好相反？",
+    "options": {
+      "A": "再给我一杯水 → 再给我，一杯水",
+      "B": "请加一点冰 → 请加，一点冰",
+      "C": "不要加冰 → 不，要加冰",
+      "D": "我不要冰 → 我，不要冰"
+    },
+    "answer": "C",
+    "explanation": "“不要”合在一起是拒绝；“不，要加冰”里的“不”是独立回答，后面改成了肯定要求。"
+  },
+  {
+    "id": "chinese-048",
+    "categoryId": "chinese",
+    "question": "同胞兄弟被称为“手足”，这里主要借身体部位写什么？",
+    "options": {
+      "A": "兄弟一定住得很远",
+      "B": "兄弟容貌必须相同",
+      "C": "兄弟之间关系紧密",
+      "D": "兄弟只会做体力活"
+    },
+    "answer": "C",
+    "explanation": "手和足属于同一身体，借它们比喻兄弟之间亲密、互相依靠。"
+  },
+  {
+    "id": "chinese-049",
+    "categoryId": "chinese",
+    "question": "“百闻不如一见”最适合哪种情景？",
+    "options": {
+      "A": "听人夸了很久，到了现场才明白震撼",
+      "B": "同一场演出看了很多遍觉得无聊",
+      "C": "一直在重复别人早已知道的消息",
+      "D": "没有亲眼看就断言事情一定是假的"
+    },
+    "answer": "A",
+    "explanation": "亲眼观察常比反复听说更有真切感。这句话并不等于排斥所有转述。"
+  },
+  {
+    "id": "chinese-050",
+    "categoryId": "chinese",
+    "question": "你点单说“不要加糖和冰”。要完全排除误解，哪句最清楚？",
+    "options": {
+      "A": "糖和冰不要一起加",
+      "B": "少加糖和冰",
+      "C": "请加没有糖的冰",
+      "D": "不加糖，也不加冰"
+    },
+    "answer": "D",
+    "explanation": "把两个要求各说一遍最直接；“不要一起加”可能被听成单独加一样可以。"
+  },
+  {
+    "id": "computer-001",
+    "categoryId": "computer",
+    "question": "找不到 Wi-Fi 密码，但手机显示满格。满格到底表示什么？",
+    "options": {
+      "A": "手机收到的无线信号较强",
+      "B": "这个网络一定很快",
+      "C": "所有网站都能打开",
+      "D": "手机已经知道密码"
+    },
+    "answer": "A",
+    "explanation": "信号格主要反映连接附近设备的无线信号强度，和路由器能不能上网是两回事。"
+  },
+  {
+    "id": "computer-002",
+    "categoryId": "computer",
+    "question": "隔着墙，2.4 GHz 和 5 GHz Wi-Fi 哪个频段一般更容易传得远？",
+    "options": {
+      "A": "两者一定完全一样",
+      "B": "都必须靠手机流量穿墙",
+      "C": "2.4 GHz",
+      "D": "5 GHz"
+    },
+    "answer": "C",
+    "explanation": "同等条件下，低频通常覆盖更远。实际体验还会受干扰、布置和设备影响。"
+  },
+  {
+    "id": "computer-003",
+    "categoryId": "computer",
+    "question": "机场 Wi-Fi 连上后弹出登录页面，完成登录前为什么可能上不了网页？",
+    "options": {
+      "A": "电脑必须先下载一个浏览器",
+      "B": "手机忘了所有网站地址",
+      "C": "公共 Wi-Fi 自动关掉了 DNS",
+      "D": "网络设置了访问门户"
+    },
+    "answer": "D",
+    "explanation": "这类网络常先让你接受条款或登录，再开放互联网访问。"
+  },
+  {
+    "id": "computer-004",
+    "categoryId": "computer",
+    "question": "给朋友发同一张照片：发原图和发压缩图，哪句最接近实际？",
+    "options": {
+      "A": "两者一定占同样多的流量",
+      "B": "压缩图可能丢掉一些细节",
+      "C": "只要缩小文件就一定保持每个像素",
+      "D": "发原图一定更清晰因为像素会变多"
+    },
+    "answer": "B",
+    "explanation": "许多聊天软件会压缩或缩放普通图片以减少流量；需要保留细节时发原图更合适。"
+  },
+  {
+    "id": "computer-005",
+    "categoryId": "computer",
+    "question": "用游标放大一个 SVG 图标，边缘通常为什么仍然平滑？",
+    "options": {
+      "A": "它把像素做成了正方形",
+      "B": "它记录的是形状与路径",
+      "C": "它依赖屏幕自动补色",
+      "D": "它随文件附带一张大照片"
+    },
+    "answer": "B",
+    "explanation": "矢量图依据几何形状重新渲染，放大时不像普通位图那样直接放大固定像素。"
+  },
+  {
+    "id": "computer-006",
+    "categoryId": "computer",
+    "question": "两张图像尺寸一样，都是 1,000 × 1,000 像素。文件一定同样大吗？",
+    "options": {
+      "A": "一定，这是由像素数直接锁死的",
+      "B": "只有文件后缀不同才可能变大",
+      "C": "一定，只要文件名长度一致",
+      "D": "不一定，内容和编码方式会影响体积"
+    },
+    "answer": "D",
+    "explanation": "颜色深度、压缩格式、图像复杂程度和附加元数据都可能改变文件大小。"
+  },
+  {
+    "id": "computer-007",
+    "categoryId": "computer",
+    "question": "朋友让你发一个背景透明的头像。下面哪个格式常用且支持透明？",
+    "options": {
+      "A": "MP3",
+      "B": "PNG",
+      "C": "普通 JPEG",
+      "D": "TXT"
+    },
+    "answer": "B",
+    "explanation": "PNG 支持透明通道。常见 JPEG 照片没有 alpha 透明通道。"
+  },
+  {
+    "id": "computer-008",
+    "categoryId": "computer",
+    "question": "把照片重命名为“照片.mp3”，它会变成歌曲吗？",
+    "options": {
+      "A": "会，但只有第一帧有声音",
+      "B": "会，前提是照片大于 1 MB",
+      "C": "会，播放的是图像里的颜色",
+      "D": "不会，只改了文件名"
+    },
+    "answer": "D",
+    "explanation": "扩展名是给系统和人的提示，改名并没有改文件内容。"
+  },
+  {
+    "id": "computer-009",
+    "categoryId": "computer",
+    "question": "照片里看不见拍摄地点，但文件有可能仍然记录地点吗？",
+    "options": {
+      "A": "不可能，坐标必须写到照片上",
+      "B": "只要关闭相册就自动删除坐标",
+      "C": "只有 GIF 能记录地点",
+      "D": "有可能，位置可存在元数据中"
+    },
+    "answer": "D",
+    "explanation": "拍照软件可能把定位写入 EXIF 等元数据，即使画面本身没展示地址。"
+  },
+  {
+    "id": "computer-010",
+    "categoryId": "computer",
+    "question": "朋友说“文件消失了”，其实他从下载文件夹拖进了桌面。最可能发生了什么？",
+    "options": {
+      "A": "文件内容被自动清空",
+      "B": "扩展名被系统自动改成 zip",
+      "C": "文件从照片变成了视频",
+      "D": "文件换了位置"
+    },
+    "answer": "D",
+    "explanation": "同一卷上的常规文件移动只是改变存放位置；是否复制要看具体系统和操作。"
+  },
+  {
+    "id": "computer-011",
+    "categoryId": "computer",
+    "question": "电脑内存 16 GB，硬盘 512 GB。哪个更像做事时的桌面，哪个更像柜子？",
+    "options": {
+      "A": "两者都只在断电后工作",
+      "B": "两者都像只能读的档案柜",
+      "C": "硬盘像桌面，内存像柜子",
+      "D": "内存像桌面，硬盘像柜子"
+    },
+    "answer": "D",
+    "explanation": "程序运行时把活跃的数据放进更快的内存；储存设备更适合长期保存文件。"
+  },
+  {
+    "id": "computer-012",
+    "categoryId": "computer",
+    "question": "停电后，哪类内容最容易直接消失？",
+    "options": {
+      "A": "已经写入 SSD 的旧照片",
+      "B": "只存在 RAM 里的未保存编辑",
+      "C": "打印机里已经印出的纸",
+      "D": "已经上传并确认保存的文件"
+    },
+    "answer": "B",
+    "explanation": "RAM 通常需要供电维持数据。编辑内容落盘或完成同步后，才能熬过断电。"
+  },
+  {
+    "id": "computer-013",
+    "categoryId": "computer",
+    "question": "把软件关掉再打开能清掉一些临时状态，根本原因是什么？",
+    "options": {
+      "A": "关掉程序自动重装操作系统",
+      "B": "电脑会临时断网五分钟",
+      "C": "重新启动进程会重新初始化内存里的状态",
+      "D": "所有账号数据都会被删掉"
+    },
+    "answer": "C",
+    "explanation": "进程退出后，临时的内存状态通常会释放。写入文件或云端的状态还能再次读出来。"
+  },
+  {
+    "id": "computer-014",
+    "categoryId": "computer",
+    "question": "SSD 比传统机械硬盘更抗日常轻微震动，主要少了什么？",
+    "options": {
+      "A": "电子芯片",
+      "B": "高速转动的盘片和机械磁头",
+      "C": "数据控制接口",
+      "D": "存放数据的能力"
+    },
+    "answer": "B",
+    "explanation": "SSD 使用闪存，不需要机械磁头在旋转盘片上移动；这不代表永远不会损坏。"
+  },
+  {
+    "id": "computer-015",
+    "categoryId": "computer",
+    "question": "两个硬盘一起装在同一台电脑上，同一份文件各放一份，哪种情况仍可能一起丢失？",
+    "options": {
+      "A": "用不同牌子的鼠标",
+      "B": "更换键盘输入法",
+      "C": "调暗了显示器",
+      "D": "整台电脑被水淹了"
+    },
+    "answer": "D",
+    "explanation": "两块盘比一块多一份副本，但它们共享同一个物理地点。异地备份能覆盖这种风险。"
+  },
+  {
+    "id": "computer-016",
+    "categoryId": "computer",
+    "question": "“复制一份文件”和“创建快捷方式”有什么不同？",
+    "options": {
+      "A": "快捷方式主要指向原文件",
+      "B": "复制只保存文件的名字",
+      "C": "两种操作总会存下两份完整文件",
+      "D": "快捷方式把原文件重新压缩保存"
+    },
+    "answer": "A",
+    "explanation": "快捷方式像路标。原文件被删掉后，路标还在也可能找不到目标。"
+  },
+  {
+    "id": "computer-017",
+    "categoryId": "computer",
+    "question": "云盘文件显示“仅在线”，突然离线后通常会怎样？",
+    "options": {
+      "A": "需要事先下载才能在离线时完整使用",
+      "B": "账号会立即注销",
+      "C": "文件自动通过蓝牙发给你",
+      "D": "仍会永久保存在每一部设备"
+    },
+    "answer": "A",
+    "explanation": "有些云盘只在本地保留文件名或占位符，真正内容需要联网取得。"
+  },
+  {
+    "id": "computer-018",
+    "categoryId": "computer",
+    "question": "两个人同时编辑同一份文档，想知道谁把标题改短了，最该看哪里？",
+    "options": {
+      "A": "版本历史",
+      "B": "桌面壁纸日志",
+      "C": "电脑下载速度",
+      "D": "窗口缩放比例"
+    },
+    "answer": "A",
+    "explanation": "协作文档的版本历史常记录时间、修改者和修改内容，查找变化比靠记性可靠。"
+  },
+  {
+    "id": "computer-019",
+    "categoryId": "computer",
+    "question": "输入网址后，DNS 在正常访问里更像什么？",
+    "options": {
+      "A": "把域名查成网络地址的通讯录",
+      "B": "把网页翻译成中文的字幕机",
+      "C": "替网页配色的工具",
+      "D": "给每张照片编号的相册"
+    },
+    "answer": "A",
+    "explanation": "DNS 帮应用查找域名对应的记录，其中常见的是 IP 地址。"
+  },
+  {
+    "id": "computer-020",
+    "categoryId": "computer",
+    "question": "网页报“404”，最贴近哪句？",
+    "options": {
+      "A": "输入密码一定错了",
+      "B": "服务器未找到所请求的资源",
+      "C": "你访问太快了",
+      "D": "电脑的 Wi-Fi 总是断开"
+    },
+    "answer": "B",
+    "explanation": "404 是 HTTP 的“未找到”。能看到远程服务器给出的 404，通常说明至少已有一次响应。"
+  },
+  {
+    "id": "computer-021",
+    "categoryId": "computer",
+    "question": "网址中 HTTPS 的 S 主要提示什么？",
+    "options": {
+      "A": "网站一定由政府运营",
+      "B": "请求会比 HTTP 快一百倍",
+      "C": "通信受到 TLS 保护",
+      "D": "网页字体更小"
+    },
+    "answer": "C",
+    "explanation": "HTTPS 保护设备与网站之间的传输，合格证书还能验证连接的域名。它不是网站内容的诚信评级。"
+  },
+  {
+    "id": "computer-022",
+    "categoryId": "computer",
+    "question": "公共链接和有权限的链接有什么差别？",
+    "options": {
+      "A": "只要链接够长就一定没人能打开",
+      "B": "两者都自动公开给搜索引擎",
+      "C": "有权限限制的链接可能还要求用指定账号登录",
+      "D": "公共链接只能由发链接的人打开"
+    },
+    "answer": "C",
+    "explanation": "链接告诉你资源在哪，访问控制决定你有没有资格进去。"
+  },
+  {
+    "id": "computer-023",
+    "categoryId": "computer",
+    "question": "二维码缺了一个角，还可能扫得出来吗？",
+    "options": {
+      "A": "只有把手机倒过来才行",
+      "B": "有可能，取决于损伤位置与纠错余量",
+      "C": "一定成功，无论缺多少",
+      "D": "不可能，少一个点就一定坏"
+    },
+    "answer": "B",
+    "explanation": "二维码能纠正一定程度的数据损坏，但关键定位图形或大量模块受损时，仍可能读不出。"
+  },
+  {
+    "id": "computer-024",
+    "categoryId": "computer",
+    "question": "二维码的三个大方块主要干什么？",
+    "options": {
+      "A": "帮助扫码器定位二维码和方向",
+      "B": "显示制作者住在哪",
+      "C": "分别存储网址的前三个字",
+      "D": "表示扫码次数"
+    },
+    "answer": "A",
+    "explanation": "这三个定位图案使扫码器在旋转或倾斜时也能找到图形的大致位置。"
+  },
+  {
+    "id": "computer-025",
+    "categoryId": "computer",
+    "question": "填写表单时，哪个做法能更可靠地区分“1、l、I”这样的字符？",
+    "options": {
+      "A": "要求大家都关闭屏幕",
+      "B": "把字改成最细的浅灰色",
+      "C": "使用字体清楚且能复制粘贴的文本",
+      "D": "把长串文本放进缩小的图片"
+    },
+    "answer": "C",
+    "explanation": "数字 1、小写 l 和大写 I 在一些字体里很像。让用户复制文本可避免逐字抄错。"
+  },
+  {
+    "id": "computer-026",
+    "categoryId": "computer",
+    "question": "明明键盘只有几十个键，为什么可以输入成千上万的汉字？",
+    "options": {
+      "A": "每个月键盘会升级一批新键",
+      "B": "电脑只能打键盘上印着的字",
+      "C": "每个汉字在键帽底下都有一颗按钮",
+      "D": "输入法把拼音或编码转换成候选字"
+    },
+    "answer": "D",
+    "explanation": "输入法让有限的按键组合对应多个字符，候选框用于解决同音和同码。"
+  },
+  {
+    "id": "computer-027",
+    "categoryId": "computer",
+    "question": "手机和电脑看到的同一个 emoji，有时画得不一样。哪项解释更合理？",
+    "options": {
+      "A": "必须是一张同样的 JPG 才叫 emoji",
+      "B": "相同编码可由不同字体绘成不同图案",
+      "C": "只有打字时的表情相同是不允许的",
+      "D": "其中一台必然中病毒了"
+    },
+    "answer": "B",
+    "explanation": "Unicode 为很多表情规定字符或字符序列，各平台可用自己的风格绘制。"
+  },
+  {
+    "id": "computer-028",
+    "categoryId": "computer",
+    "question": "一个旗帜 emoji 看着只占一个格，底层就一定只存一个字符吗？",
+    "options": {
+      "A": "只有红色旗帜由两个字符组成",
+      "B": "会自动变成一张 PNG",
+      "C": "不一定，一些旗帜由两个区域指示符组成",
+      "D": "一定，屏幕格数决定文件大小"
+    },
+    "answer": "C",
+    "explanation": "用户眼里的一个符号可以包含多项编码，这是文本计数里常见的陷阱。"
+  },
+  {
+    "id": "computer-029",
+    "categoryId": "computer",
+    "question": "二进制的“10”换成十进制是多少？",
+    "options": {
+      "A": "2",
+      "B": "1",
+      "C": "8",
+      "D": "10"
+    },
+    "answer": "A",
+    "explanation": "二进制只用 0 和 1。左边一位代表 2，右边一位代表 1，所以 10 是 2。"
+  },
+  {
+    "id": "computer-030",
+    "categoryId": "computer",
+    "question": "一字节通常有多少位？",
+    "options": {
+      "A": "16 位",
+      "B": "10 位",
+      "C": "2 位",
+      "D": "8 位"
+    },
+    "answer": "D",
+    "explanation": "常用计算机体系里 1 byte 是 8 bits。网速和文件大小的 b、B 看起来相似却差八倍。"
+  },
+  {
+    "id": "computer-031",
+    "categoryId": "computer",
+    "question": "网速稳定在 80 Mb/s，忽略开销，理论上每秒最多下载多少 MB？",
+    "options": {
+      "A": "10 MB",
+      "B": "8 MB",
+      "C": "80 MB",
+      "D": "640 MB"
+    },
+    "answer": "A",
+    "explanation": "8 bit 等于 1 byte，80 兆比特每秒换算成约 10 兆字节每秒。"
+  },
+  {
+    "id": "computer-032",
+    "categoryId": "computer",
+    "question": "屏幕标“120 Hz”，主要讲的是什么？",
+    "options": {
+      "A": "照片水印有 120 种",
+      "B": "网速一定是 120 MB/s",
+      "C": "屏幕有 120 个像素",
+      "D": "屏幕每秒最多刷新约 120 次"
+    },
+    "answer": "D",
+    "explanation": "刷新率是显示器更新画面的频率。应用实际每秒能绘制多少帧还取决于性能。"
+  },
+  {
+    "id": "computer-033",
+    "categoryId": "computer",
+    "question": "黑底白字的 OLED 手机屏，纯黑区域通常怎么显示？",
+    "options": {
+      "A": "由背光调成白光照亮",
+      "B": "通过打印一层黑墨",
+      "C": "对应像素几乎不发光",
+      "D": "在每个黑点上点亮绿色"
+    },
+    "answer": "C",
+    "explanation": "OLED 像素可以自发光，显示纯黑时可近乎关闭相关像素。LCD 一般依赖背光。"
+  },
+  {
+    "id": "computer-034",
+    "categoryId": "computer",
+    "question": "电视遥控器用手机摄像头有时能看到发光，而肉眼看不到。常见原因是？",
+    "options": {
+      "A": "遥控器只会发出紫外光",
+      "B": "肉眼见到的光全由屏幕产生",
+      "C": "有些摄像头能感到部分红外光",
+      "D": "手机把声音涂成白色"
+    },
+    "answer": "C",
+    "explanation": "许多遥控器用近红外 LED 发信号。摄像头是否看得到还受红外滤镜影响。"
+  },
+  {
+    "id": "computer-035",
+    "categoryId": "computer",
+    "question": "桌面视频会议和网盘下载的体验，哪个更容易察觉延迟高？",
+    "options": {
+      "A": "两人轮流说话的会议",
+      "B": "离线整理桌面文件",
+      "C": "后台下载一个已压缩文件",
+      "D": "阅读磁盘中的纯文本"
+    },
+    "answer": "A",
+    "explanation": "通话要一来一回，延迟容易让人互相打断。大文件下载往往更在意持续带宽。"
+  },
+  {
+    "id": "computer-036",
+    "categoryId": "computer",
+    "question": "游戏开“飞行模式”后手动打开 Wi-Fi，可不可以继续上网？",
+    "options": {
+      "A": "必须先给每个网站设白名单",
+      "B": "一定不行，模式锁死了芯片",
+      "C": "设备支持时可以",
+      "D": "只有边充电边用才行"
+    },
+    "answer": "C",
+    "explanation": "许多手机允许在飞行模式下重新启用 Wi-Fi。蜂窝网络和 Wi-Fi 是不同功能。"
+  },
+  {
+    "id": "computer-037",
+    "categoryId": "computer",
+    "question": "从零给数组下标编号，食谱数组里的第三项下标是多少？",
+    "options": {
+      "A": "1",
+      "B": "0",
+      "C": "2",
+      "D": "3"
+    },
+    "answer": "C",
+    "explanation": "从零计数依次是 0、1、2；“第几个”和“下标”相差一。"
+  },
+  {
+    "id": "computer-038",
+    "categoryId": "computer",
+    "question": "一个循环从 0 数到 4，条件是 i < 4，实际会执行几次？",
+    "options": {
+      "A": "3 次",
+      "B": "4 次",
+      "C": "0 次",
+      "D": "5 次"
+    },
+    "answer": "B",
+    "explanation": "执行的 i 是 0、1、2、3。等于 4 时不满足“小于 4”。"
+  },
+  {
+    "id": "computer-039",
+    "categoryId": "computer",
+    "question": "下面哪一件事最像缓存？",
+    "options": {
+      "A": "把调料改成两个同名瓶子",
+      "B": "每次做饭都去工厂买盐",
+      "C": "把常用调料从橱柜拿到灶台旁",
+      "D": "把厨房所有东西都扔掉"
+    },
+    "answer": "C",
+    "explanation": "缓存把常用数据放在容易取的位置。用完的调料和过时的数据都需要及时更新。"
+  },
+  {
+    "id": "computer-040",
+    "categoryId": "computer",
+    "question": "数据库查询看“索引”，最像翻书时先看哪页？",
+    "options": {
+      "A": "整本书的封面",
+      "B": "版权页上的印数",
+      "C": "纸张克重说明",
+      "D": "按关键词列出页码的索引"
+    },
+    "answer": "D",
+    "explanation": "索引维护了查找用的数据结构，可以快速定位记录，但也要占空间和维护成本。"
+  },
+  {
+    "id": "computer-041",
+    "categoryId": "computer",
+    "question": "排队取号时，先来的人通常先被叫到。对应哪种数据结构的基本规则？",
+    "options": {
+      "A": "栈",
+      "B": "队列",
+      "C": "树",
+      "D": "集合"
+    },
+    "answer": "B",
+    "explanation": "队列常用先进先出。栈更像叠盘子，最后放的那个最先拿走。"
+  },
+  {
+    "id": "computer-042",
+    "categoryId": "computer",
+    "question": "编辑器反复按撤销，为什么先撤掉最新一步？",
+    "options": {
+      "A": "软件会挑最短的句子先删",
+      "B": "过去的操作总比现在更重要",
+      "C": "撤销历史通常按后进先出处理",
+      "D": "系统只支持撤销两步"
+    },
+    "answer": "C",
+    "explanation": "撤销顺序像从栈顶抽纸，先取最后放进去的一张。"
+  },
+  {
+    "id": "computer-043",
+    "categoryId": "computer",
+    "question": "电话簿按姓氏排序。要找特定姓氏，反复翻到剩余范围中间是什么思路？",
+    "options": {
+      "A": "穷举密码",
+      "B": "逐页扫描",
+      "C": "随机游走",
+      "D": "二分查找"
+    },
+    "answer": "D",
+    "explanation": "每次用排序结果丢掉大约一半范围，这是二分查找的关键。"
+  },
+  {
+    "id": "computer-044",
+    "categoryId": "computer",
+    "question": "电脑把菜单项按字母排序后，两项同名仍保留原来的相对先后。这叫排序的什么性质？",
+    "options": {
+      "A": "保密性",
+      "B": "不可逆性",
+      "C": "并行性",
+      "D": "稳定性"
+    },
+    "answer": "D",
+    "explanation": "稳定排序会保持排序键相等的项目之前的排列顺序。"
+  },
+  {
+    "id": "computer-045",
+    "categoryId": "computer",
+    "question": "旧式电脑鼠标为什么底下有个球？",
+    "options": {
+      "A": "用来把鼠标黏在桌面",
+      "B": "给无线充电线圈当磁芯",
+      "C": "让两个滚轴感知水平和垂直移动",
+      "D": "当配重让鼠标砸不坏"
+    },
+    "answer": "C",
+    "explanation": "机械鼠标靠球带动互相垂直的滚轴，分别获得两个方向的移动量。"
+  },
+  {
+    "id": "computer-046",
+    "categoryId": "computer",
+    "question": "盲打时，许多键盘上哪个键的一对小凸起用来定位左右食指？",
+    "options": {
+      "A": "F 和 J",
+      "B": "Q 和 P",
+      "C": "X 和 M",
+      "D": "A 和 L"
+    },
+    "answer": "A",
+    "explanation": "F 和 J 在主键位上，是常见的触觉锚点。手可以不用低头找回基本位置。"
+  },
+  {
+    "id": "computer-047",
+    "categoryId": "computer",
+    "question": "GIF 动图有时颜色像一层一层的。它每个图像帧的色板通常最多多少色？",
+    "options": {
+      "A": "1,024 色",
+      "B": "256 色",
+      "C": "16 色",
+      "D": "约 1,670 万色"
+    },
+    "answer": "B",
+    "explanation": "GIF 单个调色板最多 256 项，复杂渐变需要近似或抖动处理。"
+  },
+  {
+    "id": "computer-048",
+    "categoryId": "computer",
+    "question": "电脑把相同内容的两个文件算出很不一样的校验值。用的是同一种确定算法、也没有额外参数，最合理的判断？",
+    "options": {
+      "A": "算法根据电脑心情变化",
+      "B": "实际参与计算的字节不同",
+      "C": "文件越大校验值一定越小",
+      "D": "文件名一定长得一样"
+    },
+    "answer": "B",
+    "explanation": "确定算法对完全相同的输入给出相同输出。看起来一样的文本仍可能有不同编码或换行。"
+  },
+  {
+    "id": "computer-049",
+    "categoryId": "computer",
+    "question": "看到 ZIP 压缩包 100 MB，里面的文件解压后一定也是 100 MB 吗？",
+    "options": {
+      "A": "不一定，压缩可以减少存储字节",
+      "B": "一定，否则文件就坏了",
+      "C": "一定更小",
+      "D": "解压后一定为零"
+    },
+    "answer": "A",
+    "explanation": "压缩前后体积本来就可能不同。已经压缩过的视频一般比重复文本更难继续缩小。"
+  },
+  {
+    "id": "computer-050",
+    "categoryId": "computer",
+    "question": "“大模型为一句自信满满的话编出不存在的出处”常叫什么？",
+    "options": {
+      "A": "幻觉",
+      "B": "压缩失真",
+      "C": "字符转义",
+      "D": "死锁"
+    },
+    "answer": "A",
+    "explanation": "模型可能生成看似合理的错误内容。语气自信并不是出处真实的证据。"
+  },
+  {
+    "id": "history-001",
+    "categoryId": "history",
+    "question": "下面两件事哪件更早：牛津已有教学记录，还是阿兹特克帝国建立？",
+    "options": {
+      "A": "两件事发生在同一年",
+      "B": "阿兹特克帝国建立",
+      "C": "牛津已有教学记录",
+      "D": "牛津是在帝国灭亡后才开始教学"
+    },
+    "answer": "C",
+    "explanation": "牛津的教学记录可追溯至约 1096 年；通常所说的阿兹特克帝国建立于 1428 年。"
+  },
+  {
+    "id": "history-002",
+    "categoryId": "history",
+    "question": "假设埃及艳后能跳到任一事件发生的年份，哪件离她自己的时代更近？",
+    "options": {
+      "A": "吉萨大金字塔建成",
+      "B": "人类首次登月",
+      "C": "吉萨大金字塔建成只比她早一百年",
+      "D": "两者恰好一样近"
+    },
+    "answer": "B",
+    "explanation": "克娄巴特拉七世生活在公元前 1 世纪。大金字塔在约四千五百年前建成，登月在 1969 年。"
+  },
+  {
+    "id": "history-003",
+    "categoryId": "history",
+    "question": "世界上最早投入运营的一批公共铁路出现时，人们穿着什么坐车更合理？",
+    "options": {
+      "A": "二战后的飞行夹克",
+      "B": "古罗马式托加长袍",
+      "C": "17 世纪宫廷大假发",
+      "D": "19 世纪的长外套和帽子"
+    },
+    "answer": "D",
+    "explanation": "英国斯托克顿至达灵顿铁路在 1825 年开通。蒸汽铁路进入日常生活是在 19 世纪。"
+  },
+  {
+    "id": "history-004",
+    "categoryId": "history",
+    "question": "长城是哪个朝代一天之内从头到尾修完的？",
+    "options": {
+      "A": "汉朝建立当天修完",
+      "B": "没有，多个时期长期修筑",
+      "C": "明朝末年一天修完",
+      "D": "秦朝统一当天修完"
+    },
+    "answer": "B",
+    "explanation": "不同地区的长城遗迹分属多个时期，今天常见的许多砖石长城是明代修筑或重修的。"
+  },
+  {
+    "id": "history-005",
+    "categoryId": "history",
+    "question": "兵马俑刚造好时，最接近哪种样子？",
+    "options": {
+      "A": "很多俑有彩绘",
+      "B": "只做成了墨黑色",
+      "C": "只有眼睛有颜色",
+      "D": "每尊都用纯铜铸成"
+    },
+    "answer": "A",
+    "explanation": "考古发现兵马俑有彩绘残留，出土后颜料和底层的保存很困难。"
+  },
+  {
+    "id": "history-006",
+    "categoryId": "history",
+    "question": "“秦始皇”和“汉武帝”放在一起，谁先在位？",
+    "options": {
+      "A": "秦始皇",
+      "B": "汉武帝",
+      "C": "同时在位",
+      "D": "两人都在唐朝在位"
+    },
+    "answer": "A",
+    "explanation": "秦始皇于公元前 221 年统一六国。汉武帝于公元前 141 年即位。"
+  },
+  {
+    "id": "history-007",
+    "categoryId": "history",
+    "question": "东汉蔡伦通常与哪件事相联系？",
+    "options": {
+      "A": "第一次驾船下西洋",
+      "B": "制定《大明律》",
+      "C": "发明活字印刷",
+      "D": "改进造纸工艺"
+    },
+    "answer": "D",
+    "explanation": "蔡伦因改进并推广造纸方法著称。考古发现有早于蔡伦的纸类实物，所以不宜笼统称他凭空发明了纸。"
+  },
+  {
+    "id": "history-008",
+    "categoryId": "history",
+    "question": "毕昇的活字与整版雕刻相比，最关键的不同是什么？",
+    "options": {
+      "A": "每一页只允许印一个字",
+      "B": "印过的字不能再次使用",
+      "C": "单个字可以拆下来重复排版",
+      "D": "每张纸都能自动变彩色"
+    },
+    "answer": "C",
+    "explanation": "北宋毕昇的泥活字可拆散重排。《梦溪笔谈》记录了这种工艺。"
+  },
+  {
+    "id": "history-009",
+    "categoryId": "history",
+    "question": "北宋纸币“交子”早期起源于哪里？",
+    "options": {
+      "A": "四川",
+      "B": "辽宁",
+      "C": "山东",
+      "D": "广东"
+    },
+    "answer": "A",
+    "explanation": "四川流通铁钱，携带沉重。商人使用的纸质凭证后来发展为交子，北宋还设了交子务。"
+  },
+  {
+    "id": "history-010",
+    "categoryId": "history",
+    "question": "唐朝僧人玄奘最著名的旅行主要是去哪里？",
+    "options": {
+      "A": "印度及其周边",
+      "B": "日本列岛",
+      "C": "澳大利亚",
+      "D": "埃及"
+    },
+    "answer": "A",
+    "explanation": "他赴南亚求取佛典，返唐后参加翻译。《西游记》借用了取经背景，又添了许多虚构冒险。"
+  },
+  {
+    "id": "history-011",
+    "categoryId": "history",
+    "question": "《马可·波罗游记》里描述的忽必烈是哪个王朝的开国皇帝？",
+    "options": {
+      "A": "清朝",
+      "B": "明朝",
+      "C": "唐朝",
+      "D": "元朝"
+    },
+    "answer": "D",
+    "explanation": "忽必烈在 1271 年定国号为大元，属于元朝开国阶段。"
+  },
+  {
+    "id": "history-012",
+    "categoryId": "history",
+    "question": "台北故宫收藏的《快雪时晴帖》相传是哪位书法家的作品？",
+    "options": {
+      "A": "柳公权",
+      "B": "王羲之",
+      "C": "颜真卿",
+      "D": "赵孟頫"
+    },
+    "answer": "B",
+    "explanation": "它是一通信札，传统上归于王羲之。馆藏墨迹的版本与摹传问题可以另聊。"
+  },
+  {
+    "id": "history-013",
+    "categoryId": "history",
+    "question": "郑和第一次下西洋时，在位的明朝皇帝是谁？",
+    "options": {
+      "A": "明神宗朱翊钧",
+      "B": "明思宗朱由检",
+      "C": "明成祖朱棣",
+      "D": "明太祖朱元璋"
+    },
+    "answer": "C",
+    "explanation": "1405 年，永乐年间首次出航。郑和船队前后七下西洋。"
+  },
+  {
+    "id": "history-014",
+    "categoryId": "history",
+    "question": "现今北京故宫主体最初在哪个朝代建成？",
+    "options": {
+      "A": "元朝",
+      "B": "明朝",
+      "C": "清朝",
+      "D": "宋朝"
+    },
+    "answer": "B",
+    "explanation": "紫禁城在明代永乐年间营建，1420 年基本建成。清代沿用并重建过许多部分。"
+  },
+  {
+    "id": "history-015",
+    "categoryId": "history",
+    "question": "“清明上河图”的北宋首都，如今是哪个城市？",
+    "options": {
+      "A": "西安",
+      "B": "开封",
+      "C": "杭州",
+      "D": "南京"
+    },
+    "answer": "B",
+    "explanation": "画中的汴京是现在的河南开封。长卷很像一段能从头滑到尾的城市慢镜头。"
+  },
+  {
+    "id": "history-016",
+    "categoryId": "history",
+    "question": "敦煌莫高窟的“藏经洞”是谁在 1900 年发现的？",
+    "options": {
+      "A": "王圆箓",
+      "B": "徐霞客",
+      "C": "玄奘",
+      "D": "张骞"
+    },
+    "answer": "A",
+    "explanation": "王圆箓当时在莫高窟活动，发现的洞里有大量写本与其他文物，今称第 17 窟。"
+  },
+  {
+    "id": "history-017",
+    "categoryId": "history",
+    "question": "故宫太和殿前的日晷，主要用来看什么？",
+    "options": {
+      "A": "降雨量",
+      "B": "殿内温度",
+      "C": "时间",
+      "D": "风向"
+    },
+    "answer": "C",
+    "explanation": "日晷用日影位置计时。没有阳光时，这块古代“表盘”就没法正常工作。"
+  },
+  {
+    "id": "history-018",
+    "categoryId": "history",
+    "question": "《史记》的作者是谁？",
+    "options": {
+      "A": "班固",
+      "B": "范晔",
+      "C": "司马光",
+      "D": "司马迁"
+    },
+    "answer": "D",
+    "explanation": "司马迁写《史记》，司马光主持编纂《资治通鉴》。两位司马常把人考晕。"
+  },
+  {
+    "id": "history-019",
+    "categoryId": "history",
+    "question": "维护驿路的古代“驿站”，主要服务什么？",
+    "options": {
+      "A": "举行民间歌唱比赛",
+      "B": "专供私人随意收发包裹",
+      "C": "传递公文和接待公务人员",
+      "D": "存放各地的国库黄金"
+    },
+    "answer": "C",
+    "explanation": "驿站靠接力组织交通通信，为公文、使者等提供换马和歇脚条件。"
+  },
+  {
+    "id": "history-020",
+    "categoryId": "history",
+    "question": "今天常说的“丝绸之路”，最准确的理解是？",
+    "options": {
+      "A": "从一开始就只运丝绸的单线路",
+      "B": "跨地区交流的一组路线",
+      "C": "一条铺满丝绸的官道",
+      "D": "一座古城内的普通街巷"
+    },
+    "answer": "B",
+    "explanation": "丝绸、香料、技术和观念都可通过多条路线流动，交流方向也不止一个。"
+  },
+  {
+    "id": "history-021",
+    "categoryId": "history",
+    "question": "武则天称帝时，国号改成了什么？",
+    "options": {
+      "A": "汉",
+      "B": "周",
+      "C": "秦",
+      "D": "隋"
+    },
+    "answer": "B",
+    "explanation": "690 年武则天称帝，国号周，历史上常称武周，以免和先秦的周混淆。"
+  },
+  {
+    "id": "history-022",
+    "categoryId": "history",
+    "question": "成语“洛阳纸贵”讲的是一部作品太火，大家争相抄写。传说那部作品是？",
+    "options": {
+      "A": "王羲之《兰亭集序》",
+      "B": "曹雪芹《红楼梦》",
+      "C": "左思《三都赋》",
+      "D": "司马迁《史记》"
+    },
+    "answer": "C",
+    "explanation": "《晋书·左思传》记载，都城洛阳许多人抄写《三都赋》，带动纸价上涨。这像手抄年代的爆款。"
+  },
+  {
+    "id": "history-023",
+    "categoryId": "history",
+    "question": "电报和电话在 19 世纪先后普及。哪种能直接传输人声？",
+    "options": {
+      "A": "两种都只能传图片",
+      "B": "传统摩尔斯电报",
+      "C": "电话",
+      "D": "两种最初都能"
+    },
+    "answer": "C",
+    "explanation": "传统电报把消息编码成信号；电话把人声转成信号，另一端再还原声音。"
+  },
+  {
+    "id": "history-024",
+    "categoryId": "history",
+    "question": "英国第一条地下铁路在 1863 年开通，当时列车靠什么动力？",
+    "options": {
+      "A": "磁悬浮",
+      "B": "锂电池",
+      "C": "柴油机车",
+      "D": "蒸汽机车"
+    },
+    "answer": "D",
+    "explanation": "伦敦早期地铁用蒸汽机车。隧道里的烟和热也是后来推进电气化的理由之一。"
+  },
+  {
+    "id": "history-025",
+    "categoryId": "history",
+    "question": "最初的现代奥运会于 1896 年在哪里举行？",
+    "options": {
+      "A": "伦敦",
+      "B": "雅典",
+      "C": "巴黎",
+      "D": "罗马"
+    },
+    "answer": "B",
+    "explanation": "1896 年的雅典奥运会是首届现代奥运会。古代奥运则与奥林匹亚有关。"
+  },
+  {
+    "id": "history-026",
+    "categoryId": "history",
+    "question": "美国独立宣言对应哪一年？",
+    "options": {
+      "A": "1815 年",
+      "B": "1789 年",
+      "C": "1776 年",
+      "D": "1914 年"
+    },
+    "answer": "C",
+    "explanation": "1776 年 7 月 4 日通过独立宣言，后来成为美国独立日。"
+  },
+  {
+    "id": "history-027",
+    "categoryId": "history",
+    "question": "拿破仑最后一次战役是哪场？",
+    "options": {
+      "A": "滑铁卢战役",
+      "B": "莱比锡战役",
+      "C": "特拉法尔加海战",
+      "D": "奥斯特里茨战役"
+    },
+    "answer": "A",
+    "explanation": "1815 年滑铁卢战败结束了拿破仑的百日王朝，此后他被流放到圣赫勒拿岛。"
+  },
+  {
+    "id": "history-028",
+    "categoryId": "history",
+    "question": "传说让法国人“没面包就吃蛋糕”的名言，关于玛丽·安托瓦内特最稳妥的说法是什么？",
+    "options": {
+      "A": "她是在加冕当天向全国广播说的",
+      "B": "这句话只可能是拿破仑说的",
+      "C": "有她亲笔写下的演讲稿",
+      "D": "没有可靠证据是她说的"
+    },
+    "answer": "D",
+    "explanation": "类似故事早已见于卢梭的记述，且没有指认她。流传最广的名言不一定有本人署名。"
+  },
+  {
+    "id": "history-029",
+    "categoryId": "history",
+    "question": "哪场革命常用“攻占巴士底狱”作为象征性开端？",
+    "options": {
+      "A": "法国大革命",
+      "B": "美国独立战争",
+      "C": "俄国十月革命",
+      "D": "英国光荣革命"
+    },
+    "answer": "A",
+    "explanation": "1789 年 7 月 14 日巴黎民众攻占巴士底狱，这一天后来成为法国国庆日。"
+  },
+  {
+    "id": "history-030",
+    "categoryId": "history",
+    "question": "谁在 1969 年先踏上月球表面？",
+    "options": {
+      "A": "尤里·加加林",
+      "B": "尼尔·阿姆斯特朗",
+      "C": "迈克尔·柯林斯",
+      "D": "巴兹·奥尔德林"
+    },
+    "answer": "B",
+    "explanation": "阿姆斯特朗先下梯，奥尔德林随后。柯林斯留在绕月的指令舱里。"
+  },
+  {
+    "id": "history-031",
+    "categoryId": "history",
+    "question": "人类太空史上第一个绕地球飞行的人是谁？",
+    "options": {
+      "A": "尼尔·阿姆斯特朗",
+      "B": "艾伦·谢泼德",
+      "C": "尤里·加加林",
+      "D": "杨利伟"
+    },
+    "answer": "C",
+    "explanation": "1961 年加加林乘坐东方一号执行绕地飞行，任务一共约 108 分钟。"
+  },
+  {
+    "id": "history-032",
+    "categoryId": "history",
+    "question": "柏林墙在 1989 年开放，通常被看作哪段历史的标志性转折？",
+    "options": {
+      "A": "冷战接近结束",
+      "B": "德国在 19 世纪完成统一",
+      "C": "拿破仑退位",
+      "D": "第一次世界大战爆发"
+    },
+    "answer": "A",
+    "explanation": "边界开放成为欧洲政治剧变的标志。两德在 1990 年实现统一。"
+  },
+  {
+    "id": "history-033",
+    "categoryId": "history",
+    "question": "泰坦尼克号首次横渡大西洋的航程，撞上的是什么？",
+    "options": {
+      "A": "另一艘客轮",
+      "B": "废弃灯塔",
+      "C": "冰山",
+      "D": "漂浮货柜"
+    },
+    "answer": "C",
+    "explanation": "1912 年泰坦尼克号在首航途中撞上冰山，随后沉没。"
+  },
+  {
+    "id": "history-034",
+    "categoryId": "history",
+    "question": "维苏威火山在公元 79 年喷发，埋住了哪座古城？",
+    "options": {
+      "A": "庞贝",
+      "B": "斯巴达",
+      "C": "威尼斯",
+      "D": "雅典"
+    },
+    "answer": "A",
+    "explanation": "火山灰等喷发物覆盖了庞贝，意外留下罗马时代街道和日常生活的遗迹。"
+  },
+  {
+    "id": "history-035",
+    "categoryId": "history",
+    "question": "罗塞塔石碑上有几套文字系统，帮助后人读懂埃及象形文字？",
+    "options": {
+      "A": "两套",
+      "B": "五套",
+      "C": "一套",
+      "D": "三套"
+    },
+    "answer": "D",
+    "explanation": "同一敕令用了埃及象形文字、世俗体和古希腊文。已知的希腊文提供了解读线索。"
+  },
+  {
+    "id": "history-036",
+    "categoryId": "history",
+    "question": "中世纪欧洲有人用空心鹅毛杆写字，最常见的做法是什么？",
+    "options": {
+      "A": "把羽毛烧黑后当纸",
+      "B": "削尖后蘸墨",
+      "C": "灌入石墨磨成铅笔",
+      "D": "用原毛端轻敲键盘"
+    },
+    "answer": "B",
+    "explanation": "把羽管做成笔尖，每写一阵需要重新蘸墨，形态类似后来蘸水笔。"
+  },
+  {
+    "id": "history-037",
+    "categoryId": "history",
+    "question": "古罗马流传下来的壁画表现过什么形式的街头广告？",
+    "options": {
+      "A": "竞选推荐文字",
+      "B": "滚动 LED 文字",
+      "C": "印有二维码的优惠券",
+      "D": "红绿灯倒计时"
+    },
+    "answer": "A",
+    "explanation": "庞贝墙上的竞选涂写为候选人拉票。墙在古代也可以是公共信息板。"
+  },
+  {
+    "id": "history-038",
+    "categoryId": "history",
+    "question": "如果想拿一枚古罗马硬币猜当时谁掌权，最值得先看哪里？",
+    "options": {
+      "A": "边缘有没有条形码",
+      "B": "背面有没有二维码",
+      "C": "正面的肖像和铭文",
+      "D": "硬币是否留下透明水印"
+    },
+    "answer": "C",
+    "explanation": "不少罗马帝国时期钱币会用肖像、称号和铭文展示统治者，也是送进千家万户的政治形象。"
+  },
+  {
+    "id": "history-039",
+    "categoryId": "history",
+    "question": "雅典古代城邦里，用陶片写名字可能是在干什么？",
+    "options": {
+      "A": "预约抢购音乐会门票",
+      "B": "投票决定流放某人",
+      "C": "为陶器烧制人签收",
+      "D": "登记电报收信人"
+    },
+    "answer": "B",
+    "explanation": "陶片放逐使用写有名字的碎陶片，是古雅典政治制度中很特别的投票做法。"
+  },
+  {
+    "id": "history-040",
+    "categoryId": "history",
+    "question": "为什么不少欧洲博物馆里能看见早期印刷《圣经》？与哪位德意志印刷先驱有关？",
+    "options": {
+      "A": "古登堡",
+      "B": "哥白尼",
+      "C": "牛顿",
+      "D": "法拉第"
+    },
+    "answer": "A",
+    "explanation": "古登堡以欧洲早期金属活字印刷体系闻名。十五世纪印刷的古登堡圣经是代表作。"
+  },
+  {
+    "id": "history-041",
+    "categoryId": "history",
+    "question": "中国商代甲骨文最常见的载体是什么？",
+    "options": {
+      "A": "陶瓷花瓶内壁",
+      "B": "竹纸和丝绸",
+      "C": "青铜镜背面",
+      "D": "龟甲和兽骨"
+    },
+    "answer": "D",
+    "explanation": "殷墟出土的甲骨常用于占卜记录，典型载体是龟腹甲和牛肩胛骨。"
+  },
+  {
+    "id": "history-042",
+    "categoryId": "history",
+    "question": "在介绍三星堆时，哪一种文物常被当成“辨认度拉满”的代表？",
+    "options": {
+      "A": "清宫珐琅钟",
+      "B": "青铜纵目面具",
+      "C": "秦代陶马",
+      "D": "唐代三彩骆驼"
+    },
+    "answer": "B",
+    "explanation": "三星堆的青铜纵目面具造型醒目，反映古蜀文化独特的青铜艺术。"
+  },
+  {
+    "id": "history-043",
+    "categoryId": "history",
+    "question": "1895 年卢米埃尔兄弟在巴黎举行著名放映。观众在节目里可能看到哪一幕？",
+    "options": {
+      "A": "工人走出工厂",
+      "B": "汽车在好莱坞街头追逐",
+      "C": "登月舱落在月球",
+      "D": "机器人为观众讲解"
+    },
+    "answer": "A",
+    "explanation": "工人下班是卢米埃尔兄弟的代表性早期影片题材。电影最初就能靠平常生活令人惊讶。"
+  },
+  {
+    "id": "history-044",
+    "categoryId": "history",
+    "question": "“八小时工作制”作为近代劳工运动议题，主要在争取什么？",
+    "options": {
+      "A": "周末开八小时运动会",
+      "B": "允许商店八点前禁止营业",
+      "C": "每个工人只能在岗八天",
+      "D": "限制每日工作时长"
+    },
+    "answer": "D",
+    "explanation": "名字中的八小时指每日工作的时间。争论的关键是如何划定工作、休息和个人时间。"
+  },
+  {
+    "id": "history-045",
+    "categoryId": "history",
+    "question": "在欧洲的地理大发现叙事中，达·伽马的船队绕过好望角后抵达哪里？",
+    "options": {
+      "A": "冰岛",
+      "B": "印度",
+      "C": "巴西",
+      "D": "格陵兰"
+    },
+    "answer": "B",
+    "explanation": "达·伽马经非洲南端到达印度，开辟了葡萄牙绕非洲赴印度的航路。"
+  },
+  {
+    "id": "history-046",
+    "categoryId": "history",
+    "question": "在共和时代的罗马，词语“元老院”更接近什么？",
+    "options": {
+      "A": "古罗马的造币图案",
+      "B": "演出角斗的竞技场",
+      "C": "给儿童看诊的医院",
+      "D": "讨论政治事务的权力机构"
+    },
+    "answer": "D",
+    "explanation": "元老院在罗马共和政治里有重要影响力。名字虽有“院”，并非供老人疗养的场所。"
+  },
+  {
+    "id": "history-047",
+    "categoryId": "history",
+    "question": "福特让汽车更容易大量生产，最著名的生产改进是什么？",
+    "options": {
+      "A": "一家工厂只由一个工人做整车",
+      "B": "所有零件都从同一块木头雕出",
+      "C": "每辆车都手写说明书",
+      "D": "移动式装配流水线"
+    },
+    "answer": "D",
+    "explanation": "标准化零件配合移动流水线，把制造拆解成按顺序进行的工序。"
+  },
+  {
+    "id": "history-048",
+    "categoryId": "history",
+    "question": "“石头、铜、铁”放在考古年代里，青铜时代通常在什么位置？",
+    "options": {
+      "A": "铁器时代之后",
+      "B": "一定与石器时代同年开始",
+      "C": "石器时代之后、铁器时代之前",
+      "D": "早于石器时代"
+    },
+    "answer": "C",
+    "explanation": "石器、青铜、铁的三期划分是概括。具体地区的时代转换并不同步。"
+  },
+  {
+    "id": "history-049",
+    "categoryId": "history",
+    "question": "中国的世界遗产“大运河”，古代运输中尤其重要的是哪类物资？",
+    "options": {
+      "A": "石油化工原料",
+      "B": "蒸汽机车",
+      "C": "深海鱼雷",
+      "D": "漕粮"
+    },
+    "answer": "D",
+    "explanation": "大运河以水路沟通区域，运粮进京是重要的历史功能之一。"
+  },
+  {
+    "id": "history-050",
+    "categoryId": "history",
+    "question": "如果穿越到 15 世纪末的欧洲，哪样东西最难在当地餐桌上见到？",
+    "options": {
+      "A": "从美洲传入的土豆",
+      "B": "葡萄酒",
+      "C": "洋葱",
+      "D": "小麦面包"
+    },
+    "answer": "A",
+    "explanation": "土豆原产南美洲，后来经跨大西洋交流进入欧洲。传统菜里看似本地的食材，不一定自古就在当地。"
+  },
+  {
+    "id": "finance-001",
+    "categoryId": "finance",
+    "question": "一张 100 元购物卡先打八折，再在折后价上打九折。最后多少钱？",
+    "options": {
+      "A": "72 元",
+      "B": "70 元",
+      "C": "90 元",
+      "D": "80 元"
+    },
+    "answer": "A",
+    "explanation": "两次折扣相乘，100 × 0.8 × 0.9 = 72。八折再九折不是直接减三成。"
+  },
+  {
+    "id": "finance-002",
+    "categoryId": "finance",
+    "question": "一件 100 元的东西先涨 20%，然后从新价格跌 20%。现在多少钱？",
+    "options": {
+      "A": "96 元",
+      "B": "104 元",
+      "C": "100 元",
+      "D": "80 元"
+    },
+    "answer": "A",
+    "explanation": "先涨到 120 元，再乘 0.8，得到 96 元。两次计算的基数不一样。"
+  },
+  {
+    "id": "finance-003",
+    "categoryId": "finance",
+    "question": "一份 100 元资产跌了一半，剩下的钱要涨多少才能回本？",
+    "options": {
+      "A": "100%",
+      "B": "50%",
+      "C": "25%",
+      "D": "75%"
+    },
+    "answer": "A",
+    "explanation": "从 50 元回到 100 元，要让 50 元翻倍。下跌比例和回本所需涨幅不是一对相反数。"
+  },
+  {
+    "id": "finance-004",
+    "categoryId": "finance",
+    "question": "原价写 200 元、直接售价 120 元。广告说“省 80 元”，什么时候这句话最有意义？",
+    "options": {
+      "A": "200 元是可信的对照价",
+      "B": "只要把原价写得够大",
+      "C": "只要用了红色字体",
+      "D": "店里其他商品都标 200 元"
+    },
+    "answer": "A",
+    "explanation": "折扣依赖对照价。比较实际能成交的价格，才知道有没有真的省钱。"
+  },
+  {
+    "id": "finance-005",
+    "categoryId": "finance",
+    "question": "三家店卖同款：甲 100 元包邮，乙 95 元加 8 元运费，丙 98 元加 5 元运费。买一件哪家最便宜？",
+    "options": {
+      "A": "甲",
+      "B": "丙",
+      "C": "三家一样",
+      "D": "乙"
+    },
+    "answer": "A",
+    "explanation": "结账总价分别是 100、103、103。商品页最小的数字未必是到手价。"
+  },
+  {
+    "id": "finance-006",
+    "categoryId": "finance",
+    "question": "电影票已经付了且不能退款。电影很差，继续看还是出去，哪项最相关？",
+    "options": {
+      "A": "票根是不是彩色",
+      "B": "谁先买的票",
+      "C": "接下来留下和离开各有什么收益和代价",
+      "D": "必须看完才能把钱赚回来"
+    },
+    "answer": "C",
+    "explanation": "已经付掉且无法收回的钱叫沉没成本，应把注意力放在还可以改变的结果上。"
+  },
+  {
+    "id": "finance-007",
+    "categoryId": "finance",
+    "question": "免费音乐会与一场想看的电影同一时间。你选音乐会，主要放弃了什么？",
+    "options": {
+      "A": "看电影本可以带来的价值",
+      "B": "当天的所有娱乐时间",
+      "C": "已经到手的免费入场券",
+      "D": "音乐会的票面价格"
+    },
+    "answer": "A",
+    "explanation": "机会成本是最好的被放弃选项的价值。免费项目也可能有机会成本。"
+  },
+  {
+    "id": "finance-008",
+    "categoryId": "finance",
+    "question": "两种账号方案：甲每月 20 元，乙一次付 180 元用一年。只用 6 个月且能随时停甲，哪种总支出低？",
+    "options": {
+      "A": "甲低 60 元",
+      "B": "乙低 20 元",
+      "C": "乙低 60 元",
+      "D": "一样，都是 120 元"
+    },
+    "answer": "A",
+    "explanation": "甲是 20 × 6 = 120 元，乙是 180 元。用不满一年的时候，年卡未必划算。"
+  },
+  {
+    "id": "finance-009",
+    "categoryId": "finance",
+    "question": "下单后看到“已有 30 万人买过”，这条数字单独能证明什么？",
+    "options": {
+      "A": "证明你买了不会后悔",
+      "B": "证明这件商品一定最低价",
+      "C": "只能作为销量信息，不能保证商品适合你",
+      "D": "证明每位买家都盈利了"
+    },
+    "answer": "C",
+    "explanation": "他人选择会影响自己的判断，但销量不是价格、质量或个人适用性的充分证据。"
+  },
+  {
+    "id": "finance-010",
+    "categoryId": "finance",
+    "question": "如果每杯 12 元，买四杯送一杯，五杯一起拿，平均每杯实际多少钱？",
+    "options": {
+      "A": "10.80 元",
+      "B": "8 元",
+      "C": "9.60 元",
+      "D": "12 元"
+    },
+    "answer": "C",
+    "explanation": "共付 48 元，拿到 5 杯，每杯平均 9.60 元。"
+  },
+  {
+    "id": "finance-011",
+    "categoryId": "finance",
+    "question": "100 元按年复利 10%，两年后变多少？",
+    "options": {
+      "A": "121 元",
+      "B": "122 元",
+      "C": "110 元",
+      "D": "120 元"
+    },
+    "answer": "A",
+    "explanation": "第一年是 110 元，第二年按 110 元再长 10%，所以是 121 元。多出的 1 元是利息也生了利息。"
+  },
+  {
+    "id": "finance-012",
+    "categoryId": "finance",
+    "question": "100 元按年单利 10%，三年后本息总计多少？",
+    "options": {
+      "A": "103 元",
+      "B": "121 元",
+      "C": "133.10 元",
+      "D": "130 元"
+    },
+    "answer": "D",
+    "explanation": "单利始终用本金 100 元计算，每年增加 10 元，三年一共增加 30 元。"
+  },
+  {
+    "id": "finance-013",
+    "categoryId": "finance",
+    "question": "在费率、风险和领取条件都相同，而且今天拿到的钱可以赚正利息时，今天拿 100 元还是一年后拿 100 元通常更值钱？",
+    "options": {
+      "A": "两者始终相同",
+      "B": "今天拿 100 元",
+      "C": "一年后拿 100 元",
+      "D": "由收到时面额的颜色决定"
+    },
+    "answer": "B",
+    "explanation": "今天拿到的钱有一年的使用或生息机会，这是货币的时间价值。"
+  },
+  {
+    "id": "finance-014",
+    "categoryId": "finance",
+    "question": "去年一篮商品 100 元，今年要 110 元。只按这篮商品算，价格涨了多少？",
+    "options": {
+      "A": "11%",
+      "B": "1%",
+      "C": "110%",
+      "D": "10%"
+    },
+    "answer": "D",
+    "explanation": "价格增加 10 元，除以上年的 100 元是 10%。这是一篮商品的涨幅，不能代表每件商品。"
+  },
+  {
+    "id": "finance-015",
+    "categoryId": "finance",
+    "question": "工资提高 3%，常买的一篮货涨价 5%。如果其他条件不变，工资对这篮货的购买力如何？",
+    "options": {
+      "A": "一定翻倍",
+      "B": "下降",
+      "C": "上升",
+      "D": "完全不变"
+    },
+    "answer": "B",
+    "explanation": "用 1.03 除以 1.05，结果小于 1。工资数字增加，不代表能买到更多东西。"
+  },
+  {
+    "id": "finance-016",
+    "categoryId": "finance",
+    "question": "当汇率从“1 美元换 7 元人民币”变为“1 美元换 7.5 元人民币”，同样的 100 美元要多花多少人民币？",
+    "options": {
+      "A": "75 元",
+      "B": "5 元",
+      "C": "7.5 元",
+      "D": "50 元"
+    },
+    "answer": "D",
+    "explanation": "原来需 700 元，现在需 750 元。题目忽略兑换手续费。"
+  },
+  {
+    "id": "finance-017",
+    "categoryId": "finance",
+    "question": "金额 10,000 元，费率减少 25 个基点，按金额算少了多少费用？",
+    "options": {
+      "A": "25 元",
+      "B": "2,500 元",
+      "C": "2.50 元",
+      "D": "250 元"
+    },
+    "answer": "A",
+    "explanation": "1 个基点等于 0.01 个百分点。25 个基点是 0.25%，乘 10,000 得 25 元。"
+  },
+  {
+    "id": "finance-018",
+    "categoryId": "finance",
+    "question": "“收益率从 2% 到 3%”增加了几个百分点？",
+    "options": {
+      "A": "1 个百分点",
+      "B": "3 个百分点",
+      "C": "50 个百分点",
+      "D": "0.5 个百分点"
+    },
+    "answer": "A",
+    "explanation": "3% − 2% = 1 个百分点；相对于原来 2% 增加了 50%。这两种说法口径不同。"
+  },
+  {
+    "id": "finance-019",
+    "categoryId": "finance",
+    "question": "先用一半资金买入涨 20% 的资产，另一半买入跌 20% 的资产。不交易、不计费，总额变化多少？",
+    "options": {
+      "A": "跌 4%",
+      "B": "没有变化",
+      "C": "跌 20%",
+      "D": "涨 20%"
+    },
+    "answer": "B",
+    "explanation": "两个涨跌作用在相同初始金额上，刚好抵消。若同一笔钱连涨再跌，答案才会不同。"
+  },
+  {
+    "id": "finance-020",
+    "categoryId": "finance",
+    "question": "租房押金 2,000 元，退租时全额返还。押金对租客来说最贴切的说法是？",
+    "options": {
+      "A": "房东一定付给租客的利息",
+      "B": "租客每个月的部分工资",
+      "C": "已经永久损失的租金",
+      "D": "暂时占用的资金"
+    },
+    "answer": "D",
+    "explanation": "按题设押金会回来，但在交出到返还之间不能自由使用，所以仍会影响现金安排。"
+  },
+  {
+    "id": "finance-021",
+    "categoryId": "finance",
+    "question": "开奶茶店本月做了 10,000 元赊账订单，还没收款。哪句正确？",
+    "options": {
+      "A": "开户余额一定增加 10,000 元",
+      "B": "有订单收入不等于现金已经到账",
+      "C": "钱没到账就不可能产生应收款",
+      "D": "需要把同一笔收入记两遍"
+    },
+    "answer": "B",
+    "explanation": "现金流看钱什么时候实际进出。按权责发生制确认收入时，未收的部分可形成应收账款。"
+  },
+  {
+    "id": "finance-022",
+    "categoryId": "finance",
+    "question": "店里卖出 100 杯奶茶，每杯 20 元，直接做一杯要 8 元。先不算房租等费用，毛利是多少？",
+    "options": {
+      "A": "1,200 元",
+      "B": "800 元",
+      "C": "200 元",
+      "D": "2,000 元"
+    },
+    "answer": "A",
+    "explanation": "收入 2,000 元，直接成本 800 元，毛利 1,200 元。扣掉更多经营费用后才可能得到净利润。"
+  },
+  {
+    "id": "finance-023",
+    "categoryId": "finance",
+    "question": "咖啡摊每天固定成本 200 元。每杯售价 15 元，变动成本 5 元。卖几杯刚好不赚不亏？",
+    "options": {
+      "A": "10 杯",
+      "B": "40 杯",
+      "C": "13 杯",
+      "D": "20 杯"
+    },
+    "answer": "D",
+    "explanation": "每杯贡献 10 元弥补固定成本，200 除以 10 等于 20 杯。"
+  },
+  {
+    "id": "finance-024",
+    "categoryId": "finance",
+    "question": "一家公司资产 500 万、负债 350 万。按最简单的会计等式，权益是多少？",
+    "options": {
+      "A": "350 万",
+      "B": "500 万",
+      "C": "850 万",
+      "D": "150 万"
+    },
+    "answer": "D",
+    "explanation": "资产减负债等于所有者权益，500 − 350 = 150 万。"
+  },
+  {
+    "id": "finance-025",
+    "categoryId": "finance",
+    "question": "小公司账上有很多货和设备，月底却发不出工资。哪项解释最合理？",
+    "options": {
+      "A": "发工资不需要真实资金",
+      "B": "资产存在，但手头现金不足",
+      "C": "所有设备都不能算资产",
+      "D": "账面资产高就一定随时能付款"
+    },
+    "answer": "B",
+    "explanation": "库存和设备可能有价值，却不能立即拿来付工资。这是现金和账面资产的区别。"
+  },
+  {
+    "id": "finance-026",
+    "categoryId": "finance",
+    "question": "借钱 1,000 元，到期总共还 1,080 元。不计其他费用，支付的利息金额是多少？",
+    "options": {
+      "A": "8 元",
+      "B": "80 元",
+      "C": "1,080 元",
+      "D": "20 元"
+    },
+    "answer": "B",
+    "explanation": "差额是 80 元。要比较年化利率，还得知道借款期限和实际还款安排。"
+  },
+  {
+    "id": "finance-027",
+    "categoryId": "finance",
+    "question": "买一台 1,200 元设备，要么现付 1,200 元，要么分 12 期，每期 105 元。只比较名义总支出，分期多付多少？",
+    "options": {
+      "A": "5 元",
+      "B": "120 元",
+      "C": "60 元",
+      "D": "105 元"
+    },
+    "answer": "C",
+    "explanation": "分期共 12 × 105 = 1,260 元，比现付多 60 元。“免息”字样也需要和各项费用一起看。"
+  },
+  {
+    "id": "finance-028",
+    "categoryId": "finance",
+    "question": "“每月不付清信用卡就一定不会有利息”，这句话靠得住吗？",
+    "options": {
+      "A": "靠得住，最低还款就是全额还款",
+      "B": "靠得住，账单金额没到整数就免息",
+      "C": "靠得住，信用卡只收办卡费",
+      "D": "靠不住，是否计息取决于还款方式和条款"
+    },
+    "answer": "D",
+    "explanation": "最低还款、全额还款和免息条件是不同概念。应以合同、账单和适用规则为准。"
+  },
+  {
+    "id": "finance-029",
+    "categoryId": "finance",
+    "question": "两个钱包一个全放硬币、另一个放随时可转账的余额。问题是“谁更容易马上付出一大笔线上订单”，比较的是？",
+    "options": {
+      "A": "全部资产的市值",
+      "B": "支付场景下的流动性",
+      "C": "投资人的年龄",
+      "D": "未来的投资收益"
+    },
+    "answer": "B",
+    "explanation": "流动性衡量资源多容易在所需场景变成可用的钱，成本和耗时都相关。"
+  },
+  {
+    "id": "finance-030",
+    "categoryId": "finance",
+    "question": "买一家公司的普通股，通常意味着什么？",
+    "options": {
+      "A": "借钱给公司并保证拿固定利息",
+      "B": "直接拥有公司的全部银行存款",
+      "C": "持有该公司的一部分权益",
+      "D": "公司承诺随时原价回购"
+    },
+    "answer": "C",
+    "explanation": "普通股属于权益工具。股东承担亏损风险，也可能分享成长和分红。"
+  },
+  {
+    "id": "finance-031",
+    "categoryId": "finance",
+    "question": "一个普通固定利率债券，更像下面哪种关系？",
+    "options": {
+      "A": "直接成为最大股东",
+      "B": "拿到一份永久保本的股票",
+      "C": "把钱借给发行人，按约收取利息和本金",
+      "D": "买到发行人的管理权"
+    },
+    "answer": "C",
+    "explanation": "债券是债务关系。能否按约拿回钱取决于发行人等因素。"
+  },
+  {
+    "id": "finance-032",
+    "categoryId": "finance",
+    "question": "市场利率上升时，其他条件不变，已有固定票息债券的价格通常怎样？",
+    "options": {
+      "A": "自动变成基金",
+      "B": "一定不动",
+      "C": "下降",
+      "D": "上升"
+    },
+    "answer": "C",
+    "explanation": "新债能给更高的利息，旧债票息相对不香，往往需要降价才有吸引力。"
+  },
+  {
+    "id": "finance-033",
+    "categoryId": "finance",
+    "question": "一张固定利率债券面值 1,000 元，票面年利率 5%。如足额付息，每年票息多少？",
+    "options": {
+      "A": "5 元",
+      "B": "50 元",
+      "C": "500 元",
+      "D": "1,050 元"
+    },
+    "answer": "B",
+    "explanation": "票息按面值乘票面利率算，1,000 × 5% = 50 元；买入价格改变时实际收益率可能不同。"
+  },
+  {
+    "id": "finance-034",
+    "categoryId": "finance",
+    "question": "一种债券被说“可能发生违约”，主要风险是什么？",
+    "options": {
+      "A": "所有买家都会收不到报价",
+      "B": "债券面值数字不够漂亮",
+      "C": "交易软件自动切换语言",
+      "D": "发行人无法按约支付利息或本金"
+    },
+    "answer": "D",
+    "explanation": "违约风险是借钱的一方无法按约履行偿付义务。"
+  },
+  {
+    "id": "finance-035",
+    "categoryId": "finance",
+    "question": "为了分散单家公司风险，下面哪个组合比只买一家公司更有分散作用？",
+    "options": {
+      "A": "把同一张股票交易单打印两份",
+      "B": "买几家公司但它们全是一家公司的同种风险",
+      "C": "同时买同一家公司的两个账户",
+      "D": "持有多种行业的多家公司"
+    },
+    "answer": "D",
+    "explanation": "分散是让不同来源的风险不那么集中。它不能消除市场整体下跌的可能。"
+  },
+  {
+    "id": "finance-036",
+    "categoryId": "finance",
+    "question": "ETF 里的 “E” 指什么？",
+    "options": {
+      "A": "Easy，容易",
+      "B": "Emergency，紧急",
+      "C": "Exchange，交易所",
+      "D": "Earn，赚取"
+    },
+    "answer": "C",
+    "explanation": "ETF 是 exchange-traded fund，通常能在交易所买卖。它可以跟踪指数，也可能采用其他策略。"
+  },
+  {
+    "id": "finance-037",
+    "categoryId": "finance",
+    "question": "“指数像体温计”这个比喻强调什么？",
+    "options": {
+      "A": "指数等于单个公司银行存款",
+      "B": "指数显示每只股票都涨一样多",
+      "C": "用一个数字概括一组选定对象的表现",
+      "D": "指数能保证未来每年涨"
+    },
+    "answer": "C",
+    "explanation": "指数依照预定成分和权重计算。它描述一篮子资产的表现，并不预测未来。"
+  },
+  {
+    "id": "finance-038",
+    "categoryId": "finance",
+    "question": "基金宣传“过去一年涨了 20%”，下列哪句成立？",
+    "options": {
+      "A": "未来一年至少涨 20%",
+      "B": "跌了也一定按 20% 赔给你",
+      "C": "以后每个月都涨 20%",
+      "D": "这是过去某段时间的表现"
+    },
+    "answer": "D",
+    "explanation": "历史表现可以记录发生过什么，却不能保证未来结果。"
+  },
+  {
+    "id": "finance-039",
+    "categoryId": "finance",
+    "question": "同样管理金额 10,000 元，假设年费费率从 1% 降到 0.2%，只按该金额算一年少扣多少？",
+    "options": {
+      "A": "100 元",
+      "B": "8 元",
+      "C": "80 元",
+      "D": "20 元"
+    },
+    "answer": "C",
+    "explanation": "费率差 0.8 个百分点，相当于 10,000 元的 0.8%，即 80 元。"
+  },
+  {
+    "id": "finance-040",
+    "categoryId": "finance",
+    "question": "你希望股票价格不高过 10 元才买，用哪种委托更贴近目的？",
+    "options": {
+      "A": "任何价格都成交的指令",
+      "B": "写着 10 元的卖出限价单",
+      "C": "买入后再关掉软件",
+      "D": "10 元买入限价单"
+    },
+    "answer": "D",
+    "explanation": "买入限价规定可成交的最高价格，但条件满足也还要有对手方才能成交。"
+  },
+  {
+    "id": "finance-041",
+    "categoryId": "finance",
+    "question": "市场里有人最高愿出 99 元买，另有人最低愿收 101 元卖。这时买卖价差多少？",
+    "options": {
+      "A": "200 元",
+      "B": "1 元",
+      "C": "2 元",
+      "D": "0 元"
+    },
+    "answer": "C",
+    "explanation": "最低卖价减最高买价，101 − 99 = 2。报价接近不等于已经成交了。"
+  },
+  {
+    "id": "finance-042",
+    "categoryId": "finance",
+    "question": "你投入 100 元，再借 100 元买资产。资产上涨 10%，忽略利息和费用，你自己的 100 元赚了多少？",
+    "options": {
+      "A": "10 元",
+      "B": "20 元",
+      "C": "200 元",
+      "D": "100 元"
+    },
+    "answer": "B",
+    "explanation": "200 元资产涨了 20 元，借来的本金仍要还；相对自有本金就是 20%。"
+  },
+  {
+    "id": "finance-043",
+    "categoryId": "finance",
+    "question": "你投入 100 元，再借 100 元买资产。资产跌了 25%，忽略利息和费用，你自己的本金损失多少？",
+    "options": {
+      "A": "75 元",
+      "B": "25 元",
+      "C": "50 元",
+      "D": "100 元"
+    },
+    "answer": "C",
+    "explanation": "总资产损失 50 元，而借款本金不跟着缩水，损失都落在自己的权益上。"
+  },
+  {
+    "id": "finance-044",
+    "categoryId": "finance",
+    "question": "你花 200 元买保险，只有题设承保事故发生时才有赔付。保险费主要买的是什么？",
+    "options": {
+      "A": "稳赚 200 元的机会",
+      "B": "随时原价退回的理财产品",
+      "C": "所购物品的所有权",
+      "D": "转移特定损失的风险保障"
+    },
+    "answer": "D",
+    "explanation": "保险的价值是约定条件下分担损失。赔付范围和是否赔要看条款。"
+  },
+  {
+    "id": "finance-045",
+    "categoryId": "finance",
+    "question": "“高收益、零风险、还能马上提现吗？”哪项最合理？",
+    "options": {
+      "A": "只要群友转发就一定可信",
+      "B": "先核实收益来源、退出条件和承担风险的一方",
+      "C": "宣传语足以当作保证",
+      "D": "回报越高就越不可能有损失"
+    },
+    "answer": "B",
+    "explanation": "把收益、风险和流动性都说得完美是值得追问的信号，不是投资结果的证据。"
+  },
+  {
+    "id": "finance-046",
+    "categoryId": "finance",
+    "question": "某业务用新参与者交来的钱给旧参与者发所谓的“收益”，背后没有相应盈利。它更接近什么？",
+    "options": {
+      "A": "复利存款",
+      "B": "普通定期债券",
+      "C": "稳定经营分红",
+      "D": "庞氏骗局"
+    },
+    "answer": "D",
+    "explanation": "这里的分配靠后来者的钱维持，缺少真实收益来源，无法长期持续。"
+  },
+  {
+    "id": "finance-047",
+    "categoryId": "finance",
+    "question": "一家公司毛利率为 40%，下一年变成 50%。在收入不变时，以下哪句正确？",
+    "options": {
+      "A": "每 100 元收入的毛利增加 10 元",
+      "B": "每 100 元收入的毛利增加 50 元",
+      "C": "毛利率翻了一倍",
+      "D": "公司净利润一定增加 50 元"
+    },
+    "answer": "A",
+    "explanation": "每 100 元收入对应的毛利由 40 元变 50 元。净利润还要看毛利之后的费用等项目。"
+  },
+  {
+    "id": "finance-048",
+    "categoryId": "finance",
+    "question": "一定只能选其一：确定拿 50 元，或抛公平硬币，正面拿 100 元、反面拿 0 元。两者期望值如何？",
+    "options": {
+      "A": "掷硬币方案的期望值是 25 元",
+      "B": "掷硬币的期望值是 100 元",
+      "C": "都是 50 元",
+      "D": "确定方案的期望值是 0 元"
+    },
+    "answer": "C",
+    "explanation": "100 × 50% + 0 × 50% = 50。平均预期相同，但风险不同。"
+  },
+  {
+    "id": "finance-049",
+    "categoryId": "finance",
+    "question": "两个抽奖箱赢面都为一半，一个中奖 10 元，另一个中奖 100 元。抽一次，哪个中奖概率更大？",
+    "options": {
+      "A": "都不会中奖",
+      "B": "一样大",
+      "C": "奖品 10 元的箱子",
+      "D": "奖品 100 元的箱子"
+    },
+    "answer": "B",
+    "explanation": "金额决定赢了拿多少，概率决定有多容易赢。两者共同决定期望值。"
+  },
+  {
+    "id": "finance-050",
+    "categoryId": "finance",
+    "question": "你分三次买同一商品，各买 1 件，单价分别 10、20、30 元。平均成本多少？",
+    "options": {
+      "A": "30 元",
+      "B": "20 元",
+      "C": "60 元",
+      "D": "10 元"
+    },
+    "answer": "B",
+    "explanation": "每次买的数量相同，平均成本就是三次单价的算术平均数；如果每次投入的钱相同，算法会不同。"
+  }
+]
