@@ -3898,5 +3898,2605 @@
     },
     "answer": "B",
     "explanation": "第一次买 10 件，第二次买 5 件，共花 200 元买 15 件。每次投入相同，低价时就买得更多。"
+  },
+  {
+    "id": "geography-001",
+    "categoryId": "geography",
+    "question": "把极地也算上，地球最大的沙漠在哪儿？",
+    "options": {
+      "A": "北非",
+      "B": "阿拉伯半岛",
+      "C": "中亚",
+      "D": "南极洲"
+    },
+    "answer": "D",
+    "explanation": "沙漠按干旱程度划分。南极洲大部分地区降水极少，是世界最大的极地沙漠。撒哈拉是最大的热带沙漠。"
+  },
+  {
+    "id": "geography-002",
+    "categoryId": "geography",
+    "question": "地图上的 0° 经线和赤道，在哪里相交？",
+    "options": {
+      "A": "孟加拉湾",
+      "B": "加勒比海",
+      "C": "几内亚湾",
+      "D": "波斯湾"
+    },
+    "answer": "C",
+    "explanation": "0° 经线向南进入大西洋，与赤道的交点位于非洲西岸外的几内亚湾一带。"
+  },
+  {
+    "id": "geography-003",
+    "categoryId": "geography",
+    "question": "纽约飞伦敦，为何最短航线在墨卡托地图上是弯的？",
+    "options": {
+      "A": "跨洋航线需要沿同一纬度飞行",
+      "B": "平面图上的经纬线会随飞机移动",
+      "C": "飞机进入高纬度后航向仪偏北",
+      "D": "大圆航线投影到平面上会弯曲"
+    },
+    "answer": "D",
+    "explanation": "球面上两点间的最短路径沿大圆。投影到墨卡托地图上时，这段路径通常显示为曲线。"
+  },
+  {
+    "id": "geography-004",
+    "categoryId": "geography",
+    "question": "墨卡托地图上，格陵兰为什么显得特别大？",
+    "options": {
+      "A": "高纬地区的面积被缩小",
+      "B": "图上把格陵兰和加拿大合在一起",
+      "C": "高纬地区的面积被放大",
+      "D": "海平面以下也计入岛屿面积"
+    },
+    "answer": "C",
+    "explanation": "墨卡托投影保持局部角度，但离赤道越远，面积变形越大。"
+  },
+  {
+    "id": "geography-005",
+    "categoryId": "geography",
+    "question": "哪个海域的边界主要由洋流围成？",
+    "options": {
+      "A": "红海",
+      "B": "波罗的海",
+      "C": "马尾藻海",
+      "D": "黑海"
+    },
+    "answer": "C",
+    "explanation": "北大西洋的马尾藻海没有陆地海岸线，通常以周围的洋流系统界定范围。"
+  },
+  {
+    "id": "geography-006",
+    "categoryId": "geography",
+    "question": "悉尼过圣诞节时，是什么季节？",
+    "options": {
+      "A": "夏季",
+      "B": "秋季",
+      "C": "冬季",
+      "D": "春季"
+    },
+    "answer": "A",
+    "explanation": "悉尼位于南半球。12 月是南半球中纬度地区的夏季。"
+  },
+  {
+    "id": "geography-007",
+    "categoryId": "geography",
+    "question": "苏伊士运河直接连接哪两片水域？",
+    "options": {
+      "A": "地中海和红海",
+      "B": "黑海和地中海",
+      "C": "里海和黑海",
+      "D": "红海和波斯湾"
+    },
+    "answer": "A",
+    "explanation": "苏伊士运河穿过埃及苏伊士地峡，北通地中海，南接红海。"
+  },
+  {
+    "id": "geography-008",
+    "categoryId": "geography",
+    "question": "巴拿马运河为什么要设船闸？",
+    "options": {
+      "A": "让船躲过跨洋强风",
+      "B": "等海潮把船推过地峡",
+      "C": "给过境船只更换引擎",
+      "D": "把船抬到较高的湖面再降下"
+    },
+    "answer": "D",
+    "explanation": "船闸把船升到加通湖水位，再在另一侧逐级降下，穿越海拔较高的地峡。"
+  },
+  {
+    "id": "geography-009",
+    "categoryId": "geography",
+    "question": "在赤道上向正北走，纬度怎么变？",
+    "options": {
+      "A": "由 0° 开始增大",
+      "B": "先增大再减到 0°",
+      "C": "始终是 0°",
+      "D": "由 90° 开始减小"
+    },
+    "answer": "A",
+    "explanation": "赤道纬度为 0°，向正北走会逐渐进入北纬，在北极达到 90°。"
+  },
+  {
+    "id": "geography-010",
+    "categoryId": "geography",
+    "question": "东经 179° 再向东 2°，到哪条经线？",
+    "options": {
+      "A": "东经 177°",
+      "B": "西经 177°",
+      "C": "东经 181°",
+      "D": "西经 179°"
+    },
+    "answer": "D",
+    "explanation": "跨过 180° 经线后，经度从东经改为西经。181°E 与 179°W 是同一位置，通常用后者标记。"
+  },
+  {
+    "id": "geography-011",
+    "categoryId": "geography",
+    "question": "北京和乌鲁木齐同用北京时间，谁的地方太阳正午更晚？",
+    "options": {
+      "A": "乌鲁木齐",
+      "B": "北京",
+      "C": "两地完全同步",
+      "D": "夏季北京晚，冬季乌鲁木齐晚"
+    },
+    "answer": "A",
+    "explanation": "乌鲁木齐更靠西，太阳越过当地子午线的时刻，用同一时区的钟来读就更晚。"
+  },
+  {
+    "id": "geography-012",
+    "categoryId": "geography",
+    "question": "从北极出发，往任意方向走都是往哪边？",
+    "options": {
+      "A": "南",
+      "B": "西",
+      "C": "东",
+      "D": "北"
+    },
+    "answer": "A",
+    "explanation": "北极是地球上纬度最高的点。离开它往任何方向走，纬度都会下降。"
+  },
+  {
+    "id": "geography-013",
+    "categoryId": "geography",
+    "question": "在地图上，1° 经度的东西跨度通常在哪里最大？",
+    "options": {
+      "A": "北纬 30°",
+      "B": "南纬 45°",
+      "C": "北纬 60°",
+      "D": "赤道"
+    },
+    "answer": "D",
+    "explanation": "各条经线在两极汇合。同样的经度差，沿赤道对应的地表距离最长。"
+  },
+  {
+    "id": "geography-014",
+    "categoryId": "geography",
+    "question": "中国的陆地地势整体向哪边降低？",
+    "options": {
+      "A": "向南",
+      "B": "向北",
+      "C": "向东",
+      "D": "向西"
+    },
+    "answer": "C",
+    "explanation": "西部有青藏高原，向东依次常见较低的高原、盆地和平原，整体西高东低。"
+  },
+  {
+    "id": "geography-015",
+    "categoryId": "geography",
+    "question": "长江最后注入哪片海？",
+    "options": {
+      "A": "渤海",
+      "B": "东海",
+      "C": "黄海",
+      "D": "南海"
+    },
+    "answer": "B",
+    "explanation": "长江流经江苏、上海一带，从长江口汇入东海。"
+  },
+  {
+    "id": "geography-016",
+    "categoryId": "geography",
+    "question": "青海湖和鄱阳湖，哪个是咸水湖？",
+    "options": {
+      "A": "青海湖",
+      "B": "两者都是",
+      "C": "两者都不是",
+      "D": "鄱阳湖"
+    },
+    "answer": "A",
+    "explanation": "青海湖是内流咸水湖，水分蒸发时盐分留在湖中。鄱阳湖与长江相通，是淡水湖。"
+  },
+  {
+    "id": "geography-017",
+    "categoryId": "geography",
+    "question": "塔克拉玛干沙漠在哪个盆地？",
+    "options": {
+      "A": "柴达木盆地",
+      "B": "四川盆地",
+      "C": "塔里木盆地",
+      "D": "准噶尔盆地"
+    },
+    "answer": "C",
+    "explanation": "塔克拉玛干沙漠位于塔里木盆地中部。天山在盆地以北，昆仑山在南。"
+  },
+  {
+    "id": "geography-018",
+    "categoryId": "geography",
+    "question": "丹霞地貌的红色主要来自什么？",
+    "options": {
+      "A": "石英晶体的反光",
+      "B": "岩层里的氧化铁",
+      "C": "覆盖岩面的红藻",
+      "D": "地下水中的铜盐"
+    },
+    "answer": "B",
+    "explanation": "丹霞地貌发育在红色砂砾岩等地层中，铁的氧化物给许多岩层带来红色。"
+  },
+  {
+    "id": "geography-019",
+    "categoryId": "geography",
+    "question": "喀斯特溶洞最常发育在哪类岩石中？",
+    "options": {
+      "A": "石英砂岩",
+      "B": "花岗岩",
+      "C": "玄武岩",
+      "D": "石灰岩"
+    },
+    "answer": "D",
+    "explanation": "略带酸性的水能在很长时间里溶蚀石灰岩，沿裂隙扩展成洞穴。"
+  },
+  {
+    "id": "geography-020",
+    "categoryId": "geography",
+    "question": "石笋从哪儿向哪儿长？",
+    "options": {
+      "A": "从洞顶向下",
+      "B": "从洞底向上",
+      "C": "从洞壁水平长出",
+      "D": "从地下整体抬升"
+    },
+    "answer": "B",
+    "explanation": "滴水落到洞底后沉积碳酸钙，逐渐向上堆成石笋。从洞顶下垂的是钟乳石。"
+  },
+  {
+    "id": "geography-021",
+    "categoryId": "geography",
+    "question": "高山滑雪谷呈 U 形，常是谁雕出来的？",
+    "options": {
+      "A": "海潮",
+      "B": "季风",
+      "C": "河流",
+      "D": "冰川"
+    },
+    "answer": "D",
+    "explanation": "冰川会磨蚀谷底和两侧，常塑造宽底、陡壁的 U 形谷。河流下切常留下 V 形谷。"
+  },
+  {
+    "id": "geography-022",
+    "categoryId": "geography",
+    "question": "河流拐弯处，沙洲通常长在哪侧？",
+    "options": {
+      "A": "外侧",
+      "B": "两侧等量",
+      "C": "弯道中线",
+      "D": "内侧"
+    },
+    "answer": "D",
+    "explanation": "典型弯道内侧流速较慢，泥沙容易沉积。外侧通常更易冲刷。"
+  },
+  {
+    "id": "geography-023",
+    "categoryId": "geography",
+    "question": "河口三角洲主要靠什么长大？",
+    "options": {
+      "A": "泥沙持续沉积",
+      "B": "潮汐把基岩向上抬",
+      "C": "海水蒸发留下盐壳",
+      "D": "河流溶掉了所有泥沙"
+    },
+    "answer": "A",
+    "explanation": "河水入海或入湖时搬运能力下降。泥沙的沉积超过侵蚀、搬走的量，三角洲就能向外扩展。"
+  },
+  {
+    "id": "geography-024",
+    "categoryId": "geography",
+    "question": "等高线越密，坡越怎样？",
+    "options": {
+      "A": "越缓",
+      "B": "只说明海拔越高",
+      "C": "坡度越接近零",
+      "D": "越陡"
+    },
+    "answer": "D",
+    "explanation": "相邻等高线高差相同。线在平面上越挤，同样水平距离内的高度变化越大。"
+  },
+  {
+    "id": "geography-025",
+    "categoryId": "geography",
+    "question": "1:50,000 的地图上，2 厘米实际多远？",
+    "options": {
+      "A": "10 千米",
+      "B": "1 千米",
+      "C": "100 米",
+      "D": "500 米"
+    },
+    "answer": "B",
+    "explanation": "2 厘米乘以 50,000 得 100,000 厘米，等于 1 千米。"
+  },
+  {
+    "id": "geography-026",
+    "categoryId": "geography",
+    "question": "地图上标的是海拔，通常以什么为基准？",
+    "options": {
+      "A": "当地当天的潮位",
+      "B": "最近一条河的河床",
+      "C": "地心",
+      "D": "平均海平面或其高程基准"
+    },
+    "answer": "D",
+    "explanation": "海拔通常以根据平均海平面确定的高程基准为零点，各地通过测量网传递高程。"
+  },
+  {
+    "id": "geography-027",
+    "categoryId": "geography",
+    "question": "珠峰最高，冒纳凯阿山为啥还能说更高？",
+    "options": {
+      "A": "它的峰顶海拔更高",
+      "B": "它离地球中心更远",
+      "C": "从海底山脚起算更高",
+      "D": "它一年里会比珠峰长得更快"
+    },
+    "answer": "C",
+    "explanation": "珠峰的峰顶海拔更高。冒纳凯阿从海底基座到山顶超过 10 千米，换了起算点就会得到不同排名。"
+  },
+  {
+    "id": "geography-028",
+    "categoryId": "geography",
+    "question": "荷兰部分陆地低于海平面，怎么保持干燥？",
+    "options": {
+      "A": "土地下的盐层挡住所有来水",
+      "B": "沿海风车把海风吹回海上",
+      "C": "堤坝隔水，靠抽排维持水位",
+      "D": "海水到岸边会自动降到陆面以下"
+    },
+    "answer": "C",
+    "explanation": "堤坝挡住外来水，圩田里的水则通过渠道和水泵排走。"
+  },
+  {
+    "id": "geography-029",
+    "categoryId": "geography",
+    "question": "迎着湿润海风的山坡，通常更湿还是更干？",
+    "options": {
+      "A": "两侧降水始终相等",
+      "B": "更干",
+      "C": "更湿",
+      "D": "只在夜里更干"
+    },
+    "answer": "C",
+    "explanation": "湿空气沿迎风坡抬升并冷却，水汽容易凝结形成降水。下沉到背风坡的空气通常更干。"
+  },
+  {
+    "id": "geography-030",
+    "categoryId": "geography",
+    "question": "阿塔卡马沿海常见雾，却少雨，相关的洋流是？",
+    "options": {
+      "A": "墨西哥湾暖流",
+      "B": "黑潮",
+      "C": "巴西暖流",
+      "D": "秘鲁寒流"
+    },
+    "answer": "D",
+    "explanation": "秘鲁寒流冷却近海空气，容易形成低层雾和逆温，抑制深对流。副热带下沉气流和地形也有影响。"
+  },
+  {
+    "id": "geography-031",
+    "categoryId": "geography",
+    "question": "季风的“季”，主要指什么会变？",
+    "options": {
+      "A": "降水每季都完全相同",
+      "B": "风总在每天同一时刻变",
+      "C": "盛行风向随季节变化",
+      "D": "风只在一个季节存在"
+    },
+    "answer": "C",
+    "explanation": "季风的特点是盛行风向出现季节性转换，常伴随明显的干湿季差异。"
+  },
+  {
+    "id": "geography-032",
+    "categoryId": "geography",
+    "question": "海风在晴朗白天通常往哪儿吹？",
+    "options": {
+      "A": "从陆地吹向海",
+      "B": "从山顶吹向海底",
+      "C": "沿着海岸线不变",
+      "D": "从海吹向陆地"
+    },
+    "answer": "D",
+    "explanation": "白天陆地升温更快，近地面气流常从较凉的海面吹向较热的陆地。"
+  },
+  {
+    "id": "geography-033",
+    "categoryId": "geography",
+    "question": "冷锋过境，哪团气体挤到另一团下面？",
+    "options": {
+      "A": "冷空气从上方压下",
+      "B": "暖空气从下方楔入",
+      "C": "冷空气从下方楔入",
+      "D": "两团空气沿同一水平面合并"
+    },
+    "answer": "C",
+    "explanation": "冷锋是冷空气向暖空气一侧推进的边界。较密的冷空气可楔入暖空气下方。"
+  },
+  {
+    "id": "geography-034",
+    "categoryId": "geography",
+    "question": "台风中心最平静的区域叫什么？",
+    "options": {
+      "A": "眼墙",
+      "B": "台风眼",
+      "C": "风暴潮",
+      "D": "外围雨带"
+    },
+    "answer": "B",
+    "explanation": "台风眼内常有下沉气流。最强风雨多出现在围绕它的眼墙附近。"
+  },
+  {
+    "id": "geography-035",
+    "categoryId": "geography",
+    "question": "为什么赤道附近很少生成热带气旋？",
+    "options": {
+      "A": "赤道上的空气不会上升",
+      "B": "那里没有水汽",
+      "C": "科里奥利效应太弱",
+      "D": "赤道海水普遍太冷"
+    },
+    "answer": "C",
+    "explanation": "赤道附近科里奥利参数接近零，较难形成和维持典型热带气旋的旋转。"
+  },
+  {
+    "id": "geography-036",
+    "categoryId": "geography",
+    "question": "潮差通常在哪两种月相附近较大？",
+    "options": {
+      "A": "新月和满月",
+      "B": "只有下弦",
+      "C": "上弦和下弦",
+      "D": "只有上弦"
+    },
+    "answer": "A",
+    "explanation": "新月和满月附近，太阳与月球的起潮作用更容易叠加，通常形成大潮。"
+  },
+  {
+    "id": "geography-037",
+    "categoryId": "geography",
+    "question": "地图上哪片大洋最广？",
+    "options": {
+      "A": "太平洋",
+      "B": "印度洋",
+      "C": "大西洋",
+      "D": "南大洋"
+    },
+    "answer": "A",
+    "explanation": "太平洋是世界最大的大洋，面积约 1.6 亿平方公里。"
+  },
+  {
+    "id": "geography-038",
+    "categoryId": "geography",
+    "question": "“环太平洋火山带”为何火山多？",
+    "options": {
+      "A": "赤道阳光直射海面",
+      "B": "许多海洋板块在边缘俯冲",
+      "C": "太平洋盐分特别高",
+      "D": "海岸线长期受海浪冲刷"
+    },
+    "answer": "B",
+    "explanation": "环太平洋多处海洋板块俯冲到另一板块下，有利于岩浆形成和火山活动。"
+  },
+  {
+    "id": "geography-039",
+    "categoryId": "geography",
+    "question": "船驶向岸边，为什么先看见桅杆？",
+    "options": {
+      "A": "水面把桅杆放大",
+      "B": "地球曲面挡住较低处",
+      "C": "船身比桅杆移动得慢",
+      "D": "桅杆总是在高处反射太阳"
+    },
+    "answer": "B",
+    "explanation": "随着船接近，较高的桅杆先露出地平线，较低的船身随后可见。这里忽略异常折射。"
+  },
+  {
+    "id": "geography-040",
+    "categoryId": "geography",
+    "question": "地中海型气候最典型的夏季特点是？",
+    "options": {
+      "A": "炎热干燥",
+      "B": "炎热多雨",
+      "C": "寒冷干燥",
+      "D": "凉爽多雨"
+    },
+    "answer": "A",
+    "explanation": "典型地中海型气候夏季受副热带高压影响，常炎热干燥，冬季较温和多雨。"
+  },
+  {
+    "id": "geography-041",
+    "categoryId": "geography",
+    "question": "同一城市晴朗夜晚，哪里更容易闷热？",
+    "options": {
+      "A": "开阔且湿润的草地",
+      "B": "建筑密集、植被少的街区",
+      "C": "农田之间的空地",
+      "D": "有大片植被的郊区"
+    },
+    "answer": "B",
+    "explanation": "建成区储存在路面和建筑中的热量会在夜间释放，蒸散和通风也常较弱，形成城市热岛。"
+  },
+  {
+    "id": "geography-042",
+    "categoryId": "geography",
+    "question": "经纬线中，哪一类从南极连到北极？",
+    "options": {
+      "A": "等压线",
+      "B": "纬线",
+      "C": "经线",
+      "D": "等高线"
+    },
+    "answer": "C",
+    "explanation": "经线连接两个极点。除两个极点外，相同纬度的位置组成平行于赤道的纬圈。"
+  },
+  {
+    "id": "geography-043",
+    "categoryId": "geography",
+    "question": "一条河流进沙漠，不入海，这类河叫什么？",
+    "options": {
+      "A": "地下河",
+      "B": "内流河",
+      "C": "倒流河",
+      "D": "外流河"
+    },
+    "answer": "B",
+    "explanation": "内流河的径流最终汇入内陆湖泊，或在途中渗漏、蒸发等，水系不通外海。"
+  },
+  {
+    "id": "geography-044",
+    "categoryId": "geography",
+    "question": "哪个海峡把非洲与欧洲隔开？",
+    "options": {
+      "A": "直布罗陀海峡",
+      "B": "霍尔木兹海峡",
+      "C": "白令海峡",
+      "D": "马六甲海峡"
+    },
+    "answer": "A",
+    "explanation": "直布罗陀海峡北侧是伊比利亚半岛，南侧是北非，也是大西洋通往地中海的入口。"
+  },
+  {
+    "id": "geography-045",
+    "categoryId": "geography",
+    "question": "白令海峡两岸分别是哪两洲？",
+    "options": {
+      "A": "亚洲和北美洲",
+      "B": "亚洲和欧洲",
+      "C": "欧洲和北美洲",
+      "D": "南美洲和南极洲"
+    },
+    "answer": "A",
+    "explanation": "白令海峡位于俄罗斯楚科奇和美国阿拉斯加之间。"
+  },
+  {
+    "id": "geography-046",
+    "categoryId": "geography",
+    "question": "湄公河流出中国时，国内河段叫什么？",
+    "options": {
+      "A": "澜沧江",
+      "B": "雅鲁藏布江",
+      "C": "怒江",
+      "D": "金沙江"
+    },
+    "answer": "A",
+    "explanation": "澜沧江流出中国后称湄公河，最终经越南的三角洲入海。"
+  },
+  {
+    "id": "geography-047",
+    "categoryId": "geography",
+    "question": "多瑙河最后流进哪片海？",
+    "options": {
+      "A": "亚得里亚海",
+      "B": "黑海",
+      "C": "北海",
+      "D": "波罗的海"
+    },
+    "answer": "B",
+    "explanation": "多瑙河穿过中欧和东南欧，在罗马尼亚、乌克兰一带形成三角洲，汇入黑海。"
+  },
+  {
+    "id": "geography-048",
+    "categoryId": "geography",
+    "question": "哪处同时跨在赤道南北两侧？",
+    "options": {
+      "A": "新西兰南北岛",
+      "B": "加拉帕戈斯群岛",
+      "C": "冰岛",
+      "D": "日本列岛"
+    },
+    "answer": "B",
+    "explanation": "赤道穿过厄瓜多尔的加拉帕戈斯群岛，其中穿过伊莎贝拉岛北部。"
+  },
+  {
+    "id": "geography-049",
+    "categoryId": "geography",
+    "question": "量曲折海岸线，换更短的尺段通常会怎样？",
+    "options": {
+      "A": "长度精确不变",
+      "B": "量得更长",
+      "C": "长度只由潮汐决定",
+      "D": "量得更短"
+    },
+    "answer": "B",
+    "explanation": "短尺段能跟住更多小弯曲，测出来的岸线通常更长。这就是海岸线长度依赖测量尺度的原因。"
+  },
+  {
+    "id": "geography-050",
+    "categoryId": "geography",
+    "question": "退潮时海面离岸更远，露出的地带叫什么？",
+    "options": {
+      "A": "大陆坡",
+      "B": "潮间带",
+      "C": "分水岭",
+      "D": "深海平原"
+    },
+    "answer": "B",
+    "explanation": "潮间带位于典型的高潮线与低潮线之间，会交替露出和被淹没。"
+  },
+  {
+    "id": "biology-001",
+    "categoryId": "biology",
+    "question": "章鱼有几颗心脏？",
+    "options": {
+      "A": "4 颗",
+      "B": "2 颗",
+      "C": "3 颗",
+      "D": "1 颗"
+    },
+    "answer": "C",
+    "explanation": "两颗鳃心各自把血送向鳃，一颗体心把经鳃获得氧气的血泵向身体。"
+  },
+  {
+    "id": "biology-002",
+    "categoryId": "biology",
+    "question": "章鱼血液呈蓝色，和哪种金属有关？",
+    "options": {
+      "A": "镁",
+      "B": "铜",
+      "C": "锌",
+      "D": "铁"
+    },
+    "answer": "B",
+    "explanation": "章鱼用含铜的血蓝蛋白运氧，结合氧气后呈蓝色。人类主要用含铁的血红蛋白运氧。"
+  },
+  {
+    "id": "biology-003",
+    "categoryId": "biology",
+    "question": "哪种动物由雄性用育儿袋孕育幼体？",
+    "options": {
+      "A": "海狮",
+      "B": "旗鱼",
+      "C": "海马",
+      "D": "小丑鱼"
+    },
+    "answer": "C",
+    "explanation": "雌海马把卵输送进雄性的育儿袋，后代在那里发育，最后由雄性产出。"
+  },
+  {
+    "id": "biology-004",
+    "categoryId": "biology",
+    "question": "鲨鱼骨架主要由什么组成？",
+    "options": {
+      "A": "软骨",
+      "B": "致密骨",
+      "C": "几丁质",
+      "D": "碳酸钙壳"
+    },
+    "answer": "A",
+    "explanation": "鲨鱼属于软骨鱼，骨架的主要材料是软骨，部分结构会发生钙化。"
+  },
+  {
+    "id": "biology-005",
+    "categoryId": "biology",
+    "question": "火烈鸟的粉红色主要从哪儿来？",
+    "options": {
+      "A": "皮肤散发的红外光",
+      "B": "羽毛表面的红色矿砂",
+      "C": "晒太阳后形成的黑色素",
+      "D": "食物中的色素"
+    },
+    "answer": "D",
+    "explanation": "藻类和小型甲壳动物里的类胡萝卜素随食物进入体内，并为羽毛等组织着色。"
+  },
+  {
+    "id": "biology-006",
+    "categoryId": "biology",
+    "question": "企鹅靠什么在水里划出推力？",
+    "options": {
+      "A": "翅膀",
+      "B": "喙",
+      "C": "尾羽",
+      "D": "主要靠蹬脚"
+    },
+    "answer": "A",
+    "explanation": "企鹅的翅膀演化为适合游泳的鳍状肢，运动方式很像在水下飞行。双脚也可辅助转向。"
+  },
+  {
+    "id": "biology-007",
+    "categoryId": "biology",
+    "question": "蝙蝠靠回声判断距离，主要用哪个线索？",
+    "options": {
+      "A": "回声到来时的光线颜色",
+      "B": "自己发声的总次数",
+      "C": "翅膀每次打开的宽度",
+      "D": "发声到回声返回的时间"
+    },
+    "answer": "D",
+    "explanation": "在声速相近时，回声返回得越晚，反射物通常越远。"
+  },
+  {
+    "id": "biology-008",
+    "categoryId": "biology",
+    "question": "鲸为什么要浮出水面？",
+    "options": {
+      "A": "让皮肤吸收氧气",
+      "B": "用嘴过滤海里的氧气",
+      "C": "让鳃接触空气",
+      "D": "用肺换气"
+    },
+    "answer": "D",
+    "explanation": "鲸是哺乳动物，经头顶的呼吸孔与外界换气，肺负责气体交换。"
+  },
+  {
+    "id": "biology-009",
+    "categoryId": "biology",
+    "question": "蝌蚪变青蛙，尾巴通常去哪儿了？",
+    "options": {
+      "A": "折起来变成后腿",
+      "B": "缩进体内成为脊柱",
+      "C": "整条尾巴脱落留在水底",
+      "D": "组织分解并被身体吸收"
+    },
+    "answer": "D",
+    "explanation": "变态过程中，蝌蚪尾部的组织逐渐分解，部分物质被重新利用。"
+  },
+  {
+    "id": "biology-010",
+    "categoryId": "biology",
+    "question": "壁虎爬玻璃，脚趾主要靠什么附着？",
+    "options": {
+      "A": "微细刚毛与表面的分子作用",
+      "B": "爪尖扎进玻璃内部",
+      "C": "分泌液体形成胶水层",
+      "D": "脚掌形成负压吸盘"
+    },
+    "answer": "A",
+    "explanation": "壁虎趾垫上有密布的微细刚毛，可贴近表面，众多微小的分子间作用叠加成足够的附着力。"
+  },
+  {
+    "id": "biology-011",
+    "categoryId": "biology",
+    "question": "珊瑚礁里会伸触手捕食的珊瑚虫属于哪一类？",
+    "options": {
+      "A": "地衣",
+      "B": "真菌",
+      "C": "植物",
+      "D": "动物"
+    },
+    "answer": "D",
+    "explanation": "珊瑚虫是刺胞动物，可用触手捕食。许多造礁珊瑚体内还共生有能光合作用的藻类。"
+  },
+  {
+    "id": "biology-012",
+    "categoryId": "biology",
+    "question": "蜜蜂用“摇摆舞”能传递什么？",
+    "options": {
+      "A": "蜂巢里每只蜜蜂的年龄",
+      "B": "食物的大致方向和距离",
+      "C": "花蜜的确切糖度",
+      "D": "下次换蜂王的日期"
+    },
+    "answer": "B",
+    "explanation": "摇摆段的方向和持续时间分别传递相对于太阳方位的方向和距离信息。"
+  },
+  {
+    "id": "biology-013",
+    "categoryId": "biology",
+    "question": "蚂蚁为何常沿一条路排长队？",
+    "options": {
+      "A": "只能朝光线最强处移动",
+      "B": "都在跟随同一只蜂王",
+      "C": "每只蚂蚁都记住了地面经纬度",
+      "D": "同伴留下了化学气味路标"
+    },
+    "answer": "D",
+    "explanation": "不少蚂蚁会留下路径信息素。后来者沿信号行走，也可能进一步加强这条路径。"
+  },
+  {
+    "id": "biology-014",
+    "categoryId": "biology",
+    "question": "哪一类真正拥有三对足？",
+    "options": {
+      "A": "多足类",
+      "B": "蛛形动物",
+      "C": "腹足类",
+      "D": "昆虫"
+    },
+    "answer": "D",
+    "explanation": "昆虫的胸部分三节，每节通常有一对足。成年蜘蛛通常有四对步足。"
+  },
+  {
+    "id": "biology-015",
+    "categoryId": "biology",
+    "question": "蜘蛛丝刚离开身体前是什么状态？",
+    "options": {
+      "A": "储存在丝腺里的浓蛋白溶液",
+      "B": "和表皮一样的硬质外壳",
+      "C": "已经织成固态长纤维",
+      "D": "依靠气态丝分子储存"
+    },
+    "answer": "A",
+    "explanation": "可纺的蛋白以溶液形态储在丝腺内，经过纺丝管在流动和理化条件改变下形成纤维。"
+  },
+  {
+    "id": "biology-016",
+    "categoryId": "biology",
+    "question": "蜻蜓的幼体大多生活在哪里？",
+    "options": {
+      "A": "沙漠表层",
+      "B": "水里",
+      "C": "枯树的干树皮下",
+      "D": "鸟巢中"
+    },
+    "answer": "B",
+    "explanation": "蜻蜓幼体通常生活在淡水里，会捕食其他小动物，发育后爬出水面羽化。"
+  },
+  {
+    "id": "biology-017",
+    "categoryId": "biology",
+    "question": "蝴蝶用身体哪部分尝到叶子的味道？",
+    "options": {
+      "A": "足",
+      "B": "腹部末端",
+      "C": "翅膀",
+      "D": "复眼"
+    },
+    "answer": "A",
+    "explanation": "许多蝴蝶足部有味觉感受器。落在叶片上，就能评估植物是否适合产卵。"
+  },
+  {
+    "id": "biology-018",
+    "categoryId": "biology",
+    "question": "鲑鱼溯河的常见目的是什么？",
+    "options": {
+      "A": "回到淡水产卵",
+      "B": "找更凉的海来换气",
+      "C": "用河水洗掉所有鳞片",
+      "D": "吞下大量淡水才能越冬"
+    },
+    "answer": "A",
+    "explanation": "许多鲑鱼在海里长大，成熟后借助嗅觉等线索回到出生水域一带繁殖。"
+  },
+  {
+    "id": "biology-019",
+    "categoryId": "biology",
+    "question": "蝉出土后留在树上的空壳是什么？",
+    "options": {
+      "A": "一对干枯的翅膀",
+      "B": "幼体蜕下的外骨骼",
+      "C": "虫蛹留下的茧",
+      "D": "包住卵的卵壳"
+    },
+    "answer": "B",
+    "explanation": "蝉的若虫爬到树上蜕皮羽化，原有几丁质外骨骼会留在树上。"
+  },
+  {
+    "id": "biology-020",
+    "categoryId": "biology",
+    "question": "蛇经常伸舌头，主要是在做什么？",
+    "options": {
+      "A": "用舌尖测定光线颜色",
+      "B": "收集环境中的化学线索",
+      "C": "让空气直接进入肺",
+      "D": "用舌头主动发声定位"
+    },
+    "answer": "B",
+    "explanation": "蛇的分叉舌会收集气味分子，再把样本带到口腔内的犁鼻器附近。"
+  },
+  {
+    "id": "biology-021",
+    "categoryId": "biology",
+    "question": "蘑菇在地下的主体通常是什么？",
+    "options": {
+      "A": "地下球茎",
+      "B": "菌丝体",
+      "C": "根系",
+      "D": "叶脉网"
+    },
+    "answer": "B",
+    "explanation": "地面上看见的蘑菇是许多真菌的子实体。菌丝网可在土壤或木材中延伸并吸收营养。"
+  },
+  {
+    "id": "biology-022",
+    "categoryId": "biology",
+    "question": "在地衣中，谁为真菌提供光合作用产物？",
+    "options": {
+      "A": "海绵或珊瑚",
+      "B": "草根或昆虫",
+      "C": "苔藓或蕨类",
+      "D": "藻类或蓝细菌"
+    },
+    "answer": "D",
+    "explanation": "真菌提供结构，能光合的藻类或蓝细菌提供有机物。有些地衣还会包含其他微生物。"
+  },
+  {
+    "id": "biology-023",
+    "categoryId": "biology",
+    "question": "草莓表面的小点，严格说是什么？",
+    "options": {
+      "A": "露在外面的胚珠",
+      "B": "果肉伸出的根",
+      "C": "一颗颗小果实",
+      "D": "果皮上的气孔"
+    },
+    "answer": "C",
+    "explanation": "小点是瘦果，每个通常包着一粒种子。我们主要吃的是膨大的花托。"
+  },
+  {
+    "id": "biology-024",
+    "categoryId": "biology",
+    "question": "玉米棒缺了一格籽，可能是哪一步没成功？",
+    "options": {
+      "A": "玉米把那格籽换成了一根根",
+      "B": "顶上的叶子少长了一片",
+      "C": "对应的玉米须没得到有效授粉",
+      "D": "这一格没达到日照方向"
+    },
+    "answer": "C",
+    "explanation": "一根玉米须通常连着一个潜在籽粒的胚珠。没有效授粉时，相应位置可能空着。"
+  },
+  {
+    "id": "biology-025",
+    "categoryId": "biology",
+    "question": "成熟向日葵花盘通常朝哪儿？",
+    "options": {
+      "A": "南",
+      "B": "北",
+      "C": "东",
+      "D": "西"
+    },
+    "answer": "C",
+    "explanation": "幼株会跟踪日照。开花成熟前后，花盘多停在向东的位置，更早吸收晨光并升温。"
+  },
+  {
+    "id": "biology-026",
+    "categoryId": "biology",
+    "question": "含羞草被碰后合拢，靠什么迅速驱动？",
+    "options": {
+      "A": "叶枕细胞的水分和膨压改变",
+      "B": "叶片先蒸干大部分水",
+      "C": "茎瞬间长出新细胞",
+      "D": "触碰点形成了木质外壳"
+    },
+    "answer": "A",
+    "explanation": "触碰信号使叶枕细胞内外的离子和水发生移动，膨压随之改变，叶片很快折叠。"
+  },
+  {
+    "id": "biology-027",
+    "categoryId": "biology",
+    "question": "仙人掌的刺多由什么演变而来？",
+    "options": {
+      "A": "根",
+      "B": "叶",
+      "C": "花瓣",
+      "D": "果皮"
+    },
+    "answer": "B",
+    "explanation": "许多仙人掌的叶退化为刺，有助于减少失水和抵御取食，绿色茎承担大部分光合作用。"
+  },
+  {
+    "id": "biology-028",
+    "categoryId": "biology",
+    "question": "捕蝇草为什么要抓虫，主要补什么？",
+    "options": {
+      "A": "吸入空气所需氧气",
+      "B": "光合作用所需光线",
+      "C": "氮等矿质营养",
+      "D": "制造叶绿素所需糖浆"
+    },
+    "answer": "C",
+    "explanation": "捕蝇草仍靠光合作用制造糖。猎物给它补充贫瘠环境中缺少的氮等元素。"
+  },
+  {
+    "id": "biology-029",
+    "categoryId": "biology",
+    "question": "秋叶变黄时，黄颜色原来藏在哪儿？",
+    "options": {
+      "A": "空气中掉落的黄色灰尘里",
+      "B": "树皮向上输送的黄色矿物里",
+      "C": "叶片水分冻结后的冰晶里",
+      "D": "叶片已有的类胡萝卜素里"
+    },
+    "answer": "D",
+    "explanation": "许多叶片本有黄色的类胡萝卜素。秋季叶绿素降解，绿色减退后黄色显现。"
+  },
+  {
+    "id": "biology-030",
+    "categoryId": "biology",
+    "question": "苔藓没有真正的根，怎么固定自己？",
+    "options": {
+      "A": "靠坚硬的木质茎",
+      "B": "靠新长出的叶柄",
+      "C": "靠假根",
+      "D": "靠末端种子"
+    },
+    "answer": "C",
+    "explanation": "苔藓常用假根附着在基质上，植物体也能通过表面吸收水分。"
+  },
+  {
+    "id": "biology-031",
+    "categoryId": "biology",
+    "question": "竹笋能长成竹子，竹子其实是哪一科？",
+    "options": {
+      "A": "棕榈科",
+      "B": "松科",
+      "C": "禾本科",
+      "D": "莎草科"
+    },
+    "answer": "C",
+    "explanation": "竹子和水稻、小麦同属禾本科。很多竹子的茎会变得坚硬而木质化。"
+  },
+  {
+    "id": "biology-032",
+    "categoryId": "biology",
+    "question": "一棵树某年年轮特别宽，最直接说明什么？",
+    "options": {
+      "A": "这一年降水一定最多",
+      "B": "这一年平均气温一定最高",
+      "C": "这一年树干生长量较大",
+      "D": "这一年一定比往年更冷"
+    },
+    "answer": "C",
+    "explanation": "较宽的年轮一般代表那一年形成的木材较多。温度、水分和竞争等都可能影响宽度。"
+  },
+  {
+    "id": "biology-033",
+    "categoryId": "biology",
+    "question": "发芽的豆子还没长叶，能量主要从哪儿来？",
+    "options": {
+      "A": "叶绿体吸收月光",
+      "B": "根把矿物质直接变成能量",
+      "C": "种子储存的养分",
+      "D": "土壤颗粒直接变成糖"
+    },
+    "answer": "C",
+    "explanation": "幼苗早期消耗种子里的有机养分，长出可光合作用的叶后才逐渐摆脱依赖。"
+  },
+  {
+    "id": "biology-034",
+    "categoryId": "biology",
+    "question": "根尖主要靠哪部分扩大吸水面积？",
+    "options": {
+      "A": "根毛",
+      "B": "根冠",
+      "C": "已经木栓化的表皮",
+      "D": "中心的导管"
+    },
+    "answer": "A",
+    "explanation": "根毛是根表皮细胞的细长突起，能增加与土壤接触的面积。"
+  },
+  {
+    "id": "biology-035",
+    "categoryId": "biology",
+    "question": "一般豆科植物根上的根瘤能帮它干嘛？",
+    "options": {
+      "A": "把地下泥土直接变成糖",
+      "B": "把根吸进来的水变成氧气",
+      "C": "从土壤里吸收更多太阳光",
+      "D": "借共生细菌固定空气中的氮"
+    },
+    "answer": "D",
+    "explanation": "许多豆科植物的根瘤里有共生根瘤菌，它们可以把氮气转成植物能利用的氮源。"
+  },
+  {
+    "id": "biology-036",
+    "categoryId": "biology",
+    "question": "熊猫拿竹子的“第六指”是由什么变来的？",
+    "options": {
+      "A": "腕部籽骨",
+      "B": "拇指指甲",
+      "C": "小指指骨",
+      "D": "掌心肌肉"
+    },
+    "answer": "A",
+    "explanation": "大熊猫的伪拇指由腕部籽骨发育而来，和其余手指配合夹住竹子。"
+  },
+  {
+    "id": "biology-037",
+    "categoryId": "biology",
+    "question": "海獭靠什么在冷水里留住大量热量？",
+    "options": {
+      "A": "身体表面的钙质硬壳",
+      "B": "皮下特别厚的脂肪层",
+      "C": "鳞片反射海水中的热量",
+      "D": "浓密毛皮夹住空气"
+    },
+    "answer": "D",
+    "explanation": "海獭毛发浓密，能在皮肤附近留下隔热空气。它们常梳理毛皮来维持隔热。"
+  },
+  {
+    "id": "biology-038",
+    "categoryId": "biology",
+    "question": "豹纹变色龙迅速变色，皮肤里什么会重新排列？",
+    "options": {
+      "A": "整块表皮的肌肉纤维",
+      "B": "皮下脂肪中的气泡",
+      "C": "反光细胞中的纳米晶体",
+      "D": "覆盖体表的整片鳞片"
+    },
+    "answer": "C",
+    "explanation": "豹纹变色龙能改变反光细胞中鸟嘌呤纳米晶体的间距，进而改变反射光的波长。"
+  },
+  {
+    "id": "biology-039",
+    "categoryId": "biology",
+    "question": "海葵庇护小丑鱼，小丑鱼能回报什么？",
+    "options": {
+      "A": "让海葵完全停止捕食",
+      "B": "带来养分，还能驱赶某些天敌",
+      "C": "帮助海葵把触手变硬",
+      "D": "用鳃为海葵生成盐分"
+    },
+    "answer": "B",
+    "explanation": "小丑鱼可提供含营养的代谢废物，也能驱赶吃海葵的某些鱼。"
+  },
+  {
+    "id": "biology-040",
+    "categoryId": "biology",
+    "question": "人耳最容易随年龄衰退的是哪一端？",
+    "options": {
+      "A": "只衰退恰好 1,000 Hz",
+      "B": "低频端",
+      "C": "高频端",
+      "D": "各频率总是同速衰退"
+    },
+    "answer": "C",
+    "explanation": "典型的年龄相关听力衰退往往先在较高频率上更明显，具体表现因个体而异。"
+  },
+  {
+    "id": "biology-041",
+    "categoryId": "biology",
+    "question": "为什么伤口结痂后会掉下来？",
+    "options": {
+      "A": "表皮已在痂下逐渐修复",
+      "B": "痂在外面继续长成指甲",
+      "C": "血液会从痂重新流回血管",
+      "D": "皮下骨骼会把痂顶出来"
+    },
+    "answer": "A",
+    "explanation": "痂保护下方组织。随着新表皮形成和附着逐渐变松，痂会自然脱落。"
+  },
+  {
+    "id": "biology-042",
+    "categoryId": "biology",
+    "question": "人看到近物时，哪部分会改变曲率来聚焦？",
+    "options": {
+      "A": "虹膜",
+      "B": "巩膜",
+      "C": "视网膜",
+      "D": "晶状体"
+    },
+    "answer": "D",
+    "explanation": "在年轻健康的眼睛里，调节时晶状体能变得更凸、折光能力增强，把近处景物成在视网膜上。"
+  },
+  {
+    "id": "biology-043",
+    "categoryId": "biology",
+    "question": "血液里的氧主要搭什么“顺风车”？",
+    "options": {
+      "A": "血浆里的葡萄糖",
+      "B": "红细胞中的血红蛋白",
+      "C": "白细胞中的抗体",
+      "D": "血小板中的纤维蛋白"
+    },
+    "answer": "B",
+    "explanation": "血红蛋白能在肺部结合氧，并在身体各组织释放其中一部分。"
+  },
+  {
+    "id": "biology-044",
+    "categoryId": "biology",
+    "question": "出汗能降温，主要因为汗液发生了什么？",
+    "options": {
+      "A": "蒸发",
+      "B": "氧化",
+      "C": "凝固",
+      "D": "液化"
+    },
+    "answer": "A",
+    "explanation": "蒸发需要能量，汗液从皮肤获得热量后变成水蒸气，带走热量。"
+  },
+  {
+    "id": "biology-045",
+    "categoryId": "biology",
+    "question": "成年人的指甲从哪里开始长？",
+    "options": {
+      "A": "指腹的汗腺",
+      "B": "靠近指根的甲基质",
+      "C": "指尖白色游离缘",
+      "D": "整片甲板平均长出"
+    },
+    "answer": "B",
+    "explanation": "新甲板由靠近指根的甲基质产生，逐步把旧甲板推向指尖。"
+  },
+  {
+    "id": "biology-046",
+    "categoryId": "biology",
+    "question": "遗传信息里，DNA 的 A 通常配哪一位？",
+    "options": {
+      "A": "C",
+      "B": "T",
+      "C": "U",
+      "D": "G"
+    },
+    "answer": "B",
+    "explanation": "典型的 DNA 双链里，A 与 T 配对，C 与 G 配对。RNA 通常用 U 代替 T。"
+  },
+  {
+    "id": "biology-047",
+    "categoryId": "biology",
+    "question": "同卵双胞胎的指纹一定一样吗？",
+    "options": {
+      "A": "只有成年前相同",
+      "B": "不一定",
+      "C": "一定完全相同",
+      "D": "只要血型相同就相同"
+    },
+    "answer": "B",
+    "explanation": "指纹发育受遗传和胚胎期局部条件共同影响，同卵双胞胎通常也有各自的细节。"
+  },
+  {
+    "id": "biology-048",
+    "categoryId": "biology",
+    "question": "树倒了，菌丝把木头分解，属于什么角色？",
+    "options": {
+      "A": "初级生产者",
+      "B": "寄生宿主",
+      "C": "初级消费者",
+      "D": "分解者"
+    },
+    "answer": "D",
+    "explanation": "分解者把死去生物中的有机物分解，参与物质循环。"
+  },
+  {
+    "id": "biology-049",
+    "categoryId": "biology",
+    "question": "苔原动物冬天变白，主要有什么好处？",
+    "options": {
+      "A": "在雪地里更难被发现",
+      "B": "直接把外界温度变高",
+      "C": "用白毛制造食物",
+      "D": "获得比黑毛更多的日照热"
+    },
+    "answer": "A",
+    "explanation": "季节性换上白色毛羽，有助于和积雪背景融为一体，可帮助隐藏或接近猎物。"
+  },
+  {
+    "id": "biology-050",
+    "categoryId": "biology",
+    "question": "落叶下的蚯蚓隧道，对土壤有什么作用？",
+    "options": {
+      "A": "让所有水都在地表停留",
+      "B": "把空气隔绝在土壤外",
+      "C": "常改善通气和透水",
+      "D": "会让土壤立即失去矿物质"
+    },
+    "answer": "C",
+    "explanation": "蚯蚓钻出的孔道使空气和水更容易进入土层。它们的活动也会混合有机物和土颗粒。"
+  },
+  {
+    "id": "physics-001",
+    "categoryId": "physics",
+    "question": "漂在纯水里的冰融化后，水位怎样？",
+    "options": {
+      "A": "先降后升",
+      "B": "下降",
+      "C": "基本不变",
+      "D": "升高"
+    },
+    "answer": "C",
+    "explanation": "忽略温度引起的密度变化，浮冰排开的水与它等重，融水正好填满原先排开的体积。"
+  },
+  {
+    "id": "physics-002",
+    "categoryId": "physics",
+    "question": "船里的石头扔进湖中沉底，湖面怎样？",
+    "options": {
+      "A": "先降再回到原处",
+      "B": "下降",
+      "C": "不变",
+      "D": "上升"
+    },
+    "answer": "B",
+    "explanation": "石头在船上时让船多排开一份与它等重的水。沉底后只排开自身的体积，排水量变小。"
+  },
+  {
+    "id": "physics-003",
+    "categoryId": "physics",
+    "question": "载货船从河口驶入海水，通常浮得怎样？",
+    "options": {
+      "A": "船身露出更多",
+      "B": "船身露出更少",
+      "C": "露出的部分始终相同",
+      "D": "淡水侧升、海水侧降"
+    },
+    "answer": "A",
+    "explanation": "海水更密，同样重量的船在海里用更小的排水体积就能获得同样的浮力。"
+  },
+  {
+    "id": "physics-004",
+    "categoryId": "physics",
+    "question": "吸盘挂钩吸住瓷砖，谁在往里压？",
+    "options": {
+      "A": "两侧一样多的空气",
+      "B": "吸盘本身的重力",
+      "C": "墙里排出的蒸气",
+      "D": "外侧大气"
+    },
+    "answer": "D",
+    "explanation": "按压排出部分空气。吸盘内压较低，外界空气便把吸盘压向墙面。"
+  },
+  {
+    "id": "physics-005",
+    "categoryId": "physics",
+    "question": "用吸管喝水，是什么把水往上推？",
+    "options": {
+      "A": "杯面上的大气压",
+      "B": "吸管内的高压空气",
+      "C": "吸管内壁的弹力",
+      "D": "水柱上方的重力"
+    },
+    "answer": "A",
+    "explanation": "嘴把管内气压降下来，杯中液面承受的大气压就能把水推高。"
+  },
+  {
+    "id": "physics-006",
+    "categoryId": "physics",
+    "question": "装同样多的货，宽轮胎为何较不容易陷沙？",
+    "options": {
+      "A": "宽轮胎让重力变小",
+      "B": "轮胎更宽，车的总重力就更大",
+      "C": "接触面积大，平均压强大",
+      "D": "接触面积大，平均压强小"
+    },
+    "answer": "D",
+    "explanation": "重量近似相同时，受力面积越大，分摊到每单位面积上的压力越低。"
+  },
+  {
+    "id": "physics-007",
+    "categoryId": "physics",
+    "question": "把门推开，在哪儿用力最省劲？",
+    "options": {
+      "A": "铰链轴上",
+      "B": "门的正中央",
+      "C": "靠近铰链处",
+      "D": "离铰链最远的门边"
+    },
+    "answer": "D",
+    "explanation": "同样朝垂直于门面的方向推，离转轴越远，力臂越长，力矩越大。"
+  },
+  {
+    "id": "physics-008",
+    "categoryId": "physics",
+    "question": "公交车突然刹车，站着的人为什么前倾？",
+    "options": {
+      "A": "迎面气流把人推向车头",
+      "B": "刹车让重力方向前转",
+      "C": "地板的摩擦把身体上半部向前推",
+      "D": "身体仍倾向保持原有前进速度"
+    },
+    "answer": "D",
+    "explanation": "脚受地板作用先减速，上身因惯性仍向前运动，所以容易前倾。"
+  },
+  {
+    "id": "physics-009",
+    "categoryId": "physics",
+    "question": "电梯刚开始向上加速，秤读数怎样变？",
+    "options": {
+      "A": "先归零再变大",
+      "B": "变小",
+      "C": "变大",
+      "D": "不变"
+    },
+    "answer": "C",
+    "explanation": "秤测的是支持力。人随电梯向上加速时，支持力须大于重力。"
+  },
+  {
+    "id": "physics-010",
+    "categoryId": "physics",
+    "question": "滑冰者转圈时收拢手臂，转速怎么变？",
+    "options": {
+      "A": "始终不变",
+      "B": "变慢",
+      "C": "变快",
+      "D": "立刻降为零"
+    },
+    "answer": "C",
+    "explanation": "外界力矩很小，角动量近似守恒。收臂减小转动惯量，转速就会升高。"
+  },
+  {
+    "id": "physics-011",
+    "categoryId": "physics",
+    "question": "站在理想冰面上，想向右滑，可以把球往哪侧扔？",
+    "options": {
+      "A": "正上方",
+      "B": "左",
+      "C": "正下方",
+      "D": "右"
+    },
+    "answer": "B",
+    "explanation": "若没有水平外力，人与球的总水平动量守恒。球向左，人就向右。"
+  },
+  {
+    "id": "physics-012",
+    "categoryId": "physics",
+    "question": "速度翻倍，车的动能变成几倍？",
+    "options": {
+      "A": "4 倍",
+      "B": "8 倍",
+      "C": "2 倍",
+      "D": "3 倍"
+    },
+    "answer": "A",
+    "explanation": "质量不变时，动能与速度的平方成正比。速度乘 2，动能乘 4。"
+  },
+  {
+    "id": "physics-013",
+    "categoryId": "physics",
+    "question": "脚踏车下坡不踩，速度上升主要由什么转换而来？",
+    "options": {
+      "A": "内能变重力势能",
+      "B": "重力势能变动能",
+      "C": "声音转化成动能",
+      "D": "动能变弹性势能"
+    },
+    "answer": "B",
+    "explanation": "高度降低释放重力势能。其中一部分转成动能，一部分因摩擦和空气阻力耗散。"
+  },
+  {
+    "id": "physics-014",
+    "categoryId": "physics",
+    "question": "同一弹簧的伸长量翻倍，储存的能量是几倍？",
+    "options": {
+      "A": "不变",
+      "B": "4 倍",
+      "C": "8 倍",
+      "D": "2 倍"
+    },
+    "answer": "B",
+    "explanation": "在理想弹性范围内，弹簧的势能与伸长量的平方成正比。"
+  },
+  {
+    "id": "physics-015",
+    "categoryId": "physics",
+    "question": "“拉长秋千的绳”，每次来回的时间怎么变？",
+    "options": {
+      "A": "变短",
+      "B": "不变",
+      "C": "变长",
+      "D": "只取决于座位重量"
+    },
+    "answer": "C",
+    "explanation": "在小幅摆动的近似下，单摆周期正比于摆长的平方根。"
+  },
+  {
+    "id": "physics-016",
+    "categoryId": "physics",
+    "question": "温度一样，金属勺为何比木勺摸起来凉？",
+    "options": {
+      "A": "木头接触皮肤会自己发热",
+      "B": "金属的实际温度一定更低",
+      "C": "金属会降低室内气温",
+      "D": "金属更快带走手上的热"
+    },
+    "answer": "D",
+    "explanation": "金属通常导热更快，皮肤在短时间内失去更多热量，触感就更凉。"
+  },
+  {
+    "id": "physics-017",
+    "categoryId": "physics",
+    "question": "一端加热，铜丝和同尺寸的玻璃棒，哪根导热更快？",
+    "options": {
+      "A": "两者都不导热",
+      "B": "两根一样快",
+      "C": "玻璃棒",
+      "D": "铜丝"
+    },
+    "answer": "D",
+    "explanation": "铜的导热能力通常远高于普通玻璃，所以热更容易沿铜丝传递。"
+  },
+  {
+    "id": "physics-018",
+    "categoryId": "physics",
+    "question": "高山上水沸腾，温度通常怎样？",
+    "options": {
+      "A": "低于 100°C",
+      "B": "始终等于 100°C",
+      "C": "接近 0°C",
+      "D": "高于 100°C"
+    },
+    "answer": "A",
+    "explanation": "海拔高通常意味着大气压低。较低温度下水的饱和蒸气压就足以达到外界压强。"
+  },
+  {
+    "id": "physics-019",
+    "categoryId": "physics",
+    "question": "保温杯夹层抽成真空，主要减少什么？",
+    "options": {
+      "A": "仅热传导",
+      "B": "传导和对流",
+      "C": "仅热辐射",
+      "D": "仅热对流"
+    },
+    "answer": "B",
+    "explanation": "真空缺少传热介质，能削弱杯壁间的气体传导和对流。镀层还可进一步减少辐射传热。"
+  },
+  {
+    "id": "physics-020",
+    "categoryId": "physics",
+    "question": "封闭隔热的屋里，冰箱开着门运转，室温怎么变？",
+    "options": {
+      "A": "升高",
+      "B": "平均温度不变",
+      "C": "降低",
+      "D": "取决于门的朝向"
+    },
+    "answer": "A",
+    "explanation": "冰箱从内部吸走的热最终排回同一房间。消耗的电能也转化为室内的热。"
+  },
+  {
+    "id": "physics-021",
+    "categoryId": "physics",
+    "question": "风扇给人降温，空房间里开着会怎样？",
+    "options": {
+      "A": "风把热量变没了",
+      "B": "空气温度总会降到室外温度",
+      "C": "电机耗电，最终略加热房间",
+      "D": "把整屋空气降到更低温度"
+    },
+    "answer": "C",
+    "explanation": "在与外界隔绝的房间里，电能最终会耗散成热。人感觉凉主要靠空气流动加强散热。"
+  },
+  {
+    "id": "physics-022",
+    "categoryId": "physics",
+    "question": "晴天夜里，车窗上的小水珠从哪儿来？",
+    "options": {
+      "A": "车玻璃向外渗水",
+      "B": "汽车油箱蒸发后液化成水",
+      "C": "夜间只有雨滴才能上车窗",
+      "D": "空气里的水汽凝结"
+    },
+    "answer": "D",
+    "explanation": "玻璃冷到空气的露点以下时，周围水蒸气会在表面凝结成液态水。"
+  },
+  {
+    "id": "physics-023",
+    "categoryId": "physics",
+    "question": "向阳处的深色衣服更容易热，通常为什么？",
+    "options": {
+      "A": "热容量总比浅色衣服小",
+      "B": "吸收的太阳辐射更多",
+      "C": "产生的可见光更多",
+      "D": "阻挡的太阳辐射更少且全都透过去"
+    },
+    "answer": "B",
+    "explanation": "在材质和结构相近时，深色织物通常反射较少的太阳辐射，吸收较多。实际体感也受通风和厚度影响。"
+  },
+  {
+    "id": "physics-024",
+    "categoryId": "physics",
+    "question": "为什么能在雷声之前看到闪电？",
+    "options": {
+      "A": "光比声快",
+      "B": "雷声遇空气就永远折回",
+      "C": "空气只在晚一点才传光",
+      "D": "雷声一定比闪电晚几秒才产生"
+    },
+    "answer": "A",
+    "explanation": "两种信号可以由几乎同时发生的放电产生，但光传播得远快于声。"
+  },
+  {
+    "id": "physics-025",
+    "categoryId": "physics",
+    "question": "救护车开过身边，警笛音高通常怎么变？",
+    "options": {
+      "A": "从偏高转为偏低",
+      "B": "音高一直不变",
+      "C": "只在停止时突然更高",
+      "D": "从偏低转为偏高"
+    },
+    "answer": "A",
+    "explanation": "靠近时波峰到达得更密，离开时更疏。这是多普勒效应。"
+  },
+  {
+    "id": "physics-026",
+    "categoryId": "physics",
+    "question": "主动降噪耳机怎样减弱稳定的轰鸣？",
+    "options": {
+      "A": "把轰鸣升高一个八度",
+      "B": "在耳边叠加近似反相的声波",
+      "C": "在耳边叠加同相的声波",
+      "D": "把轰鸣的声速减半"
+    },
+    "answer": "B",
+    "explanation": "耳机用麦克风拾取噪声并产生补偿声波，二者在耳附近可发生相消干涉。"
+  },
+  {
+    "id": "physics-027",
+    "categoryId": "physics",
+    "question": "听到山谷回声约晚 1 秒，岩壁约多远？",
+    "options": {
+      "A": "680 米",
+      "B": "170 米",
+      "C": "340 米",
+      "D": "85 米"
+    },
+    "answer": "B",
+    "explanation": "声音以约 340 米每秒传播，1 秒包括来回路程，单程约 170 米。"
+  },
+  {
+    "id": "physics-028",
+    "categoryId": "physics",
+    "question": "调高手机音量，通常主要改变声波什么？",
+    "options": {
+      "A": "振幅",
+      "B": "主频",
+      "C": "传播方向",
+      "D": "空气中的声速"
+    },
+    "answer": "A",
+    "explanation": "音量提高通常让声压振幅变大。音调主要由频率决定。"
+  },
+  {
+    "id": "physics-029",
+    "categoryId": "physics",
+    "question": "吉他上同一根弦，按得越靠近琴桥通常音越怎样？",
+    "options": {
+      "A": "一直变成静音",
+      "B": "保持不变",
+      "C": "越高",
+      "D": "越低"
+    },
+    "answer": "C",
+    "explanation": "按弦位置越靠近琴桥，参与振动的弦段越短，所以振动频率更高。"
+  },
+  {
+    "id": "physics-030",
+    "categoryId": "physics",
+    "question": "两辆月球车相隔几米，能隔着真空听见对方吗？",
+    "options": {
+      "A": "声音无法直接穿过真空",
+      "B": "声音能直接穿过且更响",
+      "C": "只听得见低频",
+      "D": "只听得见高频"
+    },
+    "answer": "A",
+    "explanation": "声波是物质振动，真空不能直接传声。振动仍可经固体传导。"
+  },
+  {
+    "id": "physics-031",
+    "categoryId": "physics",
+    "question": "插在水里的筷子看起来折了，主要因为什么？",
+    "options": {
+      "A": "光线在水中不传播",
+      "B": "一半筷子发出偏色光",
+      "C": "筷子真被浮力折弯",
+      "D": "光在水面折射"
+    },
+    "answer": "D",
+    "explanation": "水中来的光穿过水面时方向改变，眼睛沿直线回推，看到的水下位置发生偏移。"
+  },
+  {
+    "id": "physics-032",
+    "categoryId": "physics",
+    "question": "同一束白光穿过普通玻璃棱镜，哪种光通常偏得更多？",
+    "options": {
+      "A": "两者偏得一样多",
+      "B": "紫光",
+      "C": "红光",
+      "D": "由二者亮度决定"
+    },
+    "answer": "B",
+    "explanation": "普通玻璃的折射率通常在紫光波段较高，紫光比红光发生更明显的角度偏折。"
+  },
+  {
+    "id": "physics-033",
+    "categoryId": "physics",
+    "question": "彩虹出现时，太阳通常在你的哪一侧？",
+    "options": {
+      "A": "面向彩虹的前方",
+      "B": "正头顶",
+      "C": "身后",
+      "D": "一定在左侧"
+    },
+    "answer": "C",
+    "explanation": "主虹大致围绕与太阳相反的方向展开，光在雨滴内经过折射、反射后到达观察者。"
+  },
+  {
+    "id": "physics-034",
+    "categoryId": "physics",
+    "question": "戴偏光镜减弱路面反光，主要筛掉了什么？",
+    "options": {
+      "A": "特定偏振方向的光",
+      "B": "所有紫外线和红外线",
+      "C": "全部短波长可见光",
+      "D": "频率最低的声波"
+    },
+    "answer": "A",
+    "explanation": "水平路面反光常带较强的水平偏振分量，偏光镜能削弱这一方向的分量。"
+  },
+  {
+    "id": "physics-035",
+    "categoryId": "physics",
+    "question": "一面竖直平面镜，理论上多高就能照全身？",
+    "options": {
+      "A": "身高的四分之一",
+      "B": "身高的两倍",
+      "C": "与自己等高",
+      "D": "自己身高的一半"
+    },
+    "answer": "D",
+    "explanation": "镜子放在合适高度时，从头顶和脚反射到眼睛的光各用到相应中点，总跨度为身高的一半。"
+  },
+  {
+    "id": "physics-036",
+    "categoryId": "physics",
+    "question": "近视眼镜用哪类镜片把焦点移回视网膜？",
+    "options": {
+      "A": "反光平面镜",
+      "B": "凹透镜",
+      "C": "普通平板玻璃",
+      "D": "凸透镜"
+    },
+    "answer": "B",
+    "explanation": "近视眼看远处时，焦点落在视网膜前。凹透镜让入眼光线先发散一些，使焦点后移。"
+  },
+  {
+    "id": "physics-037",
+    "categoryId": "physics",
+    "question": "平地上两根竖杆同时晒太阳，哪根影子长？",
+    "options": {
+      "A": "只由杆的颜色决定",
+      "B": "更矮的那根",
+      "C": "更高的那根",
+      "D": "完全一样长"
+    },
+    "answer": "C",
+    "explanation": "在同一水平地面上，太阳高度角相同，影长与竖直杆的高度成正比。"
+  },
+  {
+    "id": "physics-038",
+    "categoryId": "physics",
+    "question": "看向远处，两条平行轨道为什么像要相交？",
+    "options": {
+      "A": "看不清铁轨接头就会让铁轨弯曲",
+      "B": "两条轨道远端真的并在一起",
+      "C": "远处的同样间距看起来更小",
+      "D": "消失点让轨道的实际间距变小"
+    },
+    "answer": "C",
+    "explanation": "相同实际间距越远，对应的视角越小，在透视中沿着轨道方向出现消失点。"
+  },
+  {
+    "id": "physics-039",
+    "categoryId": "physics",
+    "question": "电磁炉加热铁锅，热主要从哪儿产生？",
+    "options": {
+      "A": "触摸面板上",
+      "B": "插头周围的空气里",
+      "C": "锅盖上方的空气里",
+      "D": "锅底金属中"
+    },
+    "answer": "D",
+    "explanation": "线圈产生变化的磁场，合适锅底里的感应电流等效应使锅底自己发热。"
+  },
+  {
+    "id": "physics-040",
+    "categoryId": "physics",
+    "question": "磁铁吸回形针，隔一层薄纸还行，为什么？",
+    "options": {
+      "A": "薄纸把重力变成磁力",
+      "B": "纸在常温下自动变成铁",
+      "C": "磁场能穿过纸",
+      "D": "磁铁只在接触纸面时发热"
+    },
+    "answer": "C",
+    "explanation": "纸对静磁场的阻隔非常小。隔得太远会吸不住，主要是磁场作用随距离减弱。"
+  },
+  {
+    "id": "physics-041",
+    "categoryId": "physics",
+    "question": "把条形磁铁从中间折断，会得到什么？",
+    "options": {
+      "A": "一块只有南极，一块只有北极",
+      "B": "两块各有南北极的磁铁",
+      "C": "两块新的北极磁铁",
+      "D": "两块新的南极磁铁"
+    },
+    "answer": "B",
+    "explanation": "普通磁铁内部的磁性来自众多磁矩，每段仍有一个南极和一个北极。"
+  },
+  {
+    "id": "physics-042",
+    "categoryId": "physics",
+    "question": "冬天摸门把手被“电”一下，发生了什么？",
+    "options": {
+      "A": "门把手的温度改变了电源频率",
+      "B": "皮肤里的电流一直流过门",
+      "C": "静电突然放电",
+      "D": "金属突然被磁化"
+    },
+    "answer": "C",
+    "explanation": "人体可能因衣物摩擦等积累电荷。靠近金属时电荷迅速转移，产生瞬时放电。"
+  },
+  {
+    "id": "physics-043",
+    "categoryId": "physics",
+    "question": "在家关掉客厅灯，厨房灯照亮。两盏灯通常怎样接？",
+    "options": {
+      "A": "两盏灯共用一个开关接点",
+      "B": "只有灯开关串联，灯本身共用一条支路",
+      "C": "并联",
+      "D": "串联"
+    },
+    "answer": "C",
+    "explanation": "并联支路能各自得到同样的供电电压，开关某一支路通常不会影响其他支路。"
+  },
+  {
+    "id": "physics-044",
+    "categoryId": "physics",
+    "question": "电池上的 2,000 mAh 表示什么？",
+    "options": {
+      "A": "最大功率",
+      "B": "电荷容量",
+      "C": "输出电压",
+      "D": "输出能量"
+    },
+    "answer": "B",
+    "explanation": "mAh 是电流乘时间的单位，描述可交付的电荷量。估算储能还需要考虑电压。"
+  },
+  {
+    "id": "physics-045",
+    "categoryId": "physics",
+    "question": "1,000 瓦的电壶烧 6 分钟，用几度电？",
+    "options": {
+      "A": "6 度",
+      "B": "1 度",
+      "C": "0.6 度",
+      "D": "0.1 度"
+    },
+    "answer": "D",
+    "explanation": "1,000 瓦等于 1 千瓦，6 分钟等于 0.1 小时，耗电约 0.1 千瓦时。"
+  },
+  {
+    "id": "physics-046",
+    "categoryId": "physics",
+    "question": "普通金属导线两端电压翻倍，温度不变，电流怎样？",
+    "options": {
+      "A": "约翻倍",
+      "B": "约减半",
+      "C": "约变 4 倍",
+      "D": "保持不变"
+    },
+    "answer": "A",
+    "explanation": "在电阻近似不变时，按欧姆定律，电流与电压成正比。"
+  },
+  {
+    "id": "physics-047",
+    "categoryId": "physics",
+    "question": "为什么无线充电板离手机太远就不灵？",
+    "options": {
+      "A": "线圈间的电磁耦合变弱",
+      "B": "手机电池的电压因距离消失",
+      "C": "空气突然变成绝缘的固体",
+      "D": "玻璃背板变成磁铁吸住空气"
+    },
+    "answer": "A",
+    "explanation": "无线充电用变化的磁场在手机线圈中感应电能，距离拉大通常会降低耦合和传能效率。"
+  },
+  {
+    "id": "physics-048",
+    "categoryId": "physics",
+    "question": "同样一箱书，搬上同一层楼，用时减半会怎样？",
+    "options": {
+      "A": "做功不变，平均功率减半",
+      "B": "对箱子做功相同，平均功率约翻倍",
+      "C": "做功翻倍，平均功率不变",
+      "D": "做功和平均功率都减半"
+    },
+    "answer": "B",
+    "explanation": "比较始末速度相同的情况，箱子增加的重力势能相同。功除以耗时得到平均功率。"
+  },
+  {
+    "id": "physics-049",
+    "categoryId": "physics",
+    "question": "降落伞张开到人明显减速时，空气阻力怎样？",
+    "options": {
+      "A": "变为零",
+      "B": "小于重力",
+      "C": "等于重力",
+      "D": "大于重力"
+    },
+    "answer": "D",
+    "explanation": "人仍向下运动，但速度减小，加速度向上。简化为重力和阻力时，向上的阻力大于向下的重力。"
+  },
+  {
+    "id": "physics-050",
+    "categoryId": "physics",
+    "question": "轻绳两端各拉 50 牛、保持不动，绳张力多少？",
+    "options": {
+      "A": "50 牛",
+      "B": "0 牛",
+      "C": "25 牛",
+      "D": "100 牛"
+    },
+    "answer": "A",
+    "explanation": "力平衡时轻绳中的张力等于任一端的拉力。两端反向的 50 牛抵消的是对整条绳的合力。"
+  },
+  {
+    "id": "chemistry-001",
+    "categoryId": "chemistry",
+    "question": "汽水一开盖就冒泡，压力下降后谁跑出来了？",
+    "options": {
+      "A": "二氧化碳",
+      "B": "氧气",
+      "C": "氮气",
+      "D": "氦气"
+    },
+    "answer": "A",
+    "explanation": "汽水装瓶时在较高压强下溶入二氧化碳。开盖后压强降低，部分二氧化碳以气泡形式逸出。"
+  },
+  {
+    "id": "chemistry-002",
+    "categoryId": "chemistry",
+    "question": "同一瓶无糖气泡水，凉的时候和温的时候谁留气更久？",
+    "options": {
+      "A": "温的时候",
+      "B": "凉的时候",
+      "C": "只有糖决定留气时间",
+      "D": "两者始终一样久"
+    },
+    "answer": "B",
+    "explanation": "在相同压强下，二氧化碳通常更易溶于较冷的水。温度较高时溶解的气体更容易逸出。"
+  },
+  {
+    "id": "chemistry-003",
+    "categoryId": "chemistry",
+    "question": "同量食盐，细盐和粗盐哪个通常先溶完？",
+    "options": {
+      "A": "两种完全同时",
+      "B": "细盐",
+      "C": "粗盐",
+      "D": "只由盐粒的颜色决定"
+    },
+    "answer": "B",
+    "explanation": "水量足够、温度和搅拌相同时，细盐的总表面积更大，与水接触更多，通常溶得更快。"
+  },
+  {
+    "id": "chemistry-004",
+    "categoryId": "chemistry",
+    "question": "盐撒在冰上能防结冰，主要改变哪项性质？",
+    "options": {
+      "A": "降低冰的分子质量",
+      "B": "让纯水的化学式改变",
+      "C": "提高水的凝固点",
+      "D": "降低水的凝固点"
+    },
+    "answer": "D",
+    "explanation": "盐溶在冰表面的薄水层里，形成凝固点较低的盐水。"
+  },
+  {
+    "id": "chemistry-005",
+    "categoryId": "chemistry",
+    "question": "糖完全溶进水后，还在杯子里吗？",
+    "options": {
+      "A": "分解成了氢气和氧气",
+      "B": "全沉在杯底变成不可见晶体",
+      "C": "还在，以分子形式分散在水里",
+      "D": "变成了纯水分子"
+    },
+    "answer": "C",
+    "explanation": "蔗糖溶于水时，糖分子分散在水中，蔗糖通常没有经历化学分解。"
+  },
+  {
+    "id": "chemistry-006",
+    "categoryId": "chemistry",
+    "question": "杯底还有盐粒，搅很久也不再少，说明什么？",
+    "options": {
+      "A": "盐水可能已饱和",
+      "B": "盐已经化学分解",
+      "C": "盐水过了常压沸点",
+      "D": "盐水里只能有溶剂"
+    },
+    "answer": "A",
+    "explanation": "温度不变且达到平衡后，容器里的水已经容纳了该条件下可溶的盐量，多余的盐留在杯底。"
+  },
+  {
+    "id": "chemistry-007",
+    "categoryId": "chemistry",
+    "question": "蓝色的硫酸铜晶体失去结晶水，常变成什么颜色？",
+    "options": {
+      "A": "黑色",
+      "B": "深蓝色",
+      "C": "白色或近白色",
+      "D": "绿色"
+    },
+    "answer": "C",
+    "explanation": "常见蓝色硫酸铜晶体含结晶水。失水后形成近白色的无水硫酸铜。"
+  },
+  {
+    "id": "chemistry-008",
+    "categoryId": "chemistry",
+    "question": "油和水摇匀又分层，根本原因是？",
+    "options": {
+      "A": "有色液体一定浮在透明液体上",
+      "B": "水分子体积比油滴大",
+      "C": "两者分子性质不同，难以互溶",
+      "D": "油会与水反应生成气体"
+    },
+    "answer": "C",
+    "explanation": "水有较强极性，常见油脂整体偏非极性，两者之间的相互作用不足以形成均一溶液。密度决定谁在上面。"
+  },
+  {
+    "id": "chemistry-009",
+    "categoryId": "chemistry",
+    "question": "蛋黄让蛋黄酱里的油水不易分层，靠什么？",
+    "options": {
+      "A": "沉淀剂",
+      "B": "强酸",
+      "C": "氧化剂",
+      "D": "乳化剂"
+    },
+    "answer": "D",
+    "explanation": "蛋黄所含的卵磷脂等可在油水交界起作用，帮分散成的小油滴保持稳定。"
+  },
+  {
+    "id": "chemistry-010",
+    "categoryId": "chemistry",
+    "question": "搓肥皂洗掉手上的油，肥皂分子有什么结构？",
+    "options": {
+      "A": "一端亲水，一端亲油",
+      "B": "两端都无法接触水",
+      "C": "两端都是金属离子",
+      "D": "两端都只亲油"
+    },
+    "answer": "A",
+    "explanation": "亲油部分与油脂相互作用，亲水部分朝向水，帮助把油污分散后一起冲走。"
+  },
+  {
+    "id": "chemistry-011",
+    "categoryId": "chemistry",
+    "question": "紫甘蓝加柠檬汁偏红，主要变了谁的颜色？",
+    "options": {
+      "A": "花青素",
+      "B": "淀粉",
+      "C": "叶绿素",
+      "D": "纤维素"
+    },
+    "answer": "A",
+    "explanation": "花青素会随酸碱度改变分子形态和颜色，通常在酸性条件下更偏红。"
+  },
+  {
+    "id": "chemistry-012",
+    "categoryId": "chemistry",
+    "question": "25°C 时，pH 由 6 降到 5，氢离子活度变几倍？",
+    "options": {
+      "A": "100 倍",
+      "B": "2 倍",
+      "C": "10 倍",
+      "D": "5 倍"
+    },
+    "answer": "C",
+    "explanation": "pH 是氢离子活度的负常用对数。pH 每降 1，活度就增至 10 倍。"
+  },
+  {
+    "id": "chemistry-013",
+    "categoryId": "chemistry",
+    "question": "酸性饮料碰到贝壳为什么可能冒泡？",
+    "options": {
+      "A": "酸和碳酸钙反应放出二氧化碳",
+      "B": "酸和碳酸钙反应放出氮气",
+      "C": "酸和碳酸钙反应放出氢气",
+      "D": "酸和碳酸钙反应放出氧气"
+    },
+    "answer": "A",
+    "explanation": "许多贝壳含碳酸钙，遇酸会溶解并放出二氧化碳。"
+  },
+  {
+    "id": "chemistry-014",
+    "categoryId": "chemistry",
+    "question": "泡打粉让蛋糕鼓起来，放的是哪种气体？",
+    "options": {
+      "A": "氮气",
+      "B": "二氧化碳",
+      "C": "氧气",
+      "D": "氦气"
+    },
+    "answer": "B",
+    "explanation": "泡打粉里的碳酸氢盐和酸性成分在适当条件下反应，二氧化碳气泡撑开面糊。"
+  },
+  {
+    "id": "chemistry-015",
+    "categoryId": "chemistry",
+    "question": "发面时，为什么拉得开又能兜住气泡？",
+    "options": {
+      "A": "面筋形成有弹性的网",
+      "B": "盐结成坚硬的外壳",
+      "C": "酵母外壳接成一张网",
+      "D": "糖融成了一层防水膜"
+    },
+    "answer": "A",
+    "explanation": "小麦中的蛋白质加水、揉拌后形成面筋网络，能拉伸并包住发酵产生的气体。"
+  },
+  {
+    "id": "chemistry-016",
+    "categoryId": "chemistry",
+    "question": "热面包外皮的焦香，常来自哪类反应？",
+    "options": {
+      "A": "水直接化为糖的反应",
+      "B": "糖与氨基化合物的美拉德反应",
+      "C": "淀粉单纯吸收冷水",
+      "D": "盐晶体的机械破碎"
+    },
+    "answer": "B",
+    "explanation": "面包烘烤时，还原糖与氨基化合物发生美拉德反应，产生褐色色素和多种香气物质。"
+  },
+  {
+    "id": "chemistry-017",
+    "categoryId": "chemistry",
+    "question": "白糖熬成焦糖，主要是哪类物质受热变化？",
+    "options": {
+      "A": "蛋白质",
+      "B": "无机盐",
+      "C": "油脂",
+      "D": "糖"
+    },
+    "answer": "D",
+    "explanation": "焦糖化是糖因受热发生的一系列反应，可产生褐色物质和焦糖香气。"
+  },
+  {
+    "id": "chemistry-018",
+    "categoryId": "chemistry",
+    "question": "切开的苹果变棕，空气中的谁参与了这个过程？",
+    "options": {
+      "A": "氦气",
+      "B": "氩气",
+      "C": "氧气",
+      "D": "氮气"
+    },
+    "answer": "C",
+    "explanation": "切开会让细胞里的多酚和酶接触氧气，促使氧化并形成棕色物质。"
+  },
+  {
+    "id": "chemistry-019",
+    "categoryId": "chemistry",
+    "question": "开罐后油脂长期接触空气出现哈喇味，常因什么？",
+    "options": {
+      "A": "产生了大量氧气",
+      "B": "油脂吸热凝结",
+      "C": "脂肪发生氧化",
+      "D": "油脂只发生了折射变化"
+    },
+    "answer": "C",
+    "explanation": "脂肪特别是不饱和脂肪可发生氧化，形成有异味的醛等物质。"
+  },
+  {
+    "id": "chemistry-020",
+    "categoryId": "chemistry",
+    "question": "火柴没点着，火柴头里的物质为什么没自己反应？",
+    "options": {
+      "A": "化学反应都必须加入水",
+      "B": "没有任何能量来自环境",
+      "C": "空气中没有足够的氮气",
+      "D": "需要跨过一定活化能"
+    },
+    "answer": "D",
+    "explanation": "有些能放热的反应仍需要先跨过能垒。摩擦提供起始能量，让反应开始。"
+  },
+  {
+    "id": "chemistry-021",
+    "categoryId": "chemistry",
+    "question": "一根铁钉慢慢生锈，质量通常怎样？",
+    "options": {
+      "A": "如果锈都附着，质量会增加",
+      "B": "一定不变",
+      "C": "会凭空减少",
+      "D": "一定减半"
+    },
+    "answer": "A",
+    "explanation": "铁锈中含有来自外界的氧等成分。若锈都附着，铁钉加铁锈的总质量会增加。"
+  },
+  {
+    "id": "chemistry-022",
+    "categoryId": "chemistry",
+    "question": "铝锅为什么不像铁锅那样越锈越松？",
+    "options": {
+      "A": "表面常形成致密的氧化层",
+      "B": "铝的表面靠盐晶保护",
+      "C": "铝原子会把空气中的铁吸进来",
+      "D": "铝在空气中完全不会氧化"
+    },
+    "answer": "A",
+    "explanation": "铝接触空气就容易形成很薄的氧化铝保护膜，阻碍更深处继续氧化。"
+  },
+  {
+    "id": "chemistry-023",
+    "categoryId": "chemistry",
+    "question": "银饰放久发黑，表面常生成了什么？",
+    "options": {
+      "A": "硫化银",
+      "B": "氧化铁",
+      "C": "碳酸钙",
+      "D": "氯化钠"
+    },
+    "answer": "A",
+    "explanation": "空气中微量含硫物质可与银反应，在表面形成深色硫化银。"
+  },
+  {
+    "id": "chemistry-024",
+    "categoryId": "chemistry",
+    "question": "常见印刷钢罐的薄锡层主要有什么作用？",
+    "options": {
+      "A": "给铁片提高熔点",
+      "B": "隔开钢和外界，帮助防腐",
+      "C": "只为了让罐能被磁铁吸",
+      "D": "把钢完全变成铝"
+    },
+    "answer": "B",
+    "explanation": "完整的镀锡层能把钢与外界隔开。罐内有时还会用额外的防腐涂层。"
+  },
+  {
+    "id": "chemistry-025",
+    "categoryId": "chemistry",
+    "question": "水垢的常见主成分是什么？",
+    "options": {
+      "A": "食盐",
+      "B": "碳酸钙",
+      "C": "氯化钾",
+      "D": "硫化银"
+    },
+    "answer": "B",
+    "explanation": "含钙的硬水在煮沸等条件下易析出碳酸钙。水垢具体成分会随水质变化。"
+  },
+  {
+    "id": "chemistry-026",
+    "categoryId": "chemistry",
+    "question": "硬水容易出水垢，常见是哪两种离子偏多？",
+    "options": {
+      "A": "钠和钾",
+      "B": "氯和溴",
+      "C": "钙和镁",
+      "D": "铁和铜"
+    },
+    "answer": "C",
+    "explanation": "水的硬度主要受钙、镁离子浓度影响。它们也会使一些肥皂更难起泡。"
+  },
+  {
+    "id": "chemistry-027",
+    "categoryId": "chemistry",
+    "question": "老照片上的感光层曾大量使用哪类化合物？",
+    "options": {
+      "A": "氯化钠",
+      "B": "卤化银",
+      "C": "碳酸钙",
+      "D": "二氧化硅"
+    },
+    "answer": "B",
+    "explanation": "传统黑白胶片常用卤化银晶体。受光后会形成微小的潜影，经显影变得可见。"
+  },
+  {
+    "id": "chemistry-028",
+    "categoryId": "chemistry",
+    "question": "铅笔芯里有“铅”吗？",
+    "options": {
+      "A": "主要用纯铅",
+      "B": "主要用铅和铁的合金",
+      "C": "黑色来自硫化铅",
+      "D": "普通铅笔芯主要用石墨和黏土"
+    },
+    "answer": "D",
+    "explanation": "普通石墨铅笔芯由石墨、黏土等制成。调节比例可改变笔芯硬度。"
+  },
+  {
+    "id": "chemistry-029",
+    "categoryId": "chemistry",
+    "question": "钻石和石墨，主要相同的是哪一点？",
+    "options": {
+      "A": "导电性相同",
+      "B": "每个原子的连结方式完全相同",
+      "C": "都主要由碳元素构成",
+      "D": "硬度相同"
+    },
+    "answer": "C",
+    "explanation": "两者是碳的不同结构。钻石是三维网络，石墨由一层层碳原子片组成。"
+  },
+  {
+    "id": "chemistry-030",
+    "categoryId": "chemistry",
+    "question": "普通食盐里，钠主要以什么形式存在？",
+    "options": {
+      "A": "氯的同位素",
+      "B": "钠离子",
+      "C": "金属钠小滴",
+      "D": "游离钠原子"
+    },
+    "answer": "B",
+    "explanation": "氯化钠晶体中的钠以带正电的钠离子存在，与带负电的氯离子共同形成离子晶格。"
+  },
+  {
+    "id": "chemistry-031",
+    "categoryId": "chemistry",
+    "question": "食盐为什么能长出小立方体？",
+    "options": {
+      "A": "离子无规则排列",
+      "B": "离子晶格有立方结构",
+      "C": "离子排成层层蜂窝",
+      "D": "离子只沿着一个方向堆叠"
+    },
+    "answer": "B",
+    "explanation": "氯化钠中的离子按有规则的立方结构排布，合适条件下生长出的外形也常呈立方体。"
+  },
+  {
+    "id": "chemistry-032",
+    "categoryId": "chemistry",
+    "question": "化学式 H₂O 里，一个分子有几个原子？",
+    "options": {
+      "A": "1 个",
+      "B": "2 个",
+      "C": "3 个",
+      "D": "4 个"
+    },
+    "answer": "C",
+    "explanation": "下标 2 表示含两个氢原子。O 后没有下标，表示含一个氧原子。"
+  },
+  {
+    "id": "chemistry-033",
+    "categoryId": "chemistry",
+    "question": "氧气 O₂ 和臭氧 O₃，区别在哪儿？",
+    "options": {
+      "A": "臭氧内没有氧原子",
+      "B": "两者的化学性质始终一样",
+      "C": "每个分子的氧原子数不同",
+      "D": "使用了两种不同元素"
+    },
+    "answer": "C",
+    "explanation": "两者都由氧元素构成。每个氧气分子有两个氧原子，臭氧分子有三个。"
+  },
+  {
+    "id": "chemistry-034",
+    "categoryId": "chemistry",
+    "question": "同一种元素的不同同位素，主要差在哪儿？",
+    "options": {
+      "A": "电子的电荷正负",
+      "B": "质子数",
+      "C": "元素名称",
+      "D": "中子数"
+    },
+    "answer": "D",
+    "explanation": "元素由质子数决定。同一种元素的不同同位素具有不同的中子数。"
+  },
+  {
+    "id": "chemistry-035",
+    "categoryId": "chemistry",
+    "question": "“氧-18”比“氧-16”多了什么？",
+    "options": {
+      "A": "2 个氧原子",
+      "B": "2 个核外电子",
+      "C": "2 个中子",
+      "D": "2 个质子"
+    },
+    "answer": "C",
+    "explanation": "两种氧原子都含 8 个质子。18 和 16 表示质量数，因此差在两个中子。"
+  },
+  {
+    "id": "chemistry-036",
+    "categoryId": "chemistry",
+    "question": "氯化钠溶液为什么能导电？",
+    "options": {
+      "A": "盐让水产生金属细丝",
+      "B": "有可移动的离子",
+      "C": "水中的分子全变成电子",
+      "D": "只有紫外光能通过盐水"
+    },
+    "answer": "B",
+    "explanation": "溶解后，钠离子和氯离子可在水中移动，并在电场中承担电流。"
+  },
+  {
+    "id": "chemistry-037",
+    "categoryId": "chemistry",
+    "question": "粗滤纸能拦住泥沙，为什么滤不掉溶解的盐？",
+    "options": {
+      "A": "盐只会留在过滤后的纸面",
+      "B": "盐被滤纸变成蒸气",
+      "C": "离子太小，能穿过滤纸",
+      "D": "离子会先变成透明的沙"
+    },
+    "answer": "C",
+    "explanation": "常用滤纸孔径适合拦住悬浮颗粒，远大于溶液中可移动的盐离子。"
+  },
+  {
+    "id": "chemistry-038",
+    "categoryId": "chemistry",
+    "question": "用蒸馏分离盐水，主要利用了什么？",
+    "options": {
+      "A": "食盐比水先沸腾",
+      "B": "盐能在空气中完全消失",
+      "C": "水比盐更容易沉淀",
+      "D": "水易蒸发，食盐不随水蒸气一起出去"
+    },
+    "answer": "D",
+    "explanation": "水加热汽化，水蒸气冷凝可收集成淡水。常压下，溶在水里的盐基本留在原容器。"
+  },
+  {
+    "id": "chemistry-039",
+    "categoryId": "chemistry",
+    "question": "衣服上的笔迹遇水分成几圈颜色，这接近哪种分离法？",
+    "options": {
+      "A": "蒸馏",
+      "B": "沉淀",
+      "C": "筛分",
+      "D": "纸色谱"
+    },
+    "answer": "D",
+    "explanation": "颜料或染料随水在纤维间扩散，由于与纸和水的作用不同，移动距离可能不同。"
+  },
+  {
+    "id": "chemistry-040",
+    "categoryId": "chemistry",
+    "question": "活性炭为何能减轻冰箱里的气味？",
+    "options": {
+      "A": "它会给食物增加低温",
+      "B": "它把空气全部变成纯氮",
+      "C": "多孔表面能吸附一些气味分子",
+      "D": "它能滤掉所有光线"
+    },
+    "answer": "C",
+    "explanation": "活性炭有丰富的孔隙和很大的比表面积，部分挥发分子可被吸附在表面。"
+  },
+  {
+    "id": "chemistry-041",
+    "categoryId": "chemistry",
+    "question": "催化剂让反应更快，主要改变了什么？",
+    "options": {
+      "A": "提供活化能较低的反应路径",
+      "B": "改变温度计的刻度",
+      "C": "把产物的总质量变大",
+      "D": "把所有产物变成反应物"
+    },
+    "answer": "A",
+    "explanation": "催化剂提供一条能垒较低的路径，通常不改变反应的总能量差或最终平衡位置。"
+  },
+  {
+    "id": "chemistry-042",
+    "categoryId": "chemistry",
+    "question": "搅拌能让糖溶得更快，同温下能让水多溶糖吗？",
+    "options": {
+      "A": "不能，因为搅拌会让糖重新析出",
+      "B": "能，搅拌多久就多溶多少",
+      "C": "能，直到水和糖的质量相等",
+      "D": "通常不能，饱和浓度基本不变"
+    },
+    "answer": "D",
+    "explanation": "搅拌加快达到平衡的速度。在同一温度下，饱和溶液的浓度通常不因搅拌改变。"
+  },
+  {
+    "id": "chemistry-043",
+    "categoryId": "chemistry",
+    "question": "干冰冒出的白雾，主要是什么？",
+    "options": {
+      "A": "从空气分离出的固态氧",
+      "B": "二氧化碳气体本身",
+      "C": "白色的固态二氧化碳尘",
+      "D": "细小水滴，也可能有冰晶"
+    },
+    "answer": "D",
+    "explanation": "干冰升华放出无色二氧化碳，并冷却周围湿空气。水汽凝成小滴或结成冰晶，才显成白雾。"
+  },
+  {
+    "id": "chemistry-044",
+    "categoryId": "chemistry",
+    "question": "碘液碰到含淀粉的面包，常变什么颜色？",
+    "options": {
+      "A": "橙黄色",
+      "B": "亮绿色",
+      "C": "鲜红色",
+      "D": "蓝黑色"
+    },
+    "answer": "D",
+    "explanation": "碘形成的多碘物种可进入淀粉中直链淀粉的螺旋结构，显出深蓝到蓝黑的颜色。"
+  },
+  {
+    "id": "chemistry-045",
+    "categoryId": "chemistry",
+    "question": "黄色焰火的经典发色来源是哪种元素？",
+    "options": {
+      "A": "钡",
+      "B": "锶",
+      "C": "铜",
+      "D": "钠"
+    },
+    "answer": "D",
+    "explanation": "被激发的钠原子会发出很强的黄光。铜、锶、钡的化合物可产生不同颜色。"
+  },
+  {
+    "id": "chemistry-046",
+    "categoryId": "chemistry",
+    "question": "密封容器里发生普通化学反应，容器和内容物的总质量怎样？",
+    "options": {
+      "A": "只要放热就减半",
+      "B": "近似不变",
+      "C": "一定变多",
+      "D": "一定变少"
+    },
+    "answer": "B",
+    "explanation": "密封保证物质不逸出。普通化学反应只重新组合原子，常见化学计量精度下总质量守恒。"
+  },
+  {
+    "id": "chemistry-047",
+    "categoryId": "chemistry",
+    "question": "把糖从固体加热到熔化，若未分解，那是什么变化？",
+    "options": {
+      "A": "复分解反应",
+      "B": "氧化还原反应",
+      "C": "酸碱反应",
+      "D": "物理变化"
+    },
+    "answer": "D",
+    "explanation": "只改变物态时，物质的化学组成没有改变。继续受热若发生分解，才涉及化学变化。"
+  },
+  {
+    "id": "chemistry-048",
+    "categoryId": "chemistry",
+    "question": "水泥拌水后变硬，主要是水晾干了吗？",
+    "options": {
+      "A": "水参与了水化反应",
+      "B": "水让水泥的晶体变成纯铁",
+      "C": "水把砂石熔化了",
+      "D": "所有水都先完全蒸发"
+    },
+    "answer": "A",
+    "explanation": "水泥与水反应，形成能把材料胶结在一起的水化产物。湿润养护反而有助于水化继续。"
+  },
+  {
+    "id": "chemistry-049",
+    "categoryId": "chemistry",
+    "question": "PET 瓶的 PET 是聚合物，什么叫聚合物？",
+    "options": {
+      "A": "由大量重复单元连接而成的物质",
+      "B": "只要互相混匀就得到的溶液",
+      "C": "电子全被去掉的金属",
+      "D": "原子数始终等于 2 的物质"
+    },
+    "answer": "A",
+    "explanation": "许多小分子经反应连接成高分子链。PET 链含重复出现的结构单元。"
+  },
+  {
+    "id": "chemistry-050",
+    "categoryId": "chemistry",
+    "question": "镀锌铁板有小划痕，锌有时仍能护铁，为什么？",
+    "options": {
+      "A": "锌在划痕旁吸走所有水",
+      "B": "锌更容易先被氧化",
+      "C": "氧气无法经过划痕处的空气",
+      "D": "划痕处的铁变成了合金钢"
+    },
+    "answer": "B",
+    "explanation": "潮湿且金属接触时，较易氧化的锌可先被消耗，让附近的小面积裸铁受到一定保护。"
   }
 ]

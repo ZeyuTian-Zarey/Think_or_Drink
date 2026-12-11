@@ -54,5 +54,26 @@
     "icon": "❋",
     "subtitle": "生命的奇妙细节",
     "color": "#c0cd8f"
+  },
+  {
+    "id": "geography",
+    "name": "地理",
+    "icon": "◇",
+    "subtitle": "从地图到地貌",
+    "color": "#86cbb9"
+  },
+  {
+    "id": "physics",
+    "name": "物理",
+    "icon": "↯",
+    "subtitle": "光、声音与力",
+    "color": "#9bb8fa"
+  },
+  {
+    "id": "chemistry",
+    "name": "化学",
+    "icon": "⚗",
+    "subtitle": "生活里的分子和反应",
+    "color": "#e6b4a7"
   }
 ]

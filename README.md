@@ -48,7 +48,7 @@ NODE_ENV=production npm start
 
 ## 添加题库
 
-正式题库位于 `data/questions.json`，共 300 道题，天文、英语、语文、计算机、历史和金融各 50 道。新房间默认使用正式题库。30 道独立演示题位于 `server/bank.ts`，可在建房时切换。板块定义位于 `data/categories.json`。
+正式题库位于 `data/questions.json`，共 500 道题。天文、英语、语文、计算机、历史、金融、地理、生物、物理、化学各 50 道。新房间默认使用正式题库。30 道独立演示题位于 `server/bank.ts`，可在建房时切换。板块定义位于 `data/categories.json`。
 
 题目格式：
 
