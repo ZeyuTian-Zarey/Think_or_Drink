@@ -82,7 +82,7 @@ test("必须人齐并上线，由房主开局", () => {
   r.start(p.id);
   assert.equal(r.stage, "category");
 });
-test("正式题库的六个板块都能选，每个板块有 50 道不重复的题", () => {
+test("正式题库六个板块各有 50 道不重复的题", () => {
   const expected = [
     "astronomy",
     "chinese",
@@ -91,11 +91,11 @@ test("正式题库的六个板块都能选，每个板块有 50 道不重复的�
     "finance",
     "history",
   ];
-  const r = new Room("123456", { ...settings, capacity: 1, mode: "formal" });
-  const player = r.add("玩家");
-  r.start(player.id);
-  assert.deepEqual([...r.offered].sort(), expected);
   assert.equal(formalQuestions.length, 300);
+  assert.deepEqual(
+    [...new Set(formalQuestions.map((q) => q.categoryId))].sort(),
+    expected,
+  );
   assert.equal(new Set(formalQuestions.map((q) => q.question)).size, 300);
   for (const id of expected) {
     const questions = formalQuestions.filter((q) => q.categoryId === id);
@@ -103,6 +103,43 @@ test("正式题库的六个板块都能选，每个板块有 50 道不重复的�
     for (const q of questions)
       assert.equal(new Set(Object.values(q.options)).size, 4, q.id);
   }
+});
+test("每回合提供四个不重复的板块，断线重连保留当回合选项", () => {
+  const r = new Room("123456", {
+    ...settings,
+    capacity: 1,
+    rounds: 2,
+    mode: "formal",
+  });
+  const p = r.add("玩家");
+  r.start(p.id);
+  const categoryIds = new Set(formalQuestions.map((q) => q.categoryId));
+  for (let turn = 0; turn < 2; turn++) {
+    const offered = [...r.view(p.id).offered];
+    assert.equal(offered.length, 4);
+    assert.equal(new Set(offered).size, 4);
+    assert.ok(offered.every((id) => categoryIds.has(id)));
+    const unoffered = [...categoryIds].find((id) => !offered.includes(id))!;
+    assert.throws(() => r.choose(p.id, unoffered), /板块不可用/);
+    r.connection(p.id, false);
+    r.connection(p.id, true);
+    assert.deepEqual(r.view(p.id).offered, offered);
+    r.choose(p.id, offered[0]);
+    r.answer(p.id, r.question!.answer);
+    r.next(p.id);
+  }
+  assert.equal(r.stage, "finished");
+});
+test("不足四个板块时只提供仍有题的板块", () => {
+  const r = setup();
+  const remaining = new Set(["astronomy", "computer", "history"]);
+  for (const q of r.bank) {
+    if (!remaining.has(q.categoryId)) r.used.add(q.id);
+  }
+  r.begin();
+  assert.equal(r.stage, "category");
+  assert.equal(r.offered.length, remaining.size);
+  assert.deepEqual(new Set(r.offered), remaining);
 });
 test("下注秘密保存，题目与答案在对应阶段之前不下发", () => {
   const r = setup();

@@ -55,11 +55,13 @@ test("桌面与手机双玩家：完整对局、杯数换算、刷新恢复", as
     await host.getByRole("button", { name: "人齐了，开始游戏" }).click();
     for (let turn = 0; turn < 2; turn++) {
       await expect(host.locator(".category-card").first()).toBeVisible();
-      await expect(host.locator(".category-card")).toHaveCount(6);
+      await expect(host.locator(".category-card")).toHaveCount(4);
       const hostTurn =
         (await host.getByRole("heading", { name: "轮到你上场。" }).count()) > 0;
       const answerer = hostTurn ? host : guest;
       const voter = hostTurn ? guest : host;
+      await expect(answerer.locator(".category-card:enabled")).toHaveCount(4);
+      await expect(voter.locator(".category-card:enabled")).toHaveCount(0);
       await answerer.locator(".category-card").first().click();
       await expect(voter.getByRole("button", { name: /押答对/ })).toBeEnabled();
       await voter.getByRole("button", { name: /押答对/ }).click();
